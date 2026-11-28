@@ -24,6 +24,10 @@ export interface Env {
   /** Stripe: slaptas raktas (sk_live_… / sk_test_…) ir webhook parašo raktas (whsec_…) */
   STRIPE_SECRET_KEY?: string;
   STRIPE_WEBHOOK_SECRET?: string;
+  /** MakeCommerce: Shop ID ir Secret key (MakeCommerce portalas → Settings → API). '1' = bandomoji aplinka */
+  MAKECOMMERCE_SHOP_ID?: string;
+  MAKECOMMERCE_SECRET_KEY?: string;
+  MAKECOMMERCE_TEST?: string;
   /** Prisijungimas prie /admin su GitHub (GitHub → Settings → Developer settings → OAuth Apps). Žr. docs/admin-prisijungimas.md */
   GITHUB_CLIENT_ID?: string;
   GITHUB_CLIENT_SECRET?: string;
@@ -47,6 +51,7 @@ export function onlineMethods(env: Env): PaymentMethod[] {
   if (!emailEnabled(env)) return [];
   const list: PaymentMethod[] = [];
   if (env.PAYSERA_PROJECT_ID && env.PAYSERA_SIGN_PASSWORD) list.push('paysera');
+  if (env.MAKECOMMERCE_SHOP_ID && env.MAKECOMMERCE_SECRET_KEY) list.push('makecommerce');
   if (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET) list.push('stripe');
   return list;
 }

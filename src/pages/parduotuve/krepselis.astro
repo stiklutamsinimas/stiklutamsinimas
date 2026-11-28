@@ -141,6 +141,14 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
               <span class="block text-sm text-muted">Swedbank, SEB, Luminor, Šiaulių bankas, Revolut ir kt. (Paysera)</span>
             </span>
           </label>
+          <label class:list={[radio, 'pay-makecommerce']} hidden>
+            <input type="radio" name="payment" value="makecommerce" class="mt-1 accent-[var(--c-primary)]" />
+            <span class="grid gap-2">
+              <span class="block font-semibold text-text">El. bankininkystė</span>
+              <span class="block text-sm text-muted">Mokėjimas per jūsų banką (MakeCommerce)</span>
+              <select name="bank" class={field} aria-label="Pasirinkite banką"></select>
+            </span>
+          </label>
           <label class:list={[radio, 'pay-stripe']} hidden>
             <input type="radio" name="payment" value="stripe" class="mt-1 accent-[var(--c-primary)]" />
             <span>
@@ -335,7 +343,7 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
       $('.sum-shipping')!.textContent = res.order.shipping ? money(res.order.shipping) : 'Nemokamai';
       $('.sum-total')!.textContent = money(res.order.total);
       const pay = selectedPayment();
-      $('.submit-label')!.textContent = pay === 'paysera' || pay === 'stripe' ? `Apmokėti ${money(res.order.total)}` : 'Pateikti užsakymą';
+      $('.submit-label')!.textContent = pay === 'paysera' || pay === 'stripe' || pay === 'makecommerce' ? `Apmokėti ${money(res.order.total)}` : 'Pateikti užsakymą';
     }
   }
 
@@ -443,6 +451,7 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
       items: readCart(),
       delivery: selectedDelivery(),
       payment,
+      bank: payment === 'makecommerce' ? String(new FormData(form).get('bank') ?? '') : undefined,
       customer: readCustomer(),
       terms: true,
       website: String(new FormData(form).get('website') ?? ''),
@@ -479,7 +488,7 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
       location.href = `/parduotuve/aciu?nr=${encodeURIComponent(data.orderNo)}`;
     } catch {
       // Serveris nepasiekiamas – užsakymą pirkėjas išsiunčia pats
-      if (payment === 'paysera' || payment === 'stripe') {
+      if (payment === 'paysera' || payment === 'stripe' || payment === 'makecommerce') {
         showError('Šiuo metu el. mokėjimai neveikia. Pasirinkite bankinį pavedimą arba bandykite vėliau.');
         return;
       }
@@ -501,7 +510,11 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
   ])
     .then(([cat, pay]) => {
       catalog = cat;
-      online = Array.isArray(pay.online) ? pay.online.filter((m: string) => m === 'paysera' || m === 'stripe') : [];
+      online = Array.isArray(pay.online) ? pay.online.filter((m: string) => m === 'paysera' || m === 'stripe' || m === 'makecommerce') : [];
+      const sel = form.querySelector<HTMLSelectElement>('select[name="bank"]');
+      if (sel && Array.isArray(pay.banks)) {
+        for (const b of pay.banks as { name: string; label: string }[]) sel.add(new Option(b.label, b.name));
+      }
       render();
     })
     .catch(() => {

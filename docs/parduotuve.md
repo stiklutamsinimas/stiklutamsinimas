@@ -67,6 +67,14 @@ Visi kintamieji įrašomi: **Cloudflare → Workers & Pages → stiklutamsinimas
    - `PAYSERA_TEST` = `1` – bandymams (pinigai nenuskaičiuojami). Išbandę pakeiskite į `0`.
 5. Atsakymo (callback) adreso nustatyti nereikia – svetainė jį perduoda pati: `https://stiklutamsinimas.eu/api/mokejimas/paysera`.
 
+### 3.2a. MakeCommerce (Lietuvos bankų nuorodos, be mėnesio mokesčio)
+
+1. **makecommerce.net** – registracija kaip individuali veikla, pasirinkite **tik Baltijos bankų mokėjimus** (kortelės / užsienio bankai gali kainuoti 10 € per mėn.).
+2. MakeCommerce portale: **Settings → API** – **Shop ID** ir **Secret key**. Bandomajai aplinkai – atskiri (test) raktai.
+3. Cloudflare kintamieji: `MAKECOMMERCE_SHOP_ID`, `MAKECOMMERCE_SECRET_KEY` (Secret), bandymams `MAKECOMMERCE_TEST` = `1` (po bandymų ištrinkite ir naudokite gyvus raktus).
+4. Pranešimo adresas perduodamas automatiškai: `https://stiklutamsinimas.eu/api/mokejimas/makecommerce`. Apmokėjimas patvirtinamas užklausa į MakeCommerce API (ne pagal pranešimo turinį).
+5. Krepšelyje pirkėjas pasirenka Lietuvos banką iš sąrašo, kurį grąžina MakeCommerce.
+
 ### 3.3. Stripe (kortelės, Apple Pay, Google Pay)
 
 1. **stripe.com** – paskyra, patvirtinkite įmonę.
