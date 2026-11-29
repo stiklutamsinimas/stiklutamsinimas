@@ -21,8 +21,6 @@ specs:
     value: "Nėra"
   - label: "Medžiaga"
     value: "Plastikas"
-  - label: "Kilmės šalis"
-    value: "Kinija (Žemyninė)"
 featured: false
 order: 100
 draft: false
@@ -36,6 +34,5 @@ dropship: true
 
 - Medžiaga: plastikas
 - Cheminės medžiagos: nėra
-- Šalies kilmė: Kinija (Žemyninė)
 
 Naudokite šį įrankį, kad išvengtumėte įbrėžimų ir greitai pasiruoštumėte kelionei net šaltomis žiemos dienomis.
