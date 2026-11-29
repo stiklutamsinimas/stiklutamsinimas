@@ -29,10 +29,25 @@ Nuorodas galima ir **įklijuoti** (puslapio skiltis „…arba įklijuokite nuor
 - **Atsakomybė pirkėjui:** pardavėjas esate jūs – 14 dienų grąžinimas, garantija ir CE ženklinimas taikomi kaip ir kitoms prekėms.
 - Jei tiekėjo svetainė pakeičia išvaizdą, kai kurie laukai gali likti tušti – tiesiog užpildykite juos rankiniu būdu.
 
+## Chrome plėtinys (patogiau nei žymė)
+
+Aplanke `pletinys/` – Chrome plėtinys: prekės puslapyje (AliExpress, Temu, eBay, Amazon, Alibaba) apačioje dešinėje atsiranda mygtukas **„➕ Į mano parduotuvę“**. Prekė atpažįstama tuo pačiu kodu kaip žymės mygtukas, o importo puslapis atidaromas **fone tame pačiame skirtuke** – galite rinkti kelias prekes iš eilės, nesišokinėdami tarp langų. Kitose parduotuvėse – spauskite plėtinio ženkliuką įrankių juostoje.
+
+**Įdiegimas (vieną kartą, nemokamai):**
+1. Nukopijuokite aplanką `pletinys` į kompiuterį (pvz. Dokumentai) ir jo nebetrinkite – Chrome jį naudoja.
+2. Chrome adreso juostoje: `chrome://extensions` → įjunkite **„Kūrėjo režimas“** (dešinėje viršuje).
+3. **„Įkelti išpakuotą“** → pasirinkite aplanką `pletinys` (tą, kuriame yra `manifest.json`).
+4. Prisekite ženkliuką: dėlionės ikona įrankių juostoje → smeigtukas prie „stiklutamsinimas.eu – prekių importas“.
+
+Pakeitus `src/lib/import-extract.ts`, paleiskite `npm run pletinys` (atnaujina `pletinys/extract.js`) ir `chrome://extensions` spauskite plėtinio „Įkelti iš naujo“ (↻).
+
+Plėtinio teisės: tik atidaryto puslapio skaitymas paspaudus mygtuką ir `stiklutamsinimas.eu` skirtuko atidarymas. Jokių slaptažodžių ar raktų plėtinys nemato – įkėlimas vyksta importo puslapyje, prisijungus kaip ir anksčiau.
+
 ## Techniškai
 
 | Failas | Kas |
 |---|---|
+| `pletinys/` | Chrome plėtinys (manifest.json, content.js – mygtukas, background.js – importo skirtukas, extract.js – sugeneruota) |
 | `src/pages/admin/importas.astro` | Importo puslapis; mygtukas surenkamas iš `src/lib/import-extract.ts` |
 | `src/lib/import-extract.ts` | Prekės atpažinimas (schema.org, og žymos, AliExpress/Amazon/eBay/Alibaba/Temu ypatumai) |
 | `functions/api/importas/puslapis.ts` | Įklijuotos nuorodos parsiuntimas |

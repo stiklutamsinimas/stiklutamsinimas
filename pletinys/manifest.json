@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "stiklutamsinimas.eu – prekių importas",
+  "short_name": "Į mano parduotuvę",
+  "version": "1.0.0",
+  "description": "Mygtukas „➕ Į mano parduotuvę“ AliExpress, Temu, eBay, Amazon, Alibaba prekių puslapiuose – prekė keliauja į stiklutamsinimas.eu/admin/importas.",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "➕ Į mano parduotuvę (stiklutamsinimas.eu)", "default_icon": { "16": "icons/16.png", "32": "icons/32.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://stiklutamsinimas.eu/*"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.aliexpress.com/*",
+        "https://*.aliexpress.us/*",
+        "https://*.aliexpress.ru/*",
+        "https://*.temu.com/*",
+        "https://*.ebay.com/*",
+        "https://*.ebay.de/*",
+        "https://*.ebay.co.uk/*",
+        "https://*.amazon.com/*",
+        "https://*.amazon.de/*",
+        "https://*.amazon.co.uk/*",
+        "https://*.amazon.pl/*",
+        "https://*.alibaba.com/*"
+      ],
+      "js": ["extract.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
