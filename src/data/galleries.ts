@@ -186,6 +186,7 @@ export const ALT: Record<string, string> = {
   'reklama/spauda/spausdintas-plakatas': 'Spausdintas reklaminis plakatas',
   'reklama/spauda/stalo-apklijavimas': 'Stalo apklijavimas spausdinta plėvele',
   'reklama/spauda/spausdinta-plevele-durims': 'Stiklinės durys su spausdinta krioklio plėvele',
+  'reklama/spauda/renault-trafic-perforuota-plevele-galinis-langas': 'Renault Trafic galinis langas su spausdinta perforuota plėvele – santechnikos darbų reklama',
   'reklama/pries-po/degalu-kolonele-pries': 'Degalų kolonėlė prieš apklijavimą – nusidėvėjusi plėvelė',
   'reklama/pries-po/degalu-kolonele-po': 'Degalų kolonėlė po apklijavimo nauja spausdinta plėvele',
 };
