@@ -34,7 +34,7 @@
   "dropship": {
     "name": "Pristatymas į namus iš tiekėjo sandėlio",
     "price": 0,
-    "note": "Pristatymas per 10–20 darbo dienų."
+    "note": "Prekė siunčiama iš tiekėjo sandėlio – pristatymas gali užtrukti iki 4 savaičių."
   },
   "freeShippingFrom": 0,
   "payOnPickup": true,
