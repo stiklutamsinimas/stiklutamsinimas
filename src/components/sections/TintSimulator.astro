@@ -4,13 +4,14 @@
  * Dieną piešiama saulė, vakare (tamsi tema) – mėnulis ir žvaigždės.
  */
 const stops = [
+  { vlt: 85, tint: 0.1, glare: '~15 %', privacy: 'Beveik nėra', note: 'Beveik skaidri plėvelė – leistina ir priekiniams langams, vaizdas kaip be plėvelės.', front: true },
   { vlt: 70, tint: 0.22, glare: '~30 %', privacy: 'Minimalus', note: 'Leistina ir priekiniams langams – vaizdas beveik kaip be plėvelės.', front: true },
   { vlt: 50, tint: 0.42, glare: '~50 %', privacy: 'Nedidelis', note: 'Lengvas atspalvis – salone vėsiau, o vaizdas išlieka aiškus.', front: false },
   { vlt: 35, tint: 0.6, glare: '~65 %', privacy: 'Vidutinis', note: 'Populiariausias pasirinkimas – balansas tarp gero matomumo ir privatumo.', front: false },
   { vlt: 20, tint: 0.76, glare: '~80 %', privacy: 'Didelis', note: 'Tamsus atspalvis – iš lauko salono beveik nematyti.', front: false },
   { vlt: 5, tint: 0.92, glare: '~95 %', privacy: 'Maksimalus', note: 'Limuzino efektas – visiškas privatumas galinėje salono dalyje.', front: false },
 ];
-const start = 2;
+const start = 3;
 const s = stops[start]!;
 ---
 
