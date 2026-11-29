@@ -57,7 +57,7 @@ export async function makecommercePaymentUrl(
     method: 'POST',
     body: JSON.stringify({
       transaction: {
-        amount: (o.total / 100).toFixed(2),
+        amount: Number((o.total / 100).toFixed(2)),
         currency: 'EUR',
         reference: o.orderNo,
         transaction_url: {
@@ -67,7 +67,7 @@ export async function makecommercePaymentUrl(
         },
       },
       customer: { email: o.customer.email, ip: o.ip || '127.0.0.1', country: 'LT', locale: 'lt' },
-      app_info: { module: 'stiklutamsinimas.eu', platform: 'Astro/Cloudflare' },
+      app_info: { name: 'stiklutamsinimas.eu', version: '1.0', platform: 'Astro/Cloudflare' },
     }),
   });
   const link: RawBanklink | undefined = (tx?.payment_methods?.banklinks ?? []).find((b: RawBanklink) => b.name === o.bank && isLt(b));
@@ -77,6 +77,22 @@ export async function makecommercePaymentUrl(
 
 const hex = (buf: ArrayBuffer) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('').toUpperCase();
 
+/** Iš užklausos kūno ištraukia json + mac (form-urlencoded arba JSON kūnas su laukais json ir mac) */
+export function parseMakecommerceBody(raw: string): { json: string; mac: string } {
+  const text = raw.trim();
+  if (text.startsWith('{')) {
+    try {
+      const o = JSON.parse(text);
+      if (typeof o?.json === 'string' && typeof o?.mac === 'string') return { json: o.json, mac: o.mac };
+    } catch {
+      /* krentame į form-urlencoded */
+    }
+    return { json: '', mac: '' };
+  }
+  const p = new URLSearchParams(text);
+  return { json: p.get('json') ?? '', mac: p.get('mac') ?? '' };
+}
+
 /** Patikrina pranešimo parašą ir grąžina sandorio ID arba null */
 export async function verifyMakecommerceNotification(env: Env, json: string, mac: string): Promise<string | null> {
   if (!json || !mac) return null;
@@ -84,7 +100,9 @@ export async function verifyMakecommerceNotification(env: Env, json: string, mac
   if (digest !== mac.trim().toUpperCase()) return null;
   try {
     const p = JSON.parse(json);
-    const id = p?.transaction ?? p?.id;
+    // dokumentacijoje „transaction“ – sandorio ID (tekstas); SDK pavyzdyje – objektas su id
+    const t = p?.transaction;
+    const id = typeof t === 'string' ? t : t?.id ?? p?.id;
     return typeof id === 'string' && id ? id : null;
   } catch {
     return null;
