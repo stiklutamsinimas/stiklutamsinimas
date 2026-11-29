@@ -4,7 +4,7 @@ import type { Env } from './env.ts';
 import { money, type Catalog, type Customer, type PaymentMethod } from '../../lib/shop-core.ts';
 
 const ownerEmail = (env: Env, catalog: Catalog) => env.ORDER_EMAIL_TO || catalog.shop.email;
-const isOnline = (p: PaymentMethod) => p === 'paysera' || p === 'stripe';
+const isOnline = (p: PaymentMethod) => p === 'paysera' || p === 'stripe' || p === 'makecommerce';
 
 function paymentInfo(catalog: Catalog, payment: PaymentMethod, orderNo: string, total: number): string {
   const { bank, shop } = catalog;

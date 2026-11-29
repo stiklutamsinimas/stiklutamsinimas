@@ -2,9 +2,10 @@
  * POST /api/uzsakymas – užsakymo priėmimas.
  * 1) kainos perskaičiuojamos pagal /parduotuve/katalogas.json (ne pagal naršyklę);
  * 2) tikrinami pirkėjo duomenys, pristatymas ir apmokėjimo būdas;
- * 3) el. mokėjimas → nuoroda į Paysera / Stripe; kitaip → laiškai (jei įjungti) arba rankinis siuntimas.
+ * 3) el. mokėjimas → nuoroda į Paysera / MakeCommerce / Stripe; kitaip → laiškai (jei įjungti) arba rankinis siuntimas.
  */
 import { emailEnabled, json, loadCatalog, onlineMethods, type Ctx } from '../../src/server/shop/env.ts';
+import { makecommercePaymentUrl } from '../../src/server/shop/makecommerce.ts';
 import { notifyNewOrder } from '../../src/server/shop/notify.ts';
 import { payseraPaymentUrl } from '../../src/server/shop/paysera.ts';
 import { stripeCheckoutUrl } from '../../src/server/shop/stripe.ts';
@@ -70,14 +71,23 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
   const origin = new URL(request.url).origin;
   const base = { ok: true, orderNo, total: order.total };
 
-  if (body.payment === 'paysera' || body.payment === 'stripe') {
+  if (body.payment === 'paysera' || body.payment === 'stripe' || body.payment === 'makecommerce') {
     try {
       // Pirmiausia laiškas jums – kad užsakymo turinys nepasimestų, net jei pirkėjas nebaigs mokėti
       await notifyNewOrder(env, catalog, { orderNo, total: order.total, text, customer, payment: body.payment });
       const url =
         body.payment === 'paysera'
           ? payseraPaymentUrl(env, { orderNo, total: order.total, customer, origin })
-          : await stripeCheckoutUrl(env, { orderNo, order, customer, origin });
+          : body.payment === 'makecommerce'
+            ? await makecommercePaymentUrl(env, {
+                orderNo,
+                total: order.total,
+                customer,
+                origin,
+                ip: request.headers.get('CF-Connecting-IP') ?? '',
+                bank: String(body.bank ?? ''),
+              })
+            : await stripeCheckoutUrl(env, { orderNo, order, customer, origin });
       return json({ ...base, next: 'redirect', url });
     } catch (e) {
       console.error('El. mokėjimo klaida', e);

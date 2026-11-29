@@ -60,13 +60,14 @@ export interface CartLine {
   q: number;
 }
 
-export type PaymentMethod = 'pavedimas' | 'atsiimant' | 'paysera' | 'stripe';
+export type PaymentMethod = 'pavedimas' | 'atsiimant' | 'paysera' | 'stripe' | 'makecommerce';
 
 export const PAYMENT_LABELS: Record<PaymentMethod, string> = {
   pavedimas: 'Bankinis pavedimas',
   atsiimant: 'Apmokėjimas atsiimant',
   paysera: 'El. bankininkystė / kortelė (Paysera)',
   stripe: 'Mokėjimo kortelė / Apple Pay / Google Pay (Stripe)',
+  makecommerce: 'El. bankininkystė (MakeCommerce)',
 };
 
 export interface Customer {
@@ -86,6 +87,8 @@ export interface OrderRequest {
   items: CartLine[];
   delivery: string;
   payment: PaymentMethod;
+  /** MakeCommerce: pasirinkto banko kodas */
+  bank?: string;
   customer: Customer;
   terms: boolean;
   /** Apsauga nuo robotų – žmogus šio lauko nemato, todėl jis turi būti tuščias */
