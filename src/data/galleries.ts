@@ -79,7 +79,6 @@ export const ALT: Record<string, string> = {
   'pleveles/panthera-230c/panthera-230c-mercedes-glc-priekis': 'Mercedes-Benz GLC priekinis stiklas su Panthera 230 C plėvele',
   'pleveles/panthera-230c/panthera-230c-priekinis-sonas': 'Priekinis šoninis langas su Panthera 230 C plėvele',
   'pleveles/panthera-230c/panthera-230c-land-rover-discovery-sport': 'Land Rover Discovery Sport su Panthera 230 C plėvele',
-  'pleveles/panthera-230c/PXL_20261124_071710511': 'Juodo automobilio priekinis šoninis langas su Panthera 230 C (30 %) plėvele',
   'pleveles/red-12/red-12-audi-q5': 'Audi Q5 priekinis stiklas su Red 12 chameleono plėvele',
   'pleveles/red-12/red-12-chrysler-300': 'Chrysler 300 su Red 12 plėvele ant priekinio stiklo',
   'pleveles/red-12/red-12-priekinis-stiklas': 'Red 12 chameleono plėvelė ant priekinio stiklo',
