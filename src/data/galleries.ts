@@ -169,6 +169,7 @@ export const ALT: Record<string, string> = {
   'dekoravimas/biuro-duru-dekoravimas-linijos': 'Biuro durų dekoravimas linijų raštu',
   'dekoravimas/matines-juostos-stiklo-durims': 'Matinės juostos ant biuro stiklo durų',
   'dekoravimas/duru-stiklo-dekoravimas-juostos': 'Durų stiklas su dekoratyvinėmis juostomis',
+  'dekoravimas/matinis-stiklas-lauko-durims': 'Lauko durų stiklas, dekoruotas matine plėvele',
 
   // ---- Reklama
   'reklama/lipdukai/mercedes-vito-lipdukai': 'Mercedes-Benz Vito su dizaino lipdukais',
