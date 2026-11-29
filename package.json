@@ -10,7 +10,8 @@
     "prebuild": "node scripts/copy-cms.mjs",
     "preview": "astro preview",
     "check": "astro check",
-    "icons": "node scripts/generate-icons.mjs"
+    "icons": "node scripts/generate-icons.mjs",
+    "pletinys": "node scripts/build-pletinys.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.5",
