@@ -10,6 +10,7 @@ import InstagramFeed from '@/components/sections/InstagramFeed.astro';
 import SocialIcon from '@/components/ui/SocialIcon.astro';
 import { site } from '@/config/site';
 import { breadcrumbSchema } from '@/lib/schema';
+import shop from '@/data/parduotuve.json';
 
 const crumbs = [
   { name: 'Pradžia', url: '/' },
@@ -35,6 +36,14 @@ const crumbs = [
             lead="Paskambinkite, parašykite arba užpildykite formą – pateiksime pasiūlymą ir suderinsime laiką. Darbai atliekami tik iš anksto susitarus."
           />
           <ContactInfo />
+          <div class="mt-6 text-sm" id="pardavejas">
+            <p class="font-semibold">Pardavėjas</p>
+            <p>
+              {shop.seller.name}, {shop.seller.code}<br />
+              Adresas: {shop.seller.address}<br />
+              Tel.: <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>, el. paštas: <a href={`mailto:${site.email}`}>{site.email}</a>
+            </p>
+          </div>
           <ul class="mt-6 flex flex-wrap gap-2" aria-label="Socialiniai tinklai">
             {
               site.social.map((s) => (
