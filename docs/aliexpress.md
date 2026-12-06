@@ -58,17 +58,19 @@ AliExpress prekių kaina skaičiuojama automatiškai (`src/lib/pricing.ts`), kad
 |---|---|
 | **savikaina** | prekė (AliExpress kaina su PVM) + pigiausias siuntimas į Lietuvą + **3 € muitas**, jei siunčiama ne iš ES |
 | **pirkimas** | savikaina + PayPal valiutos keitimas (~4 %, Auto-pay moka USD) |
-| **iš pardavimo kainos sumokama** | PVM 21 %, kortelės mokestis (~1,9 % + 0,25 €), pirkimas |
+| **iš pardavimo kainos sumokama** | kortelės mokestis (~1,9 % + 0,25 €), pirkimas; pardavimo PVM – tik jei įjungtas (žr. žemiau) |
 | **lieka jums** | ≥ pirkimas × antkainis (+ pastovus priedas) |
 
-Pavyzdys: savikaina 36,77 € → kaina 54,99 € → PVM 9,54 €, kortelės mokestis 1,29 €, pirkimas 38,24 € → **lieka 5,92 €** (15,5 %).
+Pavyzdys: savikaina 36,77 € → kaina 45,99 € → kortelės mokestis 1,12 €, pirkimas 38,24 € → **lieka 6,63 €** (17 %).
+
+**Pardavimo PVM išjungtas** (2026-12): taikoma smulkiojo verslo schema (SVS) – kol apyvarta Lietuvoje ≤ 45 000 €/m., PVM pardavimams neskaičiuojamas. Viršijus ribą – `salesVat: 0.21` faile `src/lib/pricing.ts` (PVM skaičiuojamas nuo to mėnesio, kai riba viršyta; kainos padidės ~21 %).
 
 - Importuojant (/admin/importas) kaina iškart skaičiuojama taip pat, su importo puslapyje nustatytu antkainiu.
 - Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
 - /admin/aliexpress → „Prekės variantai“ rodo kiekvieno varianto savikainą, jūsų kainą ir kiek lieka.
 - Užsakant AliExpress parenkamas tas pats pigiausias siuntimo būdas, nuo kurio skaičiuota kaina.
 - Keli AliExpress variantai be kodo – kaina pagal brangiausią (kad nebūtų nuostolinga); įrašius kodus – kiekvienam variantui sava kaina.
-- Dydžiai (PVM, kortelės mokestis, valiutos keitimas, muitas) – `COSTS` ir `DUTY_EUR` faile `src/lib/pricing.ts`. Jei pardavimams PVM netaikomas – `salesVat: 0`.
+- Dydžiai (pardavimo PVM, kortelės mokestis, valiutos keitimas, muitas) – `COSTS` ir `DUTY_EUR` faile `src/lib/pricing.ts`.
 
 ## Kainos ir likučiai – atsinaujina patys
 

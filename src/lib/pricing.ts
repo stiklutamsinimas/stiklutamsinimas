@@ -6,8 +6,8 @@
  *   lieka      = pirkimas × antkainis + priedas                      ← jūsų uždarbis
  *   kaina      = (pirkimas + lieka + kortelės fiks. mokestis) / (1 / (1 + PVM) − kortelės %), apvalinant į viršų iki ,99
  *
- * Taigi iš pirkėjo sumokėtos kainos sumokamas PVM (21 %), kortelės mokestis, AliExpress pirkimas su valiutos keitimu
- * ir lieka ne mažiau kaip antkainis. AliExpress sumokėtas PVM nelaikomas atskaitomu (atsargiai).
+ * Taigi iš pirkėjo sumokėtos kainos sumokamas pardavimo PVM (jei įjungtas – COSTS.salesVat), kortelės mokestis,
+ * AliExpress pirkimas su valiutos keitimu ir lieka ne mažiau kaip antkainis. AliExpress sumokėtas PVM – išlaidos (neatskaitomas).
  * Naudoja: importas (functions/api/importas), kainų patikra (scripts/aliexpress-kainos.mjs), /admin/aliexpress.
  * Tik „ištrinamas“ TypeScript (be enum ir pan.) – kad veiktų ir per `node --experimental-strip-types`.
  */
@@ -21,8 +21,11 @@ export const VAT_RATE = 0.21;
 
 /** Išlaidos, kurias padengia pardavimo kaina. Pasikeitus – keiskite čia */
 export const COSTS = {
-  /** PVM nuo jūsų pardavimo kainos (esate PVM mokėtojas). 0 – jei pardavimams PVM netaikomas */
-  salesVat: 0.21,
+  /**
+   * PVM nuo jūsų pardavimo kainos. 0 – taikoma smulkiojo verslo schema (SVS), apyvarta Lietuvoje ≤ 45 000 €/m., PVM neskaičiuojamas.
+   * Viršijus ribą – 0.21 (PVM skaičiuojamas nuo to mėnesio, kai riba viršyta)
+   */
+  salesVat: 0,
   /** Kortelės mokestis (Stripe; ES „premium“ kortelės – atsargiai imamas didesnis) */
   paymentPct: 0.019,
   paymentFixed: 0.25,

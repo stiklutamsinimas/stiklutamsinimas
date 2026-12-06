@@ -334,7 +334,7 @@ const field =
     const p = r.product;
     $('.product-status').textContent =
       (p.skus.length > 1 ? `${p.title} – ${p.skus.length} variantai. Nukopijuokite reikiamo kodą.` : `${p.title} – vienas variantas, kodo įrašyti nereikia.`) +
-      ' Savikaina = prekė (su PVM) + pigiausias siuntimas į Lietuvą + 3 € muitas, jei siunčiama ne iš ES. Jūsų kaina – tokia, kad sumokėjus PVM, kortelės mokestį ir PayPal valiutos keitimą liktų antkainis.';
+      ' Savikaina = prekė (su PVM) + pigiausias siuntimas į Lietuvą + 3 € muitas, jei siunčiama ne iš ES. Jūsų kaina – tokia, kad sumokėjus kortelės mokestį ir PayPal valiutos keitimą liktų antkainis.';
     $('.product-out').innerHTML = `<table class="w-full text-left text-sm">
       <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Prekė</th><th class="pr-3">Siuntimas</th><th class="pr-3">Muitas</th><th class="pr-3">Savikaina</th><th class="pr-3">Jūsų kaina (${DEFAULT_MARKUP.markup} %)</th><th class="pr-3">Lieka jums</th><th class="pr-3">Iš kur / dienos</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
       <tbody>${p.skus
