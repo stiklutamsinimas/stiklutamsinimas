@@ -1,6 +1,14 @@
 /**
- * TIEKĖJO PREKIŲ KAINODARA: pardavimo kaina = (prekė + siuntimas + muitas) × (1 + antkainis %) + priedas, apvalinant iki ,99.
- * Naudoja: importas (functions/api/importas), kasdienė kainų patikra (scripts/aliexpress-kainos.mjs), /admin/aliexpress.
+ * TIEKĖJO PREKIŲ KAINODARA – kad po VISŲ išlaidų liktų jūsų antkainis (pvz. 15 %):
+ *
+ *   savikaina  = prekė (AliExpress kaina su PVM) + siuntimas + muitas (ne iš ES)
+ *   pirkimas   = savikaina + PayPal valiutos keitimas (Auto-pay moka USD)
+ *   lieka      = pirkimas × antkainis + priedas                      ← jūsų uždarbis
+ *   kaina      = (pirkimas + lieka + kortelės fiks. mokestis) / (1 / (1 + PVM) − kortelės %), apvalinant į viršų iki ,99
+ *
+ * Taigi iš pirkėjo sumokėtos kainos sumokamas PVM (21 %), kortelės mokestis, AliExpress pirkimas su valiutos keitimu
+ * ir lieka ne mažiau kaip antkainis. AliExpress sumokėtas PVM nelaikomas atskaitomu (atsargiai).
+ * Naudoja: importas (functions/api/importas), kainų patikra (scripts/aliexpress-kainos.mjs), /admin/aliexpress.
  * Tik „ištrinamas“ TypeScript (be enum ir pan.) – kad veiktų ir per `node --experimental-strip-types`.
  */
 
@@ -10,6 +18,17 @@ export const EU = new Set(['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI',
 export const DUTY_EUR = 3;
 /** Lietuvos PVM – pridedamas tik jei AliExpress kaina be PVM */
 export const VAT_RATE = 0.21;
+
+/** Išlaidos, kurias padengia pardavimo kaina. Pasikeitus – keiskite čia */
+export const COSTS = {
+  /** PVM nuo jūsų pardavimo kainos (esate PVM mokėtojas). 0 – jei pardavimams PVM netaikomas */
+  salesVat: 0.21,
+  /** Kortelės mokestis (Stripe; ES „premium“ kortelės – atsargiai imamas didesnis) */
+  paymentPct: 0.019,
+  paymentFixed: 0.25,
+  /** PayPal valiutos keitimas, kai AliExpress Auto-pay moka USD (atsargiai) */
+  fxPct: 0.04,
+};
 
 export interface Markup {
   /** Antkainis, % */
@@ -23,11 +42,22 @@ export const DEFAULT_MARKUP: Markup = { markup: 15, fixed: 0, round: true };
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
 
-/** Pardavimo kaina iš savikainos */
-export function salePrice(cost: number, m: Markup): number {
-  let v = cost * (1 + m.markup / 100) + m.fixed;
+/** Pardavimo kaina iš savikainos – kad po PVM, kortelės mokesčio ir valiutos keitimo liktų antkainis */
+export function salePrice(cost: number, m: Markup, c = COSTS): number {
+  const purchase = cost * (1 + c.fxPct);
+  const keep = purchase * (1 + m.markup / 100) + m.fixed;
+  let v = (keep + c.paymentFixed) / (1 / (1 + c.salesVat) - c.paymentPct);
   if (m.round) v = Math.max(0.99, Math.ceil(v - 0.0001) - 0.01);
+  else v = Math.ceil(v * 100 - 1e-6) / 100;
   return r2(v);
+}
+
+/** Kas lieka iš pardavimo kainos (patikrai ir ataskaitoms) */
+export function profitOf(price: number, cost: number, c = COSTS): { vat: number; payment: number; purchase: number; profit: number } {
+  const vat = r2((price * c.salesVat) / (1 + c.salesVat));
+  const payment = r2(price * c.paymentPct + c.paymentFixed);
+  const purchase = r2(cost * (1 + c.fxPct));
+  return { vat, payment, purchase, profit: r2(price - vat - payment - purchase) };
 }
 
 export interface Landed {

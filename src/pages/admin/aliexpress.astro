@@ -101,6 +101,7 @@ const field =
 </html>
 
 <script>
+  import { DEFAULT_MARKUP, profitOf, salePrice } from '@/lib/pricing';
   const REPO = 'stiklutamsinimas/stiklutamsinimas';
   const TKEY = 'importas-gh-token';
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -333,9 +334,9 @@ const field =
     const p = r.product;
     $('.product-status').textContent =
       (p.skus.length > 1 ? `${p.title} – ${p.skus.length} variantai. Nukopijuokite reikiamo kodą.` : `${p.title} – vienas variantas, kodo įrašyti nereikia.`) +
-      ' Savikaina = prekė (su PVM) + pigiausias siuntimas į Lietuvą + 3 € muitas, jei siunčiama ne iš ES. Jūsų kaina = savikaina × antkainis.';
+      ' Savikaina = prekė (su PVM) + pigiausias siuntimas į Lietuvą + 3 € muitas, jei siunčiama ne iš ES. Jūsų kaina – tokia, kad sumokėjus PVM, kortelės mokestį ir PayPal valiutos keitimą liktų antkainis.';
     $('.product-out').innerHTML = `<table class="w-full text-left text-sm">
-      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Prekė</th><th class="pr-3">Siuntimas</th><th class="pr-3">Muitas</th><th class="pr-3">Savikaina</th><th class="pr-3">Iš kur / dienos</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
+      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Prekė</th><th class="pr-3">Siuntimas</th><th class="pr-3">Muitas</th><th class="pr-3">Savikaina</th><th class="pr-3">Jūsų kaina (${DEFAULT_MARKUP.markup} %)</th><th class="pr-3">Lieka jums</th><th class="pr-3">Iš kur / dienos</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
       <tbody>${p.skus
         .map(
           (s) => `<tr class="border-t border-border">
@@ -346,8 +347,10 @@ const field =
                  <td class="pr-3 whitespace-nowrap">${s.landed.shipping ? eur(s.landed.shipping) : 'nemokamas'}</td>
                  <td class="pr-3 whitespace-nowrap">${s.landed.duty ? eur(s.landed.duty) : '–'}</td>
                  <td class="pr-3 font-bold whitespace-nowrap">${eur(s.landed.total)}</td>
+                 <td class="pr-3 font-bold whitespace-nowrap">${eur(salePrice(s.landed.total, DEFAULT_MARKUP))}</td>
+                 <td class="pr-3 whitespace-nowrap">${eur(profitOf(salePrice(s.landed.total, DEFAULT_MARKUP), s.landed.total).profit)}</td>
                  <td class="pr-3 whitespace-nowrap">${esc(s.landed.from ?? '?')}${s.landed.from && s.landed.duty === 0 ? ' (ES)' : ''}${s.shipping?.maxDays ? ` · ${s.shipping.minDays ?? '?'}–${s.shipping.maxDays} d.` : ''}</td>`
-              : `<td class="pr-3 whitespace-nowrap">${esc(s.price)} ${esc(s.currency)}</td><td colspan="4" class="pr-3 text-red-600">${esc(s.costError || 'Siuntimas į Lietuvą negalimas')}</td>`
+              : `<td class="pr-3 whitespace-nowrap">${esc(s.price)} ${esc(s.currency)}</td><td colspan="6" class="pr-3 text-red-600">${esc(s.costError || 'Siuntimas į Lietuvą negalimas')}</td>`
           }
           <td class="pr-3">${s.stock ?? '–'}</td>
           <td><code class="select-all rounded bg-soft px-1.5 py-0.5">${esc(s.attr) || '(tuščia)'}</code>

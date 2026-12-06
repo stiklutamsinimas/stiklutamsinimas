@@ -243,7 +243,7 @@ collections:
         value_type: float
         min: 0
         required: false
-        hint: 'AliExpress prekių kaina skaičiuojama automatiškai: (prekė + siuntimas + muitas) × (1 + antkainis) + priedas. Norėdami keisti kainą – keiskite antkainį (perskaičiuojama per kelias minutes). Tuščia – 15 %.'
+        hint: 'Kiek procentų uždirbate PO visų išlaidų (AliExpress prekė, siuntimas, muitas, PVM, kortelės mokestis, valiutos keitimas). AliExpress prekių kaina skaičiuojama automatiškai – norėdami keisti kainą, keiskite antkainį (perskaičiuojama per kelias minutes). Tuščia – 15 %.'
       - { label: 'Pastovus priedas, € (AliExpress prekėms)', name: markupFixed, widget: number, value_type: float, min: 0, step: 0.01, required: false }
       - { label: 'Apvalinti iki ,99 (AliExpress prekėms)', name: priceRound, widget: boolean, required: false, default: true }
       - { label: 'Savikaina (automatiškai)', name: sourceCost, widget: hidden, required: false }

@@ -50,18 +50,25 @@ AliExpress automatiškai moka JAV doleriais (USD) per PayPal.
 - **Laiškas „DĖMESIO: AliExpress užsakyti nepavyko“** – jame parašyta priežastis. Pataisykite ją ir spauskite **Užsakyti AliExpress** arba užsakykite rankiniu būdu.
 - Bandomieji mokėjimai (Stripe `sk_test_…`, `PAYSERA_TEST=1`) AliExpress **neužsakomi**.
 
-## Kainos – nuo pilnos savikainos
+## Kainos – antkainis lieka po VISŲ išlaidų
 
-AliExpress prekių kaina skaičiuojama automatiškai (`src/lib/pricing.ts`):
+AliExpress prekių kaina skaičiuojama automatiškai (`src/lib/pricing.ts`), kad sumokėjus viską jums liktų antkainis (numatytasis **15 %**):
 
-**savikaina** = prekė (AliExpress kaina su PVM) + pigiausias siuntimas į Lietuvą + **3 € muitas**, jei siunčiama ne iš ES
-**jūsų kaina** = savikaina × (1 + antkainis %) + pastovus priedas, apvalinant iki ,99
+| | |
+|---|---|
+| **savikaina** | prekė (AliExpress kaina su PVM) + pigiausias siuntimas į Lietuvą + **3 € muitas**, jei siunčiama ne iš ES |
+| **pirkimas** | savikaina + PayPal valiutos keitimas (~4 %, Auto-pay moka USD) |
+| **iš pardavimo kainos sumokama** | PVM 21 %, kortelės mokestis (~1,9 % + 0,25 €), pirkimas |
+| **lieka jums** | ≥ pirkimas × antkainis (+ pastovus priedas) |
 
-- Importuojant (/admin/importas) kaina iškart skaičiuojama nuo savikainos su importo puslapyje nustatytu antkainiu.
-- Numatytasis antkainis – **15 %**. Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
+Pavyzdys: savikaina 36,77 € → kaina 54,99 € → PVM 9,54 €, kortelės mokestis 1,29 €, pirkimas 38,24 € → **lieka 5,92 €** (15,5 %).
+
+- Importuojant (/admin/importas) kaina iškart skaičiuojama taip pat, su importo puslapyje nustatytu antkainiu.
+- Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
+- /admin/aliexpress → „Prekės variantai“ rodo kiekvieno varianto savikainą, jūsų kainą ir kiek lieka.
 - Užsakant AliExpress parenkamas tas pats pigiausias siuntimo būdas, nuo kurio skaičiuota kaina.
 - Keli AliExpress variantai be kodo – kaina pagal brangiausią (kad nebūtų nuostolinga); įrašius kodus – kiekvienam variantui sava kaina.
-- Muitas: ES laikinas 3 € muitas siuntoms iki 150 € iš ne ES (nuo 2026-07-01 iki 2028-07-01). Jei pasikeistų – `DUTY_EUR` faile `src/lib/pricing.ts`.
+- Dydžiai (PVM, kortelės mokestis, valiutos keitimas, muitas) – `COSTS` ir `DUTY_EUR` faile `src/lib/pricing.ts`. Jei pardavimams PVM netaikomas – `salesVat: 0`.
 
 ## Kainos ir likučiai – atsinaujina patys
 
