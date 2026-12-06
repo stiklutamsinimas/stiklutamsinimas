@@ -30,6 +30,8 @@ App Secret niekam nerodykite ir neįrašykite į GitHub.
 
 > Programėlė **Online** (patvirtinta 2026-12-06): prieigos raktas galioja 30 d. ir atsinaujina automatiškai, bet ne ilgiau kaip **60 dienų**
 > nuo prijungimo. Tada /admin/aliexpress → **Prijungti iš naujo** (data matoma puslapyje).
+> **Priminimas:** likus 7 d. ir 1 d. (ir jei pasibaigtų) svetainė atsiunčia laišką „Atnaujinkite AliExpress prisijungimą“
+> (kasdien tikrina GitHub Actions `.github/workflows/aliexpress-priminimas.yml` → `/api/aliexpress/priminimas`).
 
 ### 4. (Nebūtina) Automatinis apmokėjimas AliExpress
 
@@ -70,7 +72,7 @@ Jei AliExpress atmestų adresą dėl apskrities („Please select a State/Provin
 | `src/server/shop/aliexpress.ts` | AliExpress API: parašas (HMAC-SHA256), prisijungimas (OAuth), raktų atnaujinimas, `aliexpress.ds.product.get`, `aliexpress.ds.order.create` |
 | `src/server/shop/dropship.ts` | Užsakymų įsiminimas (KV), užsakymas AliExpress po apmokėjimo, laiškai |
 | `src/server/shop/admin.ts` | /admin/aliexpress prisijungimo patikra, apsauginis slapukas |
-| `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti` |
+| `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti`, `priminimas` |
 | `src/pages/admin/aliexpress.astro` | Administravimo puslapis |
 | `src/pages/vidinis/tiekejai.json.ts` | Vidinis tiekėjų sąrašas serveriui (iš naršyklės nepasiekiamas – `functions/vidinis/[[path]].ts`) |
 

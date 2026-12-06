@@ -7,7 +7,7 @@
  */
 import { sendMail } from './email.ts';
 import type { Env } from './env.ts';
-import { accessToken, aeConfigured, getProduct, placeOrder, productIdFromUrl, type AeOrderItem } from './aliexpress.ts';
+import { accessToken, aeConfigured, getProduct, loadToken, placeOrder, productIdFromUrl, type AeOrderItem } from './aliexpress.ts';
 import { countyName, type Catalog, type Customer, type PaymentMethod, type PricedOrder, type SupplierEntry } from '../../lib/shop-core.ts';
 
 const PREFIX = 'uzsakymas:';
@@ -224,4 +224,48 @@ async function notifyOwner(env: Env, catalog: Catalog, o: StoredOrder, test: boo
     body = `Užsakymo ${o.orderNo} tiekėjo prekių automatiškai užsakyti nepavyko:\n${o.ae.note}\n\nKą daryti: pataisykite priežastį ir ${admin} spauskite „Užsakyti AliExpress“ arba užsakykite AliExpress rankiniu būdu.\n\nPrekės:\n${lines}\n\nPirkėjas: ${c.firstName} ${c.lastName}, ${addr}, tel. ${c.phone}, ${c.email}`;
   }
   await sendMail(env, { to: ownerEmail(env, catalog), subject, text: body });
+}
+
+// ---------------------------------------------------------------- Priminimas atnaujinti prisijungimą
+
+const DAY = 24 * 3600 * 1000;
+
+/**
+ * Kasdien (GitHub Actions → /api/aliexpress/priminimas): jei AliExpress prisijungimas greitai baigsis – laiškas savininkui.
+ * Kiekvienas priminimas (likus 7 d., 1 d., pasibaigus) siunčiamas tik kartą. Kartu atnaujina prieigos raktą.
+ */
+export async function remindReconnect(env: Env, catalog: Catalog, now = Date.now()): Promise<{ daysLeft: number | null; sent: string | null }> {
+  if (!aeConfigured(env)) return { daysLeft: null, sent: null };
+  await accessToken(env, now).catch(() => null);
+  const t = await loadToken(env);
+  if (!t?.refreshExpires) return { daysLeft: null, sent: null };
+  const left = t.refreshExpires - now;
+  const daysLeft = Math.ceil(left / DAY);
+  const stage = left <= 0 ? (left > -30 * DAY ? 'baigesi' : null) : left <= DAY ? 'd1' : left <= 7 * DAY ? 'd7' : null;
+  if (!stage) return { daysLeft, sent: null };
+  const flag = `ae:priminimas:${t.refreshExpires}:${stage}`;
+  if (await env.PARDUOTUVE_KV!.get(flag)) return { daysLeft, sent: null };
+  if (!env.RESEND_API_KEY || !env.ORDER_EMAIL_FROM) return { daysLeft, sent: null };
+
+  const admin = `${catalog.shop.url.replace(/\/$/, '')}/admin/aliexpress`;
+  const until = new Date(t.refreshExpires).toLocaleString('lt-LT', { timeZone: 'Europe/Vilnius', dateStyle: 'short', timeStyle: 'short' });
+  const expired = stage === 'baigesi';
+  await sendMail(env, {
+    to: ownerEmail(env, catalog),
+    subject: expired ? 'AliExpress prisijungimas baigėsi – užsakymai neužsakomi automatiškai' : `Atnaujinkite AliExpress prisijungimą (liko ${daysLeft} d.)`,
+    text: `${
+      expired
+        ? `AliExpress prisijungimas baigėsi (${until}). Kol neatnaujinsite, apmokėti užsakymai AliExpress automatiškai NEUŽSAKOMI.`
+        : `AliExpress prisijungimas baigsis ${until}. Po to apmokėti užsakymai nebebus užsakomi AliExpress automatiškai.`
+    }
+
+Kaip atnaujinti (apie 10 sekundžių):
+1. Atidarykite ${admin}
+2. Spauskite „Prijungti iš naujo“.
+3. AliExpress puslapyje spauskite „Authorize“.
+
+Prisijungimas vėl galios 60 dienų. Šį laišką siunčia jūsų svetainė automatiškai.`,
+  });
+  await env.PARDUOTUVE_KV!.put(flag, '1', { expirationTtl: 90 * 24 * 3600 });
+  return { daysLeft, sent: stage };
 }

@@ -1,0 +1,27 @@
+# Kasdien patikrina AliExpress prisijungimą. Likus 7 d., 1 d. ir pasibaigus – svetainė atsiunčia laišką
+# „Atnaujinkite AliExpress prisijungimą“ (žr. docs/aliexpress.md). Paslapčių nereikia.
+name: AliExpress priminimas
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  tikrinti:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Patikrinti AliExpress prisijungimą
+        run: curl -fsS https://stiklutamsinimas.eu/api/aliexpress/priminimas
+
+      # GitHub sustabdo suplanuotus darbus, jei saugykla 60 d. nekeičiama – šis žingsnis to neleidžia
+      - name: Palaikyti suplanuotus darbus įjungtus
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in aliexpress-priminimas.yml savaitinis-atnaujinimas.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable" || true
+          done
