@@ -17,6 +17,6 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
     if (!r) return json({ ok: false, error: `Užsakymas ${orderNo} nerastas.` }, 404);
     return json({ ok: r.status === 'sukurtas', result: r, error: r.status === 'sukurtas' ? undefined : r.note });
   } catch (e) {
-    return json({ ok: false, error: (e as Error).message }, 502);
+    return json({ ok: false, error: (e as Error).message }, 422);
   }
 };

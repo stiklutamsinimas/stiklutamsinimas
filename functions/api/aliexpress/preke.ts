@@ -17,6 +17,6 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
   try {
     return json({ ok: true, product: await getProduct(env, session, id) });
   } catch (e) {
-    return json({ ok: false, error: `AliExpress: ${(e as Error).message}` }, 502);
+    return json({ ok: false, error: `AliExpress: ${(e as Error).message}` }, 422);
   }
 };

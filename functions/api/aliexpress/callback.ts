@@ -6,6 +6,8 @@ import type { Ctx } from '../../../src/server/shop/env.ts';
 import { aeConfigured, createToken } from '../../../src/server/shop/aliexpress.ts';
 import { checkConnectState, clearStateCookie } from '../../../src/server/shop/admin.ts';
 
+// <!--email_off--> – kad Cloudflare nepaslėptų el. pašto adreso (jo atkodavimo skriptą blokuoja šio puslapio CSP)
+
 function page(ok: boolean, text: string) {
   const esc = text.replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' })[c]!);
   return new Response(
@@ -13,7 +15,7 @@ function page(ok: boolean, text: string) {
 <title>AliExpress prijungimas</title>
 <body style="font-family:system-ui,sans-serif;max-width:34rem;margin:3rem auto;padding:0 1rem;line-height:1.6">
 <h1 style="font-size:1.4rem">${ok ? '✅ AliExpress prijungtas' : '❌ AliExpress prijungti nepavyko'}</h1>
-<p>${esc}</p>
+<!--email_off--><p>${esc}</p><!--/email_off-->
 <p><a href="/admin/aliexpress">← Grįžti į AliExpress nustatymus</a></p></body></html>`,
     {
       status: ok ? 200 : 400,
