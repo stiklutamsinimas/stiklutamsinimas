@@ -228,7 +228,7 @@ const field =
       }
     },
   };
-  const settings: Settings = { pct: 100, fixed: 0, round: true, category: 'irankiai', publish: true, ...store.get<Partial<Settings>>(SKEY, {}) };
+  const settings: Settings = { pct: 15, fixed: 0, round: true, category: 'irankiai', publish: true, ...store.get<Partial<Settings>>(SKEY, {}) };
   const loadQueue = () => store.get<Item[]>(QKEY, []);
   const saveQueue = (q: Item[]) => store.set(QKEY, q);
   /** Visada: perskaityti → pakeisti → įrašyti (kad kelios atidarytos kortelės neperrašytų viena kitos) */

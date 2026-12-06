@@ -19,7 +19,7 @@ export interface Markup {
   /** Apvalinti iki ,99 */
   round: boolean;
 }
-export const DEFAULT_MARKUP: Markup = { markup: 100, fixed: 0, round: true };
+export const DEFAULT_MARKUP: Markup = { markup: 15, fixed: 0, round: true };
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
 

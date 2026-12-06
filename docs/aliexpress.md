@@ -58,7 +58,7 @@ AliExpress prekių kaina skaičiuojama automatiškai (`src/lib/pricing.ts`):
 **jūsų kaina** = savikaina × (1 + antkainis %) + pastovus priedas, apvalinant iki ,99
 
 - Importuojant (/admin/importas) kaina iškart skaičiuojama nuo savikainos su importo puslapyje nustatytu antkainiu.
-- Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
+- Numatytasis antkainis – **15 %**. Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
 - Užsakant AliExpress parenkamas tas pats pigiausias siuntimo būdas, nuo kurio skaičiuota kaina.
 - Keli AliExpress variantai be kodo – kaina pagal brangiausią (kad nebūtų nuostolinga); įrašius kodus – kiekvienam variantui sava kaina.
 - Muitas: ES laikinas 3 € muitas siuntoms iki 150 € iš ne ES (nuo 2026-07-01 iki 2028-07-01). Jei pasikeistų – `DUTY_EUR` faile `src/lib/pricing.ts`.

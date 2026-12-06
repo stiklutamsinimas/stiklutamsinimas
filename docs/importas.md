@@ -7,7 +7,7 @@ Prekės iš **AliExpress, Alibaba, Temu, eBay, Amazon** (ir daugumos kitų pardu
 1. Įjunkite prisijungimą su GitHub – žr. `docs/admin-prisijungimas.md`.
 2. Kompiuteryje atidarykite **stiklutamsinimas.eu/admin/importas** → prisijunkite.
 3. Įjunkite žymių juostą (**Ctrl + Shift + B**) ir **nutempkite** mygtuką **„➕ Į mano parduotuvę“** į ją.
-4. Nustatykite **antkainį** (pvz. 100 % = tiekėjo kaina × 2), ar apvalinti iki ,99 ir ar skelbti iškart. Nustatymai įsimenami.
+4. Nustatykite **antkainį** (numatytasis 15 %; pvz. 100 % = tiekėjo kaina × 2), ar apvalinti iki ,99 ir ar skelbti iškart. Nustatymai įsimenami.
 
 ## Kasdien
 
