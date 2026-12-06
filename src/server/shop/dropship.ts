@@ -199,6 +199,13 @@ export function afterPaid(
 
 const ownerEmail = (env: Env, catalog: Catalog) => env.ORDER_EMAIL_TO || catalog.shop.email;
 
+/** Laiškas parduotuvės savininkui (pvz. kainų patikros ataskaita) */
+export async function mailOwner(env: Env, catalog: Catalog, subject: string, text: string): Promise<boolean> {
+  if (!env.RESEND_API_KEY || !env.ORDER_EMAIL_FROM) return false;
+  await sendMail(env, { to: ownerEmail(env, catalog), subject: subject.slice(0, 150), text: text.slice(0, 20000) });
+  return true;
+}
+
 async function notifyOwner(env: Env, catalog: Catalog, o: StoredOrder, test: boolean) {
   if (!env.RESEND_API_KEY || !env.ORDER_EMAIL_FROM) return;
   const c = o.customer;

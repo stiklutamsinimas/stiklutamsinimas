@@ -50,6 +50,19 @@ AliExpress automatiškai moka JAV doleriais (USD) per PayPal.
 - **Laiškas „DĖMESIO: AliExpress užsakyti nepavyko“** – jame parašyta priežastis. Pataisykite ją ir spauskite **Užsakyti AliExpress** arba užsakykite rankiniu būdu.
 - Bandomieji mokėjimai (Stripe `sk_test_…`, `PAYSERA_TEST=1`) AliExpress **neužsakomi**.
 
+## Kainos ir likučiai – atsinaujina patys
+
+Kasdien ryte (GitHub Actions `.github/workflows/aliexpress-kainos.yml` → `scripts/aliexpress-kainos.mjs`) tikrinamos visų prekių su AliExpress nuoroda kainos ir likučiai:
+
+- **AliExpress kaina pasikeitė ≥ 1 %** – jūsų kaina perskaičiuojama tuo pačiu santykiu (antkainis išlieka). Apvalinama kaip buvo: x,99 → x,99, sveiki eurai → sveiki (į viršų). Perbraukta „sena kaina“ – taip pat.
+- **Prekės / varianto AliExpress nebėra** – pažymima „Laikinai neturime“ (nupirkti negalima). Kai vėl atsiranda – grąžinama.
+- **Kaina pasikeitė daugiau nei 2,5 karto** – nekeičiama (gali būti klaida), tik pranešama.
+- Pirmą kartą prekė tik „įsimenama“ (tiekėjo kaina eurais), jūsų kaina nekeičiama.
+- Apie kiekvieną pakeitimą gaunate laišką „AliExpress kainos: … pakeitimai“. Svetainė atsinaujina per kelias minutes.
+
+Ką „neturime“ pažymėjote patys – kainų patikra neliečia. Kainą galite pataisyti /admin – kitą dieną ji bus perskaičiuojama nuo jūsų kainos.
+Paleisti ranka: GitHub → Actions → „AliExpress kainos“ → Run workflow.
+
 ## Prekės su variantais (spalva, dydis)
 
 Jei AliExpress prekė turi kelis variantus, svetainė turi žinoti, kurį pirkti:
@@ -72,7 +85,9 @@ Jei AliExpress atmestų adresą dėl apskrities („Please select a State/Provin
 | `src/server/shop/aliexpress.ts` | AliExpress API: parašas (HMAC-SHA256), prisijungimas (OAuth), raktų atnaujinimas, `aliexpress.ds.product.get`, `aliexpress.ds.order.create` |
 | `src/server/shop/dropship.ts` | Užsakymų įsiminimas (KV), užsakymas AliExpress po apmokėjimo, laiškai |
 | `src/server/shop/admin.ts` | /admin/aliexpress prisijungimo patikra, apsauginis slapukas |
-| `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti`, `priminimas` |
+| `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti`, `priminimas`, `kainos` (tik GitHub Actions, OIDC) |
+| `scripts/aliexpress-kainos.mjs` | Kasdienė kainų ir likučių patikra |
+| `src/server/shop/oidc.ts` | GitHub Actions rakto (OIDC) patikra |
 | `src/pages/admin/aliexpress.astro` | Administravimo puslapis |
 | `src/pages/vidinis/tiekejai.json.ts` | Vidinis tiekėjų sąrašas serveriui (iš naršyklės nepasiekiamas – `functions/vidinis/[[path]].ts`) |
 

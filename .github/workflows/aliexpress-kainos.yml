@@ -1,0 +1,50 @@
+# Kasdien patikrina AliExpress prekių kainas ir likučius (scripts/aliexpress-kainos.mjs):
+# pasikeitus tiekėjo kainai – jūsų kaina perskaičiuojama su tuo pačiu antkainiu, išparduotos pažymimos „neturime“.
+# Pakeitimai įrašomi į saugyklą (svetainė atsinaujina pati), apie juos – laiškas. Paslapčių nereikia (GitHub OIDC).
+name: AliExpress kainos
+
+on:
+  schedule:
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: aliexpress-kainos
+  cancel-in-progress: false
+
+jobs:
+  kainos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: YAML biblioteka
+        run: npm install --prefix "$RUNNER_TEMP/deps" --no-audit --no-fund --silent yaml@2
+
+      - name: Patikrinti kainas
+        env:
+          YAML_FROM: ${{ runner.temp }}/deps/
+          REPORT_FILE: ${{ runner.temp }}/ataskaita.json
+        run: node scripts/aliexpress-kainos.mjs
+
+      - name: Įrašyti pakeitimus
+        run: |
+          if git diff --quiet; then echo "Pakeitimų nėra."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "AliExpress kainų ir likučių atnaujinimas $(date -u +%F)"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+
+      - name: Laiškas apie pakeitimus
+        env:
+          YAML_FROM: ${{ runner.temp }}/deps/
+        run: node scripts/aliexpress-kainos.mjs --report "$RUNNER_TEMP/ataskaita.json"

@@ -198,6 +198,8 @@ collections:
             widget: string
             required: false
             hint: 'Automatiniam užsakymui AliExpress. Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“.'
+          - { label: 'Tiekėjo kaina (automatiškai)', name: sourcePrice, widget: hidden, required: false }
+          - { label: 'Pažymėjo kainų patikra', name: sourceOut, widget: hidden, required: false }
       - label: 'Techniniai duomenys (nebūtina)'
         name: specs
         widget: list
@@ -234,6 +236,8 @@ collections:
         widget: string
         required: false
         hint: 'Tik jei prekė be variantų, o AliExpress turi kelis (spalva, dydis). Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“. Jei AliExpress prekė turi vieną variantą – palikite tuščią.'
+      - { label: 'Kaina sekama nuo', name: sourceSince, widget: hidden, required: false }
+      - { label: 'Pažymėjo kainų patikra', name: sourceOut, widget: hidden, required: false }
       - label: 'Išsamus aprašymas'
         name: body
         widget: markdown
