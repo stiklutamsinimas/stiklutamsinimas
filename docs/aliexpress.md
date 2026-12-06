@@ -28,8 +28,8 @@ App Secret niekam nerodykite ir neįrašykite į GitHub.
 2. **Prijungti AliExpress** → prisijunkite ta AliExpress paskyra, kuria pirksite prekes → patvirtinkite.
 3. Grįžę matysite „✅ AliExpress prijungtas“.
 
-> Kol programėlė yra **Test** būsenos, prisijungimas galioja ~2 dienas (taip nustato AliExpress). Po to – vėl „Prijungti AliExpress“.
-> Kai viskas veiks, App Console → **Apply Online** – patvirtinus prisijungimas galioja ilgai.
+> Programėlė **Online** (patvirtinta 2026-12-06): prieigos raktas galioja 30 d. ir atsinaujina automatiškai, bet ne ilgiau kaip **60 dienų**
+> nuo prijungimo. Tada /admin/aliexpress → **Prijungti iš naujo** (data matoma puslapyje).
 
 ### 4. (Nebūtina) Automatinis apmokėjimas AliExpress
 
