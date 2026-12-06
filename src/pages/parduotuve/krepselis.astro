@@ -12,7 +12,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
 import SocialIcon from '@/components/ui/SocialIcon.astro';
 import { deliveryOptions, shopSettings, shopUrl } from '@/lib/shop';
-import { money } from '@/lib/shop-core';
+import { COUNTIES, money } from '@/lib/shop-core';
 import { features, site } from '@/config/site';
 
 if (!features.shop) return Astro.redirect('/');
@@ -125,9 +125,16 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
                 <input id="c-city" name="city" maxlength="60" autocomplete="address-level2" class={field} />
               </div>
               <div>
-                <label for="c-post" class={label}>Pašto kodas</label>
+                <label for="c-post" class={label}>Pašto kodas<span class="dropship-only" hidden> *</span></label>
                 <input id="c-post" name="postCode" maxlength="12" autocomplete="postal-code" placeholder="LT-40001" class={field} />
               </div>
+            </div>
+            <div class="dropship-only" hidden>
+              <label for="c-region" class={label}>Apskritis *</label>
+              <select id="c-region" name="region" autocomplete="address-level1" class={field}>
+                <option value="">– Pasirinkite –</option>
+                {COUNTIES.map((c) => <option value={c.id}>{c.name}</option>)}
+              </select>
             </div>
           </div>
         </fieldset>
@@ -318,6 +325,8 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
     const type = delivery?.type;
     $('.delivery-pastomatas')!.hidden = type !== 'pastomatas';
     $('.delivery-kurjeris')!.hidden = type !== 'kurjeris';
+    // Pristatymui iš tiekėjo (AliExpress) būtini apskritis ir pašto kodas
+    document.querySelectorAll<HTMLElement>('.dropship-only').forEach((el) => (el.hidden = !delivery?.dropship));
 
     // Apmokėjimo būdai pagal pristatymą
     const allowed = allowedPayments(catalog, delivery, online);
@@ -362,7 +371,9 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
   function readCustomer(): Customer {
     const d = new FormData(form);
     const g = (k: string) => String(d.get(k) ?? '').trim();
-    const type = catalog?.delivery.find((x) => x.id === selectedDelivery())?.type;
+    const delivery = catalog?.delivery.find((x) => x.id === selectedDelivery());
+    const type = delivery?.type;
+    const dropship = Boolean(delivery?.dropship);
     return {
       firstName: g('firstName'),
       lastName: g('lastName'),
@@ -373,12 +384,22 @@ const bankText = shopSettings.bank.iban ? 'Rekvizitus pamatysite iškart po užs
       address: type === 'pastomatas' ? g('locker') : type === 'kurjeris' ? g('address') : '',
       city: type === 'kurjeris' ? g('city') : '',
       postCode: type === 'kurjeris' ? g('postCode') : '',
+      region: dropship ? g('region') : '',
     };
   }
 
   function localCheck(): string | null {
-    const type = catalog?.delivery.find((x) => x.id === selectedDelivery())?.type;
-    const required = ['firstName', 'lastName', 'phone', 'email', ...(type === 'pastomatas' ? ['locker'] : []), ...(type === 'kurjeris' ? ['address', 'city'] : [])];
+    const delivery = catalog?.delivery.find((x) => x.id === selectedDelivery());
+    const type = delivery?.type;
+    const required = [
+      'firstName',
+      'lastName',
+      'phone',
+      'email',
+      ...(type === 'pastomatas' ? ['locker'] : []),
+      ...(type === 'kurjeris' ? ['address', 'city'] : []),
+      ...(delivery?.dropship ? ['postCode', 'region'] : []),
+    ];
     for (const name of required) {
       const el = form.querySelector<HTMLInputElement>(`[name="${name}"]`);
       if (el && !el.value.trim()) {

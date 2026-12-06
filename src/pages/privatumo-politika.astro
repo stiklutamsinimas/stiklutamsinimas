@@ -37,7 +37,8 @@ const tags = [(google || ga) && 'Google', meta && 'Meta'].filter(Boolean).join('
             <p>
               Pateikiant užsakymą prašome vardo, pavardės, telefono, el. pašto ir (jei prekes siunčiame) pristatymo adreso ar paštomato. Šiuos
               duomenis naudojame tik užsakymui įvykdyti, susisiekti su jumis ir apskaitai; saugome tiek, kiek reikalauja apskaitos įstatymai.
-              Užsakymas mums ateina el. paštu – svetainėje jis nesaugomas.
+              Užsakymas mums ateina el. paštu. Užsakymai su prekėmis, siunčiamomis tiesiai iš tiekėjo, papildomai iki 120 dienų saugomi
+              apsaugotoje Cloudflare saugykloje – kad apmokėtą užsakymą galėtume perduoti tiekėjui.
             </p>
             <ul>
               <li><strong>Resend</strong> – išsiunčia užsakymo patvirtinimo laiškus.</li>
@@ -51,6 +52,10 @@ const tags = [(google || ga) && 'Google', meta && 'Meta'].filter(Boolean).join('
                 307639352), todėl Jūsų asmeninė informacija, reikalinga mokėjimo įvykdymui ir patvirtinimui, bus perduodama Maksekeskus AS.
               </li>
               <li><strong>Vežėjai</strong> (LP Express, Omniva, DPD) – gauna tik siuntai pristatyti reikalingus duomenis.</li>
+              <li>
+                <strong>AliExpress</strong> (tiekėjas) – jei perkate prekę, siunčiamą tiesiai iš tiekėjo, jam perduodame vardą, pavardę, telefoną
+                ir pristatymo adresą, kad prekė būtų išsiųsta jums.
+              </li>
             </ul>
           </>
         )

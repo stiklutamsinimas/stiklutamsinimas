@@ -193,6 +193,11 @@ collections:
           - { label: 'Pavadinimas', name: name, widget: string }
           - { label: 'Kaina, € (jei kitokia)', name: price, widget: number, value_type: float, min: 0, step: 0.01, required: false }
           - { label: 'Turime', name: inStock, widget: boolean, default: true }
+          - label: 'AliExpress varianto kodas (nerodoma pirkėjams)'
+            name: sourceSku
+            widget: string
+            required: false
+            hint: 'Automatiniam užsakymui AliExpress. Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“.'
       - label: 'Techniniai duomenys (nebūtina)'
         name: specs
         widget: list
@@ -224,6 +229,11 @@ collections:
         hint: 'Įjungta – krepšelyje šiai prekei siūlomas tik pristatymas iš tiekėjo (žr. Nustatymai → Parduotuvė → „Pristatymas iš tiekėjo“). Jei laukas nenustatytas – įjungta, kai įrašyta tiekėjo nuoroda.'
       - { label: 'Tiekėjo kaina (nerodoma pirkėjams)', name: sourcePrice, widget: number, value_type: float, min: 0, step: 0.01, required: false }
       - { label: 'Tiekėjo kainos valiuta', name: sourceCurrency, widget: string, required: false, hint: 'Pvz. EUR, USD' }
+      - label: 'AliExpress varianto kodas (nerodoma pirkėjams)'
+        name: sourceSku
+        widget: string
+        required: false
+        hint: 'Tik jei prekė be variantų, o AliExpress turi kelis (spalva, dydis). Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“. Jei AliExpress prekė turi vieną variantą – palikite tuščią.'
       - label: 'Išsamus aprašymas'
         name: body
         widget: markdown

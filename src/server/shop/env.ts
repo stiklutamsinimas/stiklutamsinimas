@@ -27,11 +27,37 @@ export interface Env {
   /** Prisijungimas prie /admin su GitHub (GitHub → Settings → Developer settings → OAuth Apps). Žr. docs/admin-prisijungimas.md */
   GITHUB_CLIENT_ID?: string;
   GITHUB_CLIENT_SECRET?: string;
+  /**
+   * Cloudflare KV saugykla (Settings → Bindings → KV namespace, pavadinimas „PARDUOTUVE_KV“):
+   * AliExpress prisijungimo raktai ir tiekėjo prekių užsakymai (automatiniam užsakymui AliExpress). Žr. docs/aliexpress.md
+   */
+  PARDUOTUVE_KV?: KVNamespace;
+  /** AliExpress Open Platform programėlės slaptas raktas (App Secret) – tipas Secret */
+  ALIEXPRESS_APP_SECRET?: string;
+  /** Programėlės numeris (App Key). Nenustačius – 564076 */
+  ALIEXPRESS_APP_KEY?: string;
+  /** '1' – AliExpress užsakymus apmokėti automatiškai (reikia AliExpress „Auto-pay“ su PayPal). Kitaip – apmokate patys AliExpress */
+  ALIEXPRESS_AUTO_PAY?: string;
+}
+
+/** Cloudflare KV (tik naudojami metodai) */
+export interface KVNamespace {
+  get(key: string, type: 'json'): Promise<unknown>;
+  get(key: string): Promise<string | null>;
+  put(key: string, value: string, options?: { expirationTtl?: number; metadata?: unknown }): Promise<void>;
+  delete(key: string): Promise<void>;
+  list<M = unknown>(options?: {
+    prefix?: string;
+    limit?: number;
+    cursor?: string;
+  }): Promise<{ keys: { name: string; metadata?: M }[]; list_complete: boolean; cursor?: string }>;
 }
 
 export interface Ctx {
   request: Request;
   env: Env;
+  /** Darbas po atsakymo (pvz. užsakymas AliExpress, kad Stripe nelauktų) */
+  waitUntil?: (p: Promise<unknown>) => void;
 }
 
 export const json = (data: unknown, status = 200) =>

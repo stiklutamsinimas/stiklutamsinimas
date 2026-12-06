@@ -61,6 +61,7 @@ Nauja nuotrauka: įkelkite `.jpg` į aplanką (pavadinimas mažosiomis raidėmis
 
 - Parduotuvė, prekės, pristatymas, mokėjimai – [docs/parduotuve.md](docs/parduotuve.md).
 - Prekių importas iš AliExpress, Alibaba, Temu, eBay, Amazon su antkainiu – **stiklutamsinimas.eu/admin/importas**, instrukcija [docs/importas.md](docs/importas.md).
+- Automatiniai užsakymai AliExpress (dropshipping) apmokėjus – **stiklutamsinimas.eu/admin/aliexpress**, instrukcija [docs/aliexpress.md](docs/aliexpress.md).
 
 ## Google atsiliepimai ir Instagram įrašai
 

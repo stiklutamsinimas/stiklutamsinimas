@@ -1,0 +1,77 @@
+# AliExpress automatiniai užsakymai (dropshipping) – stiklutamsinimas.eu/admin/aliexpress
+
+Kai klientas apmoka tiekėjo (AliExpress) prekę kortele ar el. bankininkyste, svetainė **pati sukuria užsakymą jūsų AliExpress paskyroje kliento adresu**. Prekė keliauja tiesiai klientui. Jums atkeliauja laiškas su AliExpress užsakymo numeriu, o jei nepavyko – su priežastimi.
+
+AliExpress programėlė: **Stiklu Tamsinimas Shop**, App Key **564076** (openservice.aliexpress.com → App Console).
+
+## Vieną kartą – nustatymai
+
+### 1. Cloudflare: KV saugykla
+
+1. **Cloudflare → Storage & Databases → KV → Create** (Workers KV), pavadinimas `parduotuve` → Create.
+2. **Workers & Pages → stiklutamsinimas → Settings → Bindings → Add → KV namespace**:
+   Variable name **`PARDUOTUVE_KV`**, KV namespace – `parduotuve` → Save.
+
+Čia saugomas AliExpress prisijungimas ir užsakymai su tiekėjo prekėmis (120 d.).
+
+### 2. Cloudflare: AliExpress slaptas raktas
+
+1. **openservice.aliexpress.com → App Console → Stiklu Tamsinimas Shop → Manage → App Secret → View** – nukopijuokite.
+2. **Cloudflare → stiklutamsinimas → Settings → Variables and Secrets → Add**: tipas **Secret**, pavadinimas **`ALIEXPRESS_APP_SECRET`**, reikšmė – nukopijuotas raktas.
+3. **Deployments → naujausias → Retry deployment** (nustatymai įsigalioja po naujo diegimo).
+
+App Secret niekam nerodykite ir neįrašykite į GitHub.
+
+### 3. Prijunkite AliExpress paskyrą
+
+1. **stiklutamsinimas.eu/admin/aliexpress** → prisijunkite su GitHub (kaip /admin).
+2. **Prijungti AliExpress** → prisijunkite ta AliExpress paskyra, kuria pirksite prekes → patvirtinkite.
+3. Grįžę matysite „✅ AliExpress prijungtas“.
+
+> Kol programėlė yra **Test** būsenos, prisijungimas galioja ~2 dienas (taip nustato AliExpress). Po to – vėl „Prijungti AliExpress“.
+> Kai viskas veiks, App Console → **Apply Online** – patvirtinus prisijungimas galioja ilgai.
+
+### 4. (Nebūtina) Automatinis apmokėjimas AliExpress
+
+Be jo AliExpress užsakymas sukuriamas **neapmokėtas** – apmokate patys: aliexpress.com → Mano užsakymai → „Laukia apmokėjimo“ (galima kelis iš karto).
+
+Kad apmokėtų automatiškai:
+1. AliExpress paskyroje įjunkite **Auto-pay** ir susiekite **PayPal** (AliExpress Open Platform dokumentacija → DropShippers → FAQ → „How to use API Pay“). Tai darote patys.
+2. Cloudflare kintamasis **`ALIEXPRESS_AUTO_PAY`** = `1` → Retry deployment.
+
+AliExpress automatiškai moka JAV doleriais (USD) per PayPal.
+
+## Kasdien
+
+- **Kortele / el. bankininkyste apmokėti užsakymai** – užsakomi automatiškai. Gaunate laišką „AliExpress užsakymas sukurtas“ (be Auto-pay – apmokėkite jį AliExpress).
+- **Pavedimu apmokėti** – gavę pinigus, /admin/aliexpress → užsakymas → **Užsakyti AliExpress**.
+- **Laiškas „DĖMESIO: AliExpress užsakyti nepavyko“** – jame parašyta priežastis. Pataisykite ją ir spauskite **Užsakyti AliExpress** arba užsakykite rankiniu būdu.
+- Bandomieji mokėjimai (Stripe `sk_test_…`, `PAYSERA_TEST=1`) AliExpress **neužsakomi**.
+
+## Prekės su variantais (spalva, dydis)
+
+Jei AliExpress prekė turi kelis variantus, svetainė turi žinoti, kurį pirkti:
+1. /admin/aliexpress → **Prekės variantai** → įklijuokite prekės AliExpress nuorodą → **Rodyti variantus**.
+2. Nukopijuokite reikiamo varianto **kodą** (pvz. `14:193#Black;5:100014064`).
+3. /admin → Parduotuvė – prekės → prekė → **AliExpress varianto kodas** (prekei) arba prie kiekvieno jūsų varianto → Save.
+
+Jei AliExpress prekė turi vieną variantą – nieko įrašyti nereikia.
+
+## Pirkėjo adresas
+
+Pristatymui iš tiekėjo krepšelyje privalomi: adresas, miestas, **pašto kodas** ir **apskritis** (AliExpress be jų užsakymo nepriima). Telefonas siunčiamas su +370.
+
+Jei AliExpress atmestų adresą dėl apskrities („Please select a State/Province/County“) – pataisykite pavadinimus `src/server/shop/aliexpress.ts` → `AE_PROVINCES` (arba parašykite man).
+
+## Techniškai
+
+| Failas | Kas |
+|---|---|
+| `src/server/shop/aliexpress.ts` | AliExpress API: parašas (HMAC-SHA256), prisijungimas (OAuth), raktų atnaujinimas, `aliexpress.ds.product.get`, `aliexpress.ds.order.create` |
+| `src/server/shop/dropship.ts` | Užsakymų įsiminimas (KV), užsakymas AliExpress po apmokėjimo, laiškai |
+| `src/server/shop/admin.ts` | /admin/aliexpress prisijungimo patikra, apsauginis slapukas |
+| `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti` |
+| `src/pages/admin/aliexpress.astro` | Administravimo puslapis |
+| `src/pages/vidinis/tiekejai.json.ts` | Vidinis tiekėjų sąrašas serveriui (iš naršyklės nepasiekiamas – `functions/vidinis/[[path]].ts`) |
+
+Callback URL AliExpress programėlėje: `https://stiklutamsinimas.eu/api/aliexpress/callback`.

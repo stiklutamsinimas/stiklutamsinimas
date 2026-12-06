@@ -104,7 +104,15 @@ const produktai = defineCollection({
       /** Variantai, pvz. tamsumas (5 %, 15 %, 35 %) ar plotis (76 cm, 152 cm). Kaina neprivaloma – tada imama pagrindinė */
       variantLabel: z.string().nullish(),
       variants: z
-        .array(z.object({ name: z.string().min(1), price: z.number().nonnegative().nullish(), inStock: z.boolean().default(true) }))
+        .array(
+          z.object({
+            name: z.string().min(1),
+            price: z.number().nonnegative().nullish(),
+            inStock: z.boolean().default(true),
+            /** AliExpress varianto kodas (sku_attr) – automatiniam užsakymui. Žr. /admin/aliexpress */
+            sourceSku: z.string().nullish(),
+          }),
+        )
         .nullish()
         .transform((v) => v ?? []),
       /** Techniniai duomenys, pvz. „Šviesos pralaidumas: 35 %“ */
@@ -124,6 +132,8 @@ const produktai = defineCollection({
       source: z.string().nullish(),
       sourcePrice: z.number().nullish(),
       sourceCurrency: z.string().nullish(),
+      /** AliExpress varianto kodas (sku_attr), kai prekė be variantų. Tuščia – jei AliExpress prekė turi vieną variantą */
+      sourceSku: z.string().nullish(),
       /** Siunčiama tiesiai iš tiekėjo – krepšelyje siūlomas tik pristatymas iš tiekėjo. Nenustatyta – taip, jei yra tiekėjo nuoroda */
       dropship: z.boolean().nullish(),
     }),

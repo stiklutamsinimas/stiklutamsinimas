@@ -6,6 +6,7 @@
  */
 import { emailEnabled, json, loadCatalog, onlineMethods, type Ctx } from '../../src/server/shop/env.ts';
 import { notifyNewOrder } from '../../src/server/shop/notify.ts';
+import { saveDropshipOrder } from '../../src/server/shop/dropship.ts';
 import { payseraPaymentUrl } from '../../src/server/shop/paysera.ts';
 import { stripeCheckoutUrl } from '../../src/server/shop/stripe.ts';
 import {
@@ -29,6 +30,7 @@ const clean = (c: Partial<Customer>): Customer => {
     address: s(c.address),
     city: s(c.city),
     postCode: s(c.postCode),
+    region: s(c.region),
     company: s(c.company),
     comment: typeof c.comment === 'string' ? c.comment.trim().slice(0, 1000) : '',
   };
@@ -67,6 +69,8 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
 
   const orderNo = newOrderNo();
   const text = orderText(order, customer, body.payment, orderNo);
+  // Tiekėjo (AliExpress) prekės – įsimenamos, kad apmokėjus būtų užsakytos automatiškai (žr. docs/aliexpress.md)
+  await saveDropshipOrder(env, catalog, { orderNo, order, customer, payment: body.payment });
   const origin = new URL(request.url).origin;
   const base = { ok: true, orderNo, total: order.total };
 

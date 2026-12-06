@@ -53,6 +53,14 @@ export interface Catalog {
   shop: { name: string; email: string; phone: string; url: string };
 }
 
+/** Vidinis tiekėjų sąrašas serveriui (/vidinis/tiekejai.json): kur ir kokį variantą užsakyti */
+export interface SupplierEntry {
+  id: string;
+  source: string;
+  sourceSku: string | null;
+  variants: { name: string; sourceSku: string | null }[];
+}
+
 export interface CartLine {
   id: string;
   /** Varianto pavadinimas arba '' */
@@ -78,9 +86,29 @@ export interface Customer {
   address: string;
   city: string;
   postCode: string;
+  /** Apskritis (COUNTIES id) – tik pristatymui iš tiekėjo (AliExpress reikalauja) */
+  region: string;
   company: string;
   comment: string;
 }
+
+/** Lietuvos apskritys – pristatymo iš tiekėjo adresui (AliExpress be jos užsakymo nepriima) */
+export const COUNTIES = [
+  { id: 'alytaus', name: 'Alytaus apskritis' },
+  { id: 'kauno', name: 'Kauno apskritis' },
+  { id: 'klaipedos', name: 'Klaipėdos apskritis' },
+  { id: 'marijampoles', name: 'Marijampolės apskritis' },
+  { id: 'panevezio', name: 'Panevėžio apskritis' },
+  { id: 'siauliu', name: 'Šiaulių apskritis' },
+  { id: 'taurages', name: 'Tauragės apskritis' },
+  { id: 'telsiu', name: 'Telšių apskritis' },
+  { id: 'utenos', name: 'Utenos apskritis' },
+  { id: 'vilniaus', name: 'Vilniaus apskritis' },
+] as const;
+
+export const countyName = (id: string) => COUNTIES.find((c) => c.id === id)?.name ?? '';
+/** Lietuvos pašto kodas: 12345 arba LT-12345 */
+export const LT_POST_CODE = /^(LT-?)?\d{5}$/i;
 
 export interface OrderRequest {
   items: CartLine[];
@@ -199,7 +227,7 @@ export function orderText(o: PricedOrder, c: Customer, payment: PaymentMethod, o
       ? ''
       : o.delivery.type === 'pastomatas'
         ? `Paštomatas: ${c.address}`
-        : `Adresas: ${[c.address, c.postCode, c.city].filter(Boolean).join(', ')}`;
+        : `Adresas: ${[c.address, c.postCode, c.city, countyName(c.region)].filter(Boolean).join(', ')}`;
   const block = (lines: string[]) => lines.filter(Boolean).join('\n');
   return [
     orderNo ? `UŽSAKYMAS ${orderNo}` : 'UŽSAKYMAS',
@@ -232,7 +260,11 @@ export function validateCustomer(c: Partial<Customer> | undefined, delivery: Del
   if (!str(c.email, 120) || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(c.email!.trim())) return 'Įrašykite teisingą el. pašto adresą.';
   if (delivery.type === 'pastomatas' && !str(c.address, 160)) return 'Nurodykite paštomatą.';
   if (delivery.type === 'kurjeris' && (!str(c.address, 160) || !str(c.city, 60))) return 'Nurodykite pristatymo adresą ir miestą.';
-  for (const k of ['company', 'postCode', 'comment', 'city', 'address'] as const) {
+  if (delivery.dropship) {
+    if (!COUNTIES.some((k) => k.id === c.region)) return 'Pasirinkite apskritį.';
+    if (!LT_POST_CODE.test(String(c.postCode ?? '').replace(/\s/g, ''))) return 'Įrašykite pašto kodą (5 skaitmenys, pvz. 40001).';
+  }
+  for (const k of ['company', 'postCode', 'comment', 'city', 'address', 'region'] as const) {
     const v = c[k];
     if (v !== undefined && (typeof v !== 'string' || v.length > (k === 'comment' ? 1000 : 160))) return 'Per ilgas tekstas formoje.';
   }

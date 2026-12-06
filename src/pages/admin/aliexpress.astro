@@ -1,0 +1,354 @@
+---
+/**
+ * ALIEXPRESS (dropshipping): paskyros prijungimas, prekių variantų kodai, tiekėjo užsakymų būsena.
+ * Serveris – functions/api/aliexpress/*, instrukcija – docs/aliexpress.md.
+ * Puslapis /admin/* – neindeksuojamas. Prisijungimas – tas pats GitHub kaip /admin ir /admin/importas.
+ */
+import '@fontsource-variable/manrope';
+import '@/styles/global.css';
+
+const field =
+  'mt-1.5 block w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text transition focus:border-primary focus:ring-4 focus:ring-primary/15 focus:outline-none';
+---
+
+<!doctype html>
+<html lang="lt" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>AliExpress | stiklutamsinimas.eu</title>
+    <link rel="icon" href="/favicon.ico" />
+    <script is:inline src="/tema.js"></script>
+  </head>
+  <body class="min-h-dvh bg-bg text-text">
+    <header class="border-b border-border bg-card/70">
+      <div class="container-site flex flex-wrap items-center justify-between gap-3 py-4">
+        <div>
+          <p class="text-xs font-bold tracking-[0.16em] text-muted uppercase">stiklutamsinimas.eu · administravimas</p>
+          <h1 class="text-2xl">AliExpress užsakymai</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-sm">
+          <a href="/admin" class="btn btn-outline !px-4 !py-2 text-sm">← Turinio redaktorius</a>
+          <a href="/admin/importas" class="btn btn-outline !px-4 !py-2 text-sm">Prekių importas</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container-site grid gap-6 py-8">
+      <!-- GitHub prisijungimas -->
+      <section class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-lg">1. Prisijungimas prie svetainės</h2>
+            <p class="login-status mt-1 text-sm text-muted">Tikrinama…</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="login-btn btn btn-primary !py-2.5 text-sm" hidden>Prisijungti su GitHub</button>
+            <button type="button" class="logout-btn btn btn-outline !py-2.5 text-sm" hidden>Atsijungti</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- AliExpress ryšys -->
+      <section class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div class="min-w-0 flex-1">
+            <h2 class="text-lg">2. AliExpress paskyra</h2>
+            <p class="ae-status mt-1 text-sm text-muted">Prisijunkite (1 žingsnis).</p>
+            <ul class="ae-checks mt-3 grid gap-1 text-sm"></ul>
+          </div>
+          <button type="button" class="connect-btn btn btn-primary !py-2.5 text-sm" disabled>Prijungti AliExpress</button>
+        </div>
+        <p class="mt-4 rounded-xl bg-soft px-4 py-3 text-xs text-muted">
+          Prijungimas leidžia svetainei jūsų AliExpress paskyroje sukurti užsakymą kliento adresu, kai klientas apmoka tiekėjo prekę.
+          Kol AliExpress programėlė yra „Test“ būsenos, prisijungimas galioja ~2 dienas – po to spauskite „Prijungti AliExpress“ dar kartą
+          (po AliExpress patvirtinimo „Online“ galioja ilgai). Instrukcija – <code>docs/aliexpress.md</code>.
+        </p>
+      </section>
+
+      <!-- Variantų kodai -->
+      <section class="card p-5 sm:p-6">
+        <h2 class="text-lg">3. Prekės variantai (AliExpress varianto kodas)</h2>
+        <p class="mt-1 text-sm text-muted">
+          Jei AliExpress prekė turi kelis variantus (spalva, dydis, ilgis), automatinis užsakymas turi žinoti, kurį pirkti.
+          Įklijuokite prekės nuorodą, nukopijuokite reikiamo varianto kodą ir įrašykite jį /admin → prekė → „AliExpress varianto kodas“
+          (prekei arba jos variantui). Jei prekė turi vieną variantą – nieko įrašyti nereikia.
+        </p>
+        <div class="mt-3 flex flex-col gap-2 sm:flex-row">
+          <input type="url" class:list={[field, 'product-url !mt-0 flex-1']} placeholder="https://www.aliexpress.com/item/1005….html" />
+          <button type="button" class="product-btn btn btn-outline !py-2.5 text-sm">Rodyti variantus</button>
+        </div>
+        <p class="product-status mt-2 text-sm text-muted" role="status"></p>
+        <div class="product-out mt-3 overflow-x-auto"></div>
+      </section>
+
+      <!-- Užsakymai -->
+      <section class="card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-lg">4. Užsakymai su tiekėjo prekėmis</h2>
+          <button type="button" class="refresh-btn btn btn-outline !px-4 !py-2 text-sm">Atnaujinti</button>
+        </div>
+        <p class="mt-1 text-sm text-muted">
+          Apmokėti kortele ar el. bankininkyste užsakomi automatiškai. Apmokėtus pavedimu – užsakykite mygtuku „Užsakyti AliExpress“, kai gausite pinigus.
+        </p>
+        <div class="orders mt-4 overflow-x-auto text-sm"><p class="text-muted">—</p></div>
+      </section>
+    </main>
+
+    <div class="toast fixed top-4 left-1/2 z-50 hidden max-w-md -translate-x-1/2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-on-primary shadow-lg" role="status"></div>
+  </body>
+</html>
+
+<script>
+  const REPO = 'stiklutamsinimas/stiklutamsinimas';
+  const TKEY = 'importas-gh-token';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const date = (ms: number) => (ms ? new Date(ms).toLocaleString('lt-LT', { dateStyle: 'short', timeStyle: 'short' }) : '–');
+  const money = (cents: number) => `${(cents / 100).toFixed(2).replace('.', ',')} €`;
+
+  let toastTimer = 0;
+  function toast(msg: string) {
+    const t = $('.toast');
+    t.textContent = msg;
+    t.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => t.classList.add('hidden'), 5000);
+  }
+
+  // ---------- GitHub prisijungimas (kaip /admin/importas)
+  let token = '';
+  const stored = (k: string) => {
+    try {
+      return localStorage.getItem(k);
+    } catch {
+      return null;
+    }
+  };
+  function candidates(): string[] {
+    const list: string[] = [];
+    try {
+      const sv = JSON.parse(stored('sveltia-cms.user') || 'null')?.token;
+      if (sv) list.push(sv);
+    } catch {
+      /* nėra */
+    }
+    try {
+      const own = JSON.parse(stored(TKEY) || 'null');
+      if (own) list.push(own);
+    } catch {
+      /* nėra */
+    }
+    return list;
+  }
+  async function verify(t: string): Promise<string | null> {
+    const h = { Authorization: `Bearer ${t}`, Accept: 'application/vnd.github+json' };
+    const r = await fetch(`https://api.github.com/repos/${REPO}`, { headers: h }).catch(() => null);
+    if (!r?.ok) return null;
+    const repo = await r.json();
+    if (!repo.permissions?.push) return null;
+    const u = await fetch('https://api.github.com/user', { headers: h })
+      .then((x) => x.json())
+      .catch(() => ({}));
+    return u.login || 'GitHub';
+  }
+  async function useToken(t: string, remember: boolean) {
+    const who = t ? await verify(t) : null;
+    token = who ? t : '';
+    if (who && remember) {
+      try {
+        localStorage.setItem(TKEY, JSON.stringify(t));
+      } catch {
+        /* nebūtina */
+      }
+    }
+    $('.login-status').textContent = who ? `✓ Prisijungta kaip ${who}.` : 'Prisijunkite su GitHub paskyra – ta pačia, su kuria valdoma svetainė.';
+    $('.login-btn').hidden = Boolean(who);
+    $('.logout-btn').hidden = !who;
+    if (who) await loadStatus();
+  }
+  function githubLogin(): Promise<string> {
+    return new Promise((resolve, reject) => {
+      const w = window.open(`/api/auth?provider=github&scope=repo&site_id=${location.hostname}`, 'gh-prisijungimas', 'width=640,height=760');
+      if (!w) return reject(new Error('Naršyklė užblokavo prisijungimo langą – leiskite iššokančius langus.'));
+      const onMsg = (e: MessageEvent) => {
+        if (e.origin !== location.origin || typeof e.data !== 'string') return;
+        if (e.data === 'authorizing:github') {
+          (e.source as Window | null)?.postMessage(e.data, e.origin);
+          return;
+        }
+        const m = e.data.match(/^authorization:github:(success|error):([\s\S]*)$/);
+        if (!m) return;
+        window.removeEventListener('message', onMsg);
+        const payload = JSON.parse(m[2]!);
+        if (m[1] === 'success' && payload.token) resolve(payload.token);
+        else reject(new Error(payload.error || 'Nepavyko prisijungti.'));
+      };
+      window.addEventListener('message', onMsg);
+    });
+  }
+  $('.login-btn').addEventListener('click', async () => {
+    try {
+      await useToken(await githubLogin(), true);
+    } catch (err) {
+      toast((err as Error).message);
+    }
+  });
+  $('.logout-btn').addEventListener('click', () => {
+    try {
+      localStorage.removeItem(TKEY);
+    } catch {
+      /* nebūtina */
+    }
+    useToken('', false);
+  });
+
+  async function api<T = Record<string, unknown>>(path: string, body: unknown = {}): Promise<T & { ok: boolean; error?: string }> {
+    const r = await fetch(`/api/aliexpress/${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify(body),
+    });
+    return r.json().catch(() => ({ ok: false, error: `Serverio klaida (${r.status})` }));
+  }
+
+  // ---------- Būsena
+  interface Status {
+    appKey: string;
+    secret: boolean;
+    kv: boolean;
+    email: boolean;
+    autoPay: boolean;
+    connected: boolean;
+    account: string;
+    accessExpires: number;
+    refreshExpires: number;
+    orders: { orderNo: string; status: string; total: number; name: string; paid: boolean }[];
+  }
+  const STATUS_LT: Record<string, string> = {
+    laukia: '⏳ Laukia',
+    sukurtas: '✅ Užsakyta AliExpress',
+    klaida: '❌ Klaida',
+    praleistas: '– Praleista',
+  };
+
+  async function loadStatus() {
+    if (!token) return;
+    const s = await api<Status>('busena');
+    if (!s.ok) {
+      $('.ae-status').textContent = s.error ?? 'Nepavyko gauti būsenos.';
+      return;
+    }
+    const check = (ok: boolean, text: string) => `<li>${ok ? '✅' : '⬜'} ${text}</li>`;
+    $('.ae-checks').innerHTML = [
+      check(s.secret, `Cloudflare: <b>ALIEXPRESS_APP_SECRET</b> (App Key ${esc(s.appKey)})`),
+      check(s.kv, 'Cloudflare: KV saugykla <b>PARDUOTUVE_KV</b>'),
+      check(s.email, 'El. laiškai (Resend) – pranešimai apie AliExpress užsakymus'),
+      check(s.connected, s.connected ? `AliExpress paskyra prijungta${s.account ? `: <b>${esc(s.account)}</b>` : ''}` : 'AliExpress paskyra neprijungta'),
+      check(s.autoPay, s.autoPay ? 'Automatinis apmokėjimas (Auto-pay) įjungtas' : 'Apmokėjimas AliExpress – rankinis (Auto-pay neįjungtas)'),
+    ].join('');
+    $('.ae-status').textContent = s.connected
+      ? `Prijungta. Prisijungimas galioja iki ${date(s.refreshExpires || s.accessExpires)}.`
+      : s.secret && s.kv
+        ? 'Spauskite „Prijungti AliExpress“ ir prisijunkite savo AliExpress pirkėjo paskyra.'
+        : 'Pirmiausia Cloudflare įrašykite trūkstamus nustatymus (žr. docs/aliexpress.md).';
+    const btn = $<HTMLButtonElement>('.connect-btn');
+    btn.disabled = !(s.secret && s.kv);
+    btn.textContent = s.connected ? 'Prijungti iš naujo' : 'Prijungti AliExpress';
+    renderOrders(s.orders);
+  }
+
+  function renderOrders(list: Status['orders']) {
+    if (!list.length) {
+      $('.orders').innerHTML = '<p class="text-muted">Užsakymų su tiekėjo prekėmis dar nėra.</p>';
+      return;
+    }
+    $('.orders').innerHTML = `<table class="w-full text-left">
+      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Nr.</th><th class="pr-3">Pirkėjas</th><th class="pr-3">Suma</th><th class="pr-3">Apmokėta</th><th class="pr-3">AliExpress</th><th></th></tr></thead>
+      <tbody>${list
+        .map(
+          (o) => `<tr class="border-t border-border">
+            <td class="py-2 pr-3 font-semibold">${esc(o.orderNo)}</td>
+            <td class="pr-3">${esc(o.name)}</td>
+            <td class="pr-3">${money(o.total)}</td>
+            <td class="pr-3">${o.paid ? 'Taip' : 'Ne'}</td>
+            <td class="pr-3">${esc(STATUS_LT[o.status] ?? o.status)}</td>
+            <td class="py-2 text-right">${
+              o.status === 'sukurtas' ? '' : `<button type="button" class="order-btn btn btn-outline !px-3 !py-1.5 text-xs" data-order="${esc(o.orderNo)}">Užsakyti AliExpress</button>`
+            }</td>
+          </tr>`,
+        )
+        .join('')}</tbody></table>`;
+  }
+
+  $('.refresh-btn').addEventListener('click', () => (token ? loadStatus() : toast('Pirmiausia prisijunkite.')));
+
+  $('.connect-btn').addEventListener('click', async () => {
+    if (!token) return toast('Pirmiausia prisijunkite (1 žingsnis).');
+    const r = await api<{ url: string }>('prijungti');
+    if (!r.ok || !r.url) return toast(r.error ?? 'Nepavyko pradėti prijungimo.');
+    location.href = r.url;
+  });
+
+  $('.orders').addEventListener('click', async (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.order-btn');
+    if (!btn) return;
+    const no = btn.dataset.order!;
+    if (!confirm(`Užsakyti užsakymo ${no} tiekėjo prekes AliExpress kliento adresu?\n\nSpauskite tik jei klientas jau sumokėjo.`)) return;
+    btn.disabled = true;
+    btn.textContent = 'Užsakoma…';
+    const r = await api<{ result?: { orderIds?: string[] } }>('uzsakyti', { orderNo: no });
+    toast(r.ok ? `Užsakyta AliExpress: ${r.result?.orderIds?.join(', ')}` : `Nepavyko: ${r.error}`);
+    await loadStatus();
+  });
+
+  // ---------- Prekės variantai
+  interface AeProduct {
+    id: string;
+    title: string;
+    skus: { attr: string; label: string; price: string; currency: string; stock: number | null }[];
+  }
+  $('.product-btn').addEventListener('click', async () => {
+    if (!token) return toast('Pirmiausia prisijunkite.');
+    const url = $<HTMLInputElement>('.product-url').value.trim();
+    if (!url) return toast('Įklijuokite AliExpress prekės nuorodą.');
+    $('.product-status').textContent = 'Klausiama AliExpress…';
+    $('.product-out').innerHTML = '';
+    const r = await api<{ product?: AeProduct }>('preke', { url });
+    if (!r.ok || !r.product) {
+      $('.product-status').textContent = r.error ?? 'Nepavyko.';
+      return;
+    }
+    const p = r.product;
+    $('.product-status').textContent =
+      p.skus.length > 1 ? `${p.title} – ${p.skus.length} variantai. Nukopijuokite reikiamo kodą.` : `${p.title} – vienas variantas, kodo įrašyti nereikia.`;
+    $('.product-out').innerHTML = `<table class="w-full text-left text-sm">
+      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Kaina</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
+      <tbody>${p.skus
+        .map(
+          (s) => `<tr class="border-t border-border">
+          <td class="py-2 pr-3">${esc(s.label)}</td>
+          <td class="pr-3 whitespace-nowrap">${esc(s.price)} ${esc(s.currency)}</td>
+          <td class="pr-3">${s.stock ?? '–'}</td>
+          <td><code class="select-all rounded bg-soft px-1.5 py-0.5">${esc(s.attr) || '(tuščia)'}</code>
+            ${s.attr ? `<button type="button" class="copy-btn ml-1 text-xs font-semibold text-link" data-copy="${esc(s.attr)}">Kopijuoti</button>` : ''}</td>
+        </tr>`,
+        )
+        .join('')}</tbody></table>`;
+  });
+  $('.product-out').addEventListener('click', async (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.copy-btn');
+    if (!b) return;
+    await navigator.clipboard.writeText(b.dataset.copy!).catch(() => {});
+    toast('Nukopijuota.');
+  });
+
+  // Pradžia: bandome esamą prisijungimą (/admin arba /admin/importas)
+  (async () => {
+    for (const t of candidates()) {
+      if (await verify(t)) return useToken(t, false);
+    }
+    useToken('', false);
+  })();
+</script>
