@@ -10,6 +10,7 @@
  * App Secret – tik Cloudflare kintamajame ALIEXPRESS_APP_SECRET (Secret), niekada naršyklėje ar GitHub.
  */
 import type { Env, KVNamespace } from './env.ts';
+import { landedCost, type Landed } from '../../lib/pricing.ts';
 
 const GATEWAY = 'https://api-sg.aliexpress.com';
 /** Programėlės numeris (nėra slaptas). Galima pakeisti Cloudflare kintamuoju ALIEXPRESS_APP_KEY */
@@ -192,9 +193,15 @@ export function productIdFromUrl(url: string | null | undefined): string | null 
 export interface AeSku {
   /** sku_attr užsakymui, pvz. „14:193#Black;5:100014064“ („“ – jei prekė turi vieną variantą) */
   attr: string;
+  /** Skaitinis SKU numeris (siuntimo kainai) */
+  skuId: string;
   label: string;
   price: string;
   currency: string;
+  /** Ar kainoje jau yra PVM (AliExpress price_include_tax) */
+  includesTax: boolean;
+  /** Variantas „Ships From“ (pvz. „Spain“), jei toks yra */
+  shipsFrom: string | null;
   stock: number | null;
 }
 export interface AeProduct {
@@ -229,15 +236,95 @@ export async function getProduct(env: Env, session: string, productId: string): 
   const skus = list(r.ae_item_sku_info_dtos).map((s): AeSku => {
     const props = list(s.ae_sku_property_dtos ?? s.aeop_s_k_u_propertys);
     const stock = Number(s.sku_available_stock ?? s.s_k_u_available_stock ?? s.ipm_sku_stock);
+    const ship = props.find((p) => /ship/i.test(String(p.sku_property_name ?? '')));
     return {
       attr: String(s.sku_attr ?? s.id ?? ''),
+      skuId: String(s.sku_id ?? ''),
       label: props.map((p) => `${p.sku_property_name}: ${p.property_value_definition_name || p.sku_property_value}`).join(', ') || 'Vienas variantas',
       price: String(s.offer_sale_price || s.sku_price || ''),
       currency: String(s.currency_code ?? 'EUR'),
+      includesTax: s.price_include_tax === true || s.price_include_tax === 'true',
+      shipsFrom: ship ? String(ship.property_value_definition_name || ship.sku_property_value || '') : null,
       stock: Number.isFinite(stock) ? stock : null,
     };
   });
   return { id: productId, title: String(base.subject ?? ''), skus };
+}
+
+// ---------------------------------------------------------------- Siuntimas ir savikaina
+
+export interface AeShipping {
+  /** logistics_service_name užsakymui, pvz. CAINIAO_STANDARD */
+  code: string;
+  company: string;
+  fee: number;
+  minDays: number | null;
+  maxDays: number | null;
+  /** Iš kur siunčiama (šalies kodas, pvz. CN, ES) */
+  from: string | null;
+}
+
+/** aliexpress.ds.freight.query – siuntimo būdai į Lietuvą (pigiausias pirmas) */
+export async function shippingOptions(env: Env, session: string, productId: string, skuId: string, qty = 1): Promise<AeShipping[]> {
+  const data = await aeCall(env, 'aliexpress.ds.freight.query', session, {
+    queryDeliveryReq: JSON.stringify({ quantity: qty, shipToCountry: 'LT', productId, selectedSkuId: skuId, language: 'en_US', currency: 'EUR', locale: 'en_US' }),
+  });
+  const r = (data.aliexpress_ds_freight_query_response as Json | undefined)?.result as Json | undefined;
+  if (!r || r.success === false) throw new AeError(String(r?.msg ?? 'Siuntimas į Lietuvą negalimas'));
+  const num = (v: unknown) => (v === undefined || v === null || v === '' ? null : Number(String(v).replace(',', '.')));
+  return list(r.delivery_options)
+    .map((o) => ({
+      code: String(o.code ?? ''),
+      company: String(o.company ?? ''),
+      fee: o.free_shipping === true || o.free_shipping === 'true' ? 0 : (num(o.shipping_fee_cent) ?? 0),
+      minDays: num(o.min_delivery_days),
+      maxDays: num(o.max_delivery_days),
+      from: o.ship_from_country ? String(o.ship_from_country).toUpperCase() : null,
+    }))
+    .filter((o) => o.code)
+    .sort((a, b) => a.fee - b.fee || (a.maxDays ?? 99) - (b.maxDays ?? 99));
+}
+
+export interface AeSkuCost extends AeSku {
+  landed: Landed | null;
+  shipping: AeShipping | null;
+  /** Kodėl savikainos nepavyko apskaičiuoti */
+  costError?: string;
+}
+
+/**
+ * Kiekvieno varianto savikaina Lietuvoje: prekė (su PVM) + pigiausias siuntimas + muitas (jei ne iš ES).
+ * Siuntimo kaina klausiama kartą kiekvienai „siunčiama iš“ grupei (kad būtų mažiau užklausų).
+ */
+export async function productCosts(env: Env, session: string, productId: string): Promise<{ product: AeProduct; skus: AeSkuCost[] }> {
+  const product = await getProduct(env, session, productId);
+  const groups = new Map<string, Promise<AeShipping | null>>();
+  const skus: AeSkuCost[] = [];
+  for (const s of product.skus) {
+    const key = s.shipsFrom ?? '';
+    if (!groups.has(key)) {
+      groups.set(
+        key,
+        shippingOptions(env, session, productId, s.skuId).then((o) => o[0] ?? null),
+      );
+    }
+    let shipping: AeShipping | null = null;
+    let costError: string | undefined;
+    try {
+      shipping = await groups.get(key)!;
+      if (!shipping) costError = 'Siuntimas į Lietuvą negalimas';
+    } catch (e) {
+      costError = (e as Error).message;
+    }
+    const price = Number(s.price);
+    skus.push({
+      ...s,
+      shipping,
+      costError,
+      landed: shipping && price > 0 ? landedCost({ price, includesTax: s.includesTax, shipping: shipping.fee, from: shipping.from }) : null,
+    });
+  }
+  return { product, skus };
 }
 
 // ---------------------------------------------------------------- Užsakymai
@@ -298,6 +385,8 @@ export interface AeOrderItem {
   sku: string;
   qty: number;
   memo?: string;
+  /** Siuntimo būdas (pigiausias) – kad savikaina sutaptų su apskaičiuota */
+  shipping?: string;
 }
 
 export interface AeOrderResult {
@@ -320,6 +409,7 @@ export async function placeOrder(
       product_id: Number(i.productId),
       product_count: i.qty,
       sku_attr: i.sku,
+      ...(i.shipping && { logistics_service_name: i.shipping }),
       ...(i.memo && { order_memo: i.memo.slice(0, 200) }),
     })),
   };

@@ -50,23 +50,35 @@ AliExpress automatiškai moka JAV doleriais (USD) per PayPal.
 - **Laiškas „DĖMESIO: AliExpress užsakyti nepavyko“** – jame parašyta priežastis. Pataisykite ją ir spauskite **Užsakyti AliExpress** arba užsakykite rankiniu būdu.
 - Bandomieji mokėjimai (Stripe `sk_test_…`, `PAYSERA_TEST=1`) AliExpress **neužsakomi**.
 
+## Kainos – nuo pilnos savikainos
+
+AliExpress prekių kaina skaičiuojama automatiškai (`src/lib/pricing.ts`):
+
+**savikaina** = prekė (AliExpress kaina su PVM) + pigiausias siuntimas į Lietuvą + **3 € muitas**, jei siunčiama ne iš ES
+**jūsų kaina** = savikaina × (1 + antkainis %) + pastovus priedas, apvalinant iki ,99
+
+- Importuojant (/admin/importas) kaina iškart skaičiuojama nuo savikainos su importo puslapyje nustatytu antkainiu.
+- Antkainį, priedą ir apvalinimą rasite /admin → prekė („Antkainis, % (AliExpress prekėms)“). Kainos lauko AliExpress prekėms keisti neverta – ji perskaičiuojama.
+- Užsakant AliExpress parenkamas tas pats pigiausias siuntimo būdas, nuo kurio skaičiuota kaina.
+- Keli AliExpress variantai be kodo – kaina pagal brangiausią (kad nebūtų nuostolinga); įrašius kodus – kiekvienam variantui sava kaina.
+- Muitas: ES laikinas 3 € muitas siuntoms iki 150 € iš ne ES (nuo 2026-07-01 iki 2028-07-01). Jei pasikeistų – `DUTY_EUR` faile `src/lib/pricing.ts`.
+
 ## Kainos ir likučiai – atsinaujina patys
 
-Kasdien ryte (GitHub Actions `.github/workflows/aliexpress-kainos.yml` → `scripts/aliexpress-kainos.mjs`) tikrinamos visų prekių su AliExpress nuoroda kainos ir likučiai:
+Kasdien ryte ir iškart pakeitus prekes (GitHub Actions `.github/workflows/aliexpress-kainos.yml` → `scripts/aliexpress-kainos.mjs`):
 
-- **AliExpress kaina pasikeitė ≥ 1 %** – jūsų kaina perskaičiuojama tuo pačiu santykiu (antkainis išlieka). Apvalinama kaip buvo: x,99 → x,99, sveiki eurai → sveiki (į viršų). Perbraukta „sena kaina“ – taip pat.
+- **Pasikeitė prekės kaina, siuntimas ar muitas** – jūsų kaina perskaičiuojama.
 - **Prekės / varianto AliExpress nebėra** – pažymima „Laikinai neturime“ (nupirkti negalima). Kai vėl atsiranda – grąžinama.
-- **Kaina pasikeitė daugiau nei 2,5 karto** – nekeičiama (gali būti klaida), tik pranešama.
-- Pirmą kartą prekė tik „įsimenama“ (tiekėjo kaina eurais), jūsų kaina nekeičiama.
-- Apie kiekvieną pakeitimą gaunate laišką „AliExpress kainos: … pakeitimai“. Svetainė atsinaujina per kelias minutes.
+- **Savikaina pasikeitė daugiau nei 2,5 karto** – nekeičiama (gali būti klaida), tik pranešama.
+- Apie pakeitimus gaunate laišką „AliExpress kainos: … pakeitimai“. Svetainė atsinaujina per kelias minutes.
 
-Ką „neturime“ pažymėjote patys – kainų patikra neliečia. Kainą galite pataisyti /admin – kitą dieną ji bus perskaičiuojama nuo jūsų kainos.
+Ką „neturime“ pažymėjote patys – kainų patikra neliečia.
 Paleisti ranka: GitHub → Actions → „AliExpress kainos“ → Run workflow.
 
 ## Prekės su variantais (spalva, dydis)
 
 Jei AliExpress prekė turi kelis variantus, svetainė turi žinoti, kurį pirkti:
-1. /admin/aliexpress → **Prekės variantai** → įklijuokite prekės AliExpress nuorodą → **Rodyti variantus**.
+1. /admin/aliexpress → **Prekės variantai** → įklijuokite prekės AliExpress nuorodą → **Rodyti variantus** (matysite ir kiekvieno varianto savikainą, iš kur siunčiama ir per kiek dienų – rinkitės ES sandėlį, jei yra).
 2. Nukopijuokite reikiamo varianto **kodą** (pvz. `14:193#Black;5:100014064`).
 3. /admin → Parduotuvė – prekės → prekė → **AliExpress varianto kodas** (prekei) arba prie kiekvieno jūsų varianto → Save.
 
@@ -86,7 +98,8 @@ Jei AliExpress atmestų adresą dėl apskrities („Please select a State/Provin
 | `src/server/shop/dropship.ts` | Užsakymų įsiminimas (KV), užsakymas AliExpress po apmokėjimo, laiškai |
 | `src/server/shop/admin.ts` | /admin/aliexpress prisijungimo patikra, apsauginis slapukas |
 | `functions/api/aliexpress/*` | `prijungti`, `callback`, `busena`, `preke`, `uzsakyti`, `priminimas`, `kainos` (tik GitHub Actions, OIDC) |
-| `scripts/aliexpress-kainos.mjs` | Kasdienė kainų ir likučių patikra |
+| `scripts/aliexpress-kainos.mjs` | Kainų ir likučių patikra (kasdien ir pakeitus prekes) |
+| `src/lib/pricing.ts` | Savikaina (prekė + siuntimas + muitas) ir pardavimo kaina |
 | `src/server/shop/oidc.ts` | GitHub Actions rakto (OIDC) patikra |
 | `src/pages/admin/aliexpress.astro` | Administravimo puslapis |
 | `src/pages/vidinis/tiekejai.json.ts` | Vidinis tiekėjų sąrašas serveriui (iš naršyklės nepasiekiamas – `functions/vidinis/[[path]].ts`) |

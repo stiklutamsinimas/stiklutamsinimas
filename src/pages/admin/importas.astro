@@ -134,6 +134,10 @@ const field =
           </label>
         </div>
         <p class="price-example mt-3 text-sm text-muted"></p>
+        <p class="mt-2 rounded-xl bg-soft px-4 py-3 text-xs text-muted">
+          <strong>AliExpress prekėms</strong> (kai AliExpress prijungtas /admin/aliexpress) įkeliant kaina skaičiuojama nuo pilnos savikainos:
+          prekė + siuntimas į Lietuvą + 3 € muitas (jei siunčiama ne iš ES), tada pridedamas šis antkainis. Todėl įkelta kaina gali būti didesnė nei matoma sąraše.
+        </p>
         <button type="button" class="reprice-btn btn btn-outline mt-3 !py-2 text-sm">Perskaičiuoti visų sąrašo prekių kainas</button>
       </section>
 
@@ -737,7 +741,7 @@ const field =
       }
       mutate((q) => Object.assign(q.find((x) => x.id === it.id) ?? {}, { status: 'keliama', message: '' }));
       const skipBuild = n < todo.length - 1;
-      let d: { ok?: boolean; error?: string; url?: string; skippedImages?: number } = {};
+      let d: { ok?: boolean; error?: string; url?: string; skippedImages?: number; price?: number; cost?: number | null } = {};
       try {
         const r = await fetch('/api/importas/issaugoti', {
           method: 'POST',
@@ -758,6 +762,8 @@ const field =
               sourcePrice: it.cost,
               sourceCurrency: it.currency,
               draft: !it.publish,
+              // AliExpress prekėms serveris kainą skaičiuoja nuo savikainos (prekė + siuntimas + muitas) su šiuo antkainiu
+              pricing: { markup: settings.pct, fixed: settings.fixed, round: settings.round },
             },
           }),
         });
@@ -769,7 +775,11 @@ const field =
       if (d.ok) {
         okCount++;
         lastSkipped = skipBuild;
-        const notes = [d.skippedImages ? `${d.skippedImages} nuotr. nepavyko atsisiųsti` : '', it.lt === 'klaida' || it.lt === 'isjungta' ? 'įkelta neišversta' : '']
+        const notes = [
+          d.cost ? `kaina ${String(d.price?.toFixed(2)).replace('.', ',')} € (savikaina su siuntimu ir mokesčiais ${d.cost.toFixed(2).replace('.', ',')} €)` : '',
+          d.skippedImages ? `${d.skippedImages} nuotr. nepavyko atsisiųsti` : '',
+          it.lt === 'klaida' || it.lt === 'isjungta' ? 'įkelta neišversta' : '',
+        ]
           .filter(Boolean)
           .join('; ');
         mutate((q) =>

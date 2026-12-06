@@ -307,8 +307,18 @@ const field =
   interface AeProduct {
     id: string;
     title: string;
-    skus: { attr: string; label: string; price: string; currency: string; stock: number | null }[];
+    skus: {
+      attr: string;
+      label: string;
+      price: string;
+      currency: string;
+      stock: number | null;
+      landed: { item: number; shipping: number; duty: number; total: number; from: string | null } | null;
+      shipping: { company: string; minDays: number | null; maxDays: number | null } | null;
+      costError?: string;
+    }[];
   }
+  const eur = (n: number) => `${n.toFixed(2).replace('.', ',')} €`;
   $('.product-btn').addEventListener('click', async () => {
     if (!token) return toast('Pirmiausia prisijunkite.');
     const url = $<HTMLInputElement>('.product-url').value.trim();
@@ -322,14 +332,23 @@ const field =
     }
     const p = r.product;
     $('.product-status').textContent =
-      p.skus.length > 1 ? `${p.title} – ${p.skus.length} variantai. Nukopijuokite reikiamo kodą.` : `${p.title} – vienas variantas, kodo įrašyti nereikia.`;
+      (p.skus.length > 1 ? `${p.title} – ${p.skus.length} variantai. Nukopijuokite reikiamo kodą.` : `${p.title} – vienas variantas, kodo įrašyti nereikia.`) +
+      ' Savikaina = prekė (su PVM) + pigiausias siuntimas į Lietuvą + 3 € muitas, jei siunčiama ne iš ES. Jūsų kaina = savikaina × antkainis.';
     $('.product-out').innerHTML = `<table class="w-full text-left text-sm">
-      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Kaina</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
+      <thead class="text-xs text-muted uppercase"><tr><th class="py-2 pr-3">Variantas</th><th class="pr-3">Prekė</th><th class="pr-3">Siuntimas</th><th class="pr-3">Muitas</th><th class="pr-3">Savikaina</th><th class="pr-3">Iš kur / dienos</th><th class="pr-3">Likutis</th><th>Kodas</th></tr></thead>
       <tbody>${p.skus
         .map(
           (s) => `<tr class="border-t border-border">
           <td class="py-2 pr-3">${esc(s.label)}</td>
-          <td class="pr-3 whitespace-nowrap">${esc(s.price)} ${esc(s.currency)}</td>
+          ${
+            s.landed
+              ? `<td class="pr-3 whitespace-nowrap">${eur(s.landed.item)}</td>
+                 <td class="pr-3 whitespace-nowrap">${s.landed.shipping ? eur(s.landed.shipping) : 'nemokamas'}</td>
+                 <td class="pr-3 whitespace-nowrap">${s.landed.duty ? eur(s.landed.duty) : '–'}</td>
+                 <td class="pr-3 font-bold whitespace-nowrap">${eur(s.landed.total)}</td>
+                 <td class="pr-3 whitespace-nowrap">${esc(s.landed.from ?? '?')}${s.landed.from && s.landed.duty === 0 ? ' (ES)' : ''}${s.shipping?.maxDays ? ` · ${s.shipping.minDays ?? '?'}–${s.shipping.maxDays} d.` : ''}</td>`
+              : `<td class="pr-3 whitespace-nowrap">${esc(s.price)} ${esc(s.currency)}</td><td colspan="4" class="pr-3 text-red-600">${esc(s.costError || 'Siuntimas į Lietuvą negalimas')}</td>`
+          }
           <td class="pr-3">${s.stock ?? '–'}</td>
           <td><code class="select-all rounded bg-soft px-1.5 py-0.5">${esc(s.attr) || '(tuščia)'}</code>
             ${s.attr ? `<button type="button" class="copy-btn ml-1 text-xs font-semibold text-link" data-copy="${esc(s.attr)}">Kopijuoti</button>` : ''}</td>

@@ -5,9 +5,39 @@
  */
 import { json, type Ctx } from '../../../src/server/shop/env.ts';
 import { bearer, checkPush, commitFiles, emptyCommit, fileExists, type NewFile } from '../../../src/server/shop/github.ts';
-import { downloadImage, normalizeProduct, productMarkdown, productSlug } from '../../../src/server/shop/import.ts';
+import { downloadImage, normalizeProduct, productMarkdown, productSlug, type ImportProduct } from '../../../src/server/shop/import.ts';
+import { accessToken, productCosts, productIdFromUrl } from '../../../src/server/shop/aliexpress.ts';
+import { markupOf, salePrice } from '../../../src/lib/pricing.ts';
+import type { Env } from '../../../src/server/shop/env.ts';
 
-export const onRequestPost = async ({ request }: Ctx) => {
+/**
+ * AliExpress prekė: kaina iškart nuo savikainos (prekė + siuntimas + muitas) × antkainis.
+ * Keli variantai be kodo – pagal brangiausią (kad nebūtų nuostolinga). Nepavykus – paliekama naršyklės kaina
+ * (ją per kelias minutes pataisys kainų patikra – .github/workflows/aliexpress-kainos.yml).
+ */
+async function aliexpressPrice(env: Env, p: ImportProduct): Promise<void> {
+  const id = productIdFromUrl(p.source);
+  if (!id) return;
+  const session = await accessToken(env).catch(() => null);
+  if (!session) return;
+  try {
+    const { skus } = await productCosts(env, session, id);
+    const base = skus.filter((s) => s.landed).sort((a, b) => b.landed!.total - a.landed!.total)[0];
+    if (!base?.landed) return;
+    const l = base.landed;
+    p.price = salePrice(l.total, markupOf({ markup: p.markup ?? undefined, markupFixed: p.markupFixed ?? undefined, priceRound: p.priceRound ?? undefined }));
+    p.sourcePrice = l.item;
+    p.sourceCurrency = 'EUR';
+    p.sourceCost = l.total;
+    p.sourceShipping = l.shipping;
+    p.sourceDuty = l.duty;
+    p.sourceFrom = l.from;
+  } catch (e) {
+    console.error('AliExpress savikainos klaida importuojant', e);
+  }
+}
+
+export const onRequestPost = async ({ request, env }: Ctx) => {
   const token = bearer(request);
   const auth = await checkPush(token);
   if (!auth.ok) return json({ ok: false, error: auth.error }, auth.status);
@@ -30,6 +60,7 @@ export const onRequestPost = async ({ request }: Ctx) => {
   const norm = normalizeProduct(body.product);
   if (!norm.ok) return json({ ok: false, error: norm.error }, 400);
   const p = norm.product;
+  await aliexpressPrice(env, p);
 
   // Unikalus adresas
   let slug = productSlug(p.title);
@@ -60,6 +91,8 @@ export const onRequestPost = async ({ request }: Ctx) => {
       url: `/parduotuve/${p.category}/${slug}`,
       images: paths.length,
       skippedImages: p.images.length - paths.length,
+      price: p.price,
+      cost: p.sourceCost ?? null,
       commit: sha,
     });
   } catch (e) {

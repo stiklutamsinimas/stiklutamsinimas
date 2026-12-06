@@ -199,6 +199,7 @@ collections:
             required: false
             hint: 'Automatiniam užsakymui AliExpress. Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“.'
           - { label: 'Tiekėjo kaina (automatiškai)', name: sourcePrice, widget: hidden, required: false }
+          - { label: 'Savikaina (automatiškai)', name: sourceCost, widget: hidden, required: false }
           - { label: 'Pažymėjo kainų patikra', name: sourceOut, widget: hidden, required: false }
       - label: 'Techniniai duomenys (nebūtina)'
         name: specs
@@ -236,7 +237,20 @@ collections:
         widget: string
         required: false
         hint: 'Tik jei prekė be variantų, o AliExpress turi kelis (spalva, dydis). Kodą nukopijuokite iš /admin/aliexpress → „Prekės variantai“. Jei AliExpress prekė turi vieną variantą – palikite tuščią.'
-      - { label: 'Kaina sekama nuo', name: sourceSince, widget: hidden, required: false }
+      - label: 'Antkainis, % (AliExpress prekėms)'
+        name: markup
+        widget: number
+        value_type: float
+        min: 0
+        required: false
+        hint: 'AliExpress prekių kaina skaičiuojama automatiškai: (prekė + siuntimas + muitas) × (1 + antkainis) + priedas. Norėdami keisti kainą – keiskite antkainį (perskaičiuojama per kelias minutes). Tuščia – 100 %.'
+      - { label: 'Pastovus priedas, € (AliExpress prekėms)', name: markupFixed, widget: number, value_type: float, min: 0, step: 0.01, required: false }
+      - { label: 'Apvalinti iki ,99 (AliExpress prekėms)', name: priceRound, widget: boolean, required: false, default: true }
+      - { label: 'Savikaina (automatiškai)', name: sourceCost, widget: hidden, required: false }
+      - { label: 'Siuntimas (automatiškai)', name: sourceShipping, widget: hidden, required: false }
+      - { label: 'Muitas (automatiškai)', name: sourceDuty, widget: hidden, required: false }
+      - { label: 'Siunčiama iš (automatiškai)', name: sourceFrom, widget: hidden, required: false }
+      - { label: 'Įspėta dėl variantų', name: sourceWarned, widget: hidden, required: false }
       - { label: 'Pažymėjo kainų patikra', name: sourceOut, widget: hidden, required: false }
       - label: 'Išsamus aprašymas'
         name: body

@@ -111,8 +111,9 @@ const produktai = defineCollection({
             inStock: z.boolean().default(true),
             /** AliExpress varianto kodas (sku_attr) – automatiniam užsakymui. Žr. /admin/aliexpress */
             sourceSku: z.string().nullish(),
-            /** Kainų patikra (scripts/aliexpress-kainos.mjs): tiekėjo kaina eurais ir ar „neturime“ pažymėjo ji */
+            /** Kainų patikra (scripts/aliexpress-kainos.mjs): savikaina ir ar „neturime“ pažymėjo ji */
             sourcePrice: z.number().nullish(),
+            sourceCost: z.number().nullish(),
             sourceOut: z.boolean().nullish(),
           }),
         )
@@ -137,9 +138,18 @@ const produktai = defineCollection({
       sourceCurrency: z.string().nullish(),
       /** AliExpress varianto kodas (sku_attr), kai prekė be variantų. Tuščia – jei AliExpress prekė turi vieną variantą */
       sourceSku: z.string().nullish(),
-      /** Kainų patikra (scripts/aliexpress-kainos.mjs): nuo kada sekama kaina, ar „neturime“ pažymėjo ji */
-      sourceSince: z.union([z.string(), z.date()]).nullish(),
+      /** Kainodara (src/lib/pricing.ts): kaina = savikaina × (1 + markup %) + markupFixed, apvalinant iki ,99 (priceRound) */
+      markup: z.number().nonnegative().nullish(),
+      markupFixed: z.number().nonnegative().nullish(),
+      priceRound: z.boolean().nullish(),
+      /** Kainų patikra (scripts/aliexpress-kainos.mjs): savikaina = prekė + siuntimas + muitas; iš kur siunčiama */
+      sourceCost: z.number().nullish(),
+      sourceShipping: z.number().nullish(),
+      sourceDuty: z.number().nullish(),
+      sourceFrom: z.string().nullish(),
       sourceOut: z.boolean().nullish(),
+      sourceWarned: z.boolean().nullish(),
+      sourceSince: z.union([z.string(), z.date()]).nullish(),
       /** Siunčiama tiesiai iš tiekėjo – krepšelyje siūlomas tik pristatymas iš tiekėjo. Nenustatyta – taip, jei yra tiekėjo nuoroda */
       dropship: z.boolean().nullish(),
     }),

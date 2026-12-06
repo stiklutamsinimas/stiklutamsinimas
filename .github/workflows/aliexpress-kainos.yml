@@ -1,11 +1,14 @@
-# Kasdien patikrina AliExpress prekių kainas ir likučius (scripts/aliexpress-kainos.mjs):
-# pasikeitus tiekėjo kainai – jūsų kaina perskaičiuojama su tuo pačiu antkainiu, išparduotos pažymimos „neturime“.
+# AliExpress prekių kainos ir likučiai (scripts/aliexpress-kainos.mjs): kaina = (prekė + siuntimas + muitas) × antkainis,
+# išparduotos pažymimos „neturime“. Kasdien ir iškart pakeitus prekes (importas, /admin).
 # Pakeitimai įrašomi į saugyklą (svetainė atsinaujina pati), apie juos – laiškas. Paslapčių nereikia (GitHub OIDC).
 name: AliExpress kainos
 
 on:
   schedule:
     - cron: '43 3 * * *'
+  push:
+    branches: [main]
+    paths: ['src/content/produktai/**']
   workflow_dispatch:
 
 permissions:
@@ -33,7 +36,7 @@ jobs:
         env:
           YAML_FROM: ${{ runner.temp }}/deps/
           REPORT_FILE: ${{ runner.temp }}/ataskaita.json
-        run: node scripts/aliexpress-kainos.mjs
+        run: node --experimental-strip-types --no-warnings scripts/aliexpress-kainos.mjs
 
       - name: Įrašyti pakeitimus
         run: |
@@ -47,4 +50,4 @@ jobs:
       - name: Laiškas apie pakeitimus
         env:
           YAML_FROM: ${{ runner.temp }}/deps/
-        run: node scripts/aliexpress-kainos.mjs --report "$RUNNER_TEMP/ataskaita.json"
+        run: node --experimental-strip-types --no-warnings scripts/aliexpress-kainos.mjs --report "$RUNNER_TEMP/ataskaita.json"

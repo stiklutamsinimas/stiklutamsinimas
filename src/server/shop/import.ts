@@ -18,6 +18,15 @@ export interface ImportProduct {
   sourcePrice: number | null;
   sourceCurrency: string | null;
   draft: boolean;
+  /** Kainodara (src/lib/pricing.ts): antkainis %, priedas €, apvalinimas iki ,99 */
+  markup: number | null;
+  markupFixed: number | null;
+  priceRound: boolean | null;
+  /** AliExpress savikaina (užpildo serveris importuojant) */
+  sourceCost?: number;
+  sourceShipping?: number;
+  sourceDuty?: number;
+  sourceFrom?: string | null;
 }
 
 const str = (v: unknown, max: number) =>
@@ -60,6 +69,11 @@ export function normalizeProduct(raw: any): { ok: true; product: ImportProduct }
     /* be nuorodos */
   }
   const sp = Number(raw.sourcePrice);
+  const pr = raw.pricing && typeof raw.pricing === 'object' ? raw.pricing : {};
+  const num = (v: unknown, max: number) => {
+    const n = Number(v);
+    return v !== null && v !== '' && Number.isFinite(n) && n >= 0 && n <= max ? Math.round(n * 100) / 100 : null;
+  };
   return {
     ok: true,
     product: {
@@ -79,6 +93,9 @@ export function normalizeProduct(raw: any): { ok: true; product: ImportProduct }
       sourcePrice: Number.isFinite(sp) && sp > 0 ? Math.round(sp * 100) / 100 : null,
       sourceCurrency: /^[A-Z]{3}$/.test(String(raw.sourceCurrency ?? '')) ? String(raw.sourceCurrency) : null,
       draft: raw.draft === true,
+      markup: num(pr.markup, 10000),
+      markupFixed: num(pr.fixed, 10000),
+      priceRound: typeof pr.round === 'boolean' ? pr.round : null,
     },
   };
 }
@@ -143,6 +160,11 @@ export function productMarkdown(p: ImportProduct, imagePaths: string[]): string 
     ...(p.source ? [`source: ${q(p.source)}`] : []),
     ...(p.sourcePrice !== null ? [`sourcePrice: ${p.sourcePrice}`] : []),
     ...(p.sourceCurrency ? [`sourceCurrency: ${p.sourceCurrency}`] : []),
+    ...(p.sourceCost !== undefined ? [`sourceCost: ${p.sourceCost}`, `sourceShipping: ${p.sourceShipping}`, `sourceDuty: ${p.sourceDuty}`] : []),
+    ...(p.sourceFrom ? [`sourceFrom: ${p.sourceFrom}`] : []),
+    ...(p.markup !== null ? [`markup: ${p.markup}`] : []),
+    ...(p.markupFixed !== null ? [`markupFixed: ${p.markupFixed}`] : []),
+    ...(p.priceRound !== null ? [`priceRound: ${p.priceRound}`] : []),
     // Importuota prekė siunčiama tiesiai iš tiekėjo – krepšelyje siūlomas pristatymas iš tiekėjo
     ...(p.source ? ['dropship: true'] : []),
     '---',

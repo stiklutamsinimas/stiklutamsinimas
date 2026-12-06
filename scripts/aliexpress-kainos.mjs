@@ -1,45 +1,34 @@
 #!/usr/bin/env node
 /**
- * KASDIENĖ ALIEXPRESS KAINŲ IR LIKUČIŲ PATIKRA (paleidžia .github/workflows/aliexpress-kainos.yml).
+ * ALIEXPRESS KAINŲ IR LIKUČIŲ PATIKRA (paleidžia .github/workflows/aliexpress-kainos.yml – kasdien ir pakeitus prekes).
  *
  * Kiekvienai prekei su AliExpress nuoroda (src/content/produktai/*.md, laukas `source`):
- *  - paklausia svetainės (/api/aliexpress/kainos) dabartinės AliExpress kainos eurais ir likučio;
- *  - jei tiekėjo kaina pasikeitė ≥ 1 % – jūsų kaina perskaičiuojama tuo pačiu santykiu (antkainis išlieka),
- *    apvalinant kaip buvo (x,99 ar sveiki eurai – į viršų);
- *  - jei AliExpress prekės/varianto nebėra – pažymima „neturime“ (inStock: false, sourceOut: true),
- *    o kai vėl atsiranda – grąžinama (tik jei pažymėjo šis scenarijus);
- *  - pirmą kartą tik įsimena tiekėjo kainą eurais (sourcePrice, sourceSince) – jūsų kaina nekeičiama;
- *  - pokytis daugiau nei 2,5 karto – nekeičiama, tik pranešama (gali būti klaida).
+ *  - paklausia svetainės (/api/aliexpress/kainos) savikainos Lietuvoje: prekė (su PVM) + pigiausias siuntimas + muitas (ne iš ES);
+ *  - kaina = savikaina × (1 + antkainis %) + priedas, apvalinant iki ,99 (src/lib/pricing.ts; laukai markup, markupFixed, priceRound);
+ *  - variantams su „AliExpress varianto kodu“ – atskira kaina pagal jų savikainą;
+ *  - jei AliExpress prekės/varianto nebėra – pažymima „neturime“ (inStock: false, sourceOut: true), kai vėl yra – grąžinama;
+ *  - savikaina pasikeitė daugiau nei 2,5 karto – nekeičiama, tik pranešama (gali būti klaida).
  *
- * node scripts/aliexpress-kainos.mjs                 – patikra, pakeisti failai, ataskaita į $REPORT_FILE
- * node scripts/aliexpress-kainos.mjs --report FAILAS – išsiųsti ataskaitą laišku (po git push)
+ * node --experimental-strip-types scripts/aliexpress-kainos.mjs                 – patikra, pakeisti failai, ataskaita į $REPORT_FILE
+ * node --experimental-strip-types scripts/aliexpress-kainos.mjs --report FAILAS – išsiųsti ataskaitą laišku (po git push)
  */
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
 const require = createRequire(process.env.YAML_FROM ? `${process.env.YAML_FROM.replace(/\/?$/, '/')}` : import.meta.url);
-const { parseDocument, Scalar } = require('yaml');
+const { parseDocument } = require('yaml');
+const { salePrice, markupOf } = await import('../src/lib/pricing.ts');
 
 const SITE = process.env.SITE_URL || 'https://stiklutamsinimas.eu';
 const DIR = 'src/content/produktai';
 const AUDIENCE = 'stiklutamsinimas-kainos';
-const BATCH = 5;
-const MIN_CHANGE = 0.01; // 1 %
+const BATCH = 3;
 const MAX_FACTOR = 2.5;
 const today = new Date().toISOString().slice(0, 10);
 
 const eur = (n) => `${n.toFixed(2).replace('.', ',')} €`;
 const r2 = (n) => Math.round(n * 100) / 100;
-
-/** Nauja kaina pagal tiekėjo pokytį, apvalinant kaip sena: x,99 → x,99; sveiki → sveiki (į viršų); kita – centais */
-export function scalePrice(old, factor) {
-  const raw = old * factor;
-  const cents = Math.round(old * 100) % 100;
-  if (cents === 99) return r2(Math.max(0.99, Math.ceil(raw + 0.01 - 1e-9) - 0.01));
-  if (cents === 0) return Math.max(1, Math.ceil(raw - 1e-9));
-  return r2(raw);
-}
 
 export function aliexpressId(url) {
   if (typeof url !== 'string') return null;
@@ -79,17 +68,17 @@ function splitMd(text) {
   return m ? { fm: m[1], body: m[2] } : null;
 }
 
-const quoted = (v) => Object.assign(new Scalar(v), { type: 'QUOTE_SINGLE' });
-
 /**
- * Vienos prekės apdorojimas. Grąžina pakeitimų aprašus (ir keičia doc).
- * info – /api/aliexpress/kainos atsakymas šiai prekei.
+ * Vienos prekės apdorojimas (keičia doc). info – /api/aliexpress/kainos atsakymas šiai prekei.
+ * Grąžina true, jei kas nors pakeista.
  */
 export function applyInfo(doc, info, report) {
   const d = doc.toJS();
   const title = d.title ?? '?';
+  const m = markupOf(d);
   let changed = false;
   const set = (path, value) => {
+    if (doc.getIn(path) === value) return;
     doc.setIn(path, value);
     changed = true;
   };
@@ -113,32 +102,30 @@ export function applyInfo(doc, info, report) {
       report.back.push(label);
     }
   };
-  /** Kaina: path – kur kaina (price), costPath – kur tiekėjo kaina (sourcePrice) */
-  const reprice = (path, cost, label, baselineOnly) => {
+  /** Kaina pagal savikainą. path – prekė ([]) arba variantas (['variants', i]) */
+  const reprice = (path, sku, label) => {
+    const prevCost = doc.getIn([...path, 'sourceCost']);
+    const cost = sku.cost;
+    if (prevCost > 0 && (cost / prevCost > MAX_FACTOR || prevCost / cost > MAX_FACTOR)) {
+      report.problems.push(`${label}: savikaina pasikeitė per daug (${eur(prevCost)} → ${eur(cost)}) – kainos nekeičiau, patikrinkite AliExpress.`);
+      return;
+    }
     const price = doc.getIn([...path, 'price']);
-    const base = doc.getIn([...path, 'sourcePrice']);
-    if (!(cost > 0)) return;
-    if (baselineOnly || !(base > 0)) {
-      if (base !== cost) set([...path, 'sourcePrice'], cost);
-      return;
+    const next = salePrice(cost, m);
+    set([...path, 'sourceCost'], cost);
+    if (path.length === 0) {
+      set(['sourcePrice'], sku.item);
+      set(['sourceShipping'], sku.shipping);
+      set(['sourceDuty'], sku.duty);
+      if (sku.from) set(['sourceFrom'], sku.from);
+      set(['sourceCurrency'], 'EUR');
     }
-    const factor = cost / base;
-    if (Math.abs(factor - 1) < MIN_CHANGE || Math.abs(cost - base) < 0.02) return;
-    if (!(price > 0)) {
-      set([...path, 'sourcePrice'], cost);
-      return;
-    }
-    if (factor > MAX_FACTOR || factor < 1 / MAX_FACTOR) {
-      report.problems.push(`${label}: AliExpress kaina pasikeitė per daug (${eur(base)} → ${eur(cost)}) – kainos nekeičiau, patikrinkite.`);
-      return;
-    }
-    const next = scalePrice(price, factor);
-    set([...path, 'sourcePrice'], cost);
     if (next !== price) {
       set([...path, 'price'], next);
       const old = doc.getIn([...path, 'oldPrice']);
-      if (old > 0) set([...path, 'oldPrice'], scalePrice(old, factor));
-      report.changes.push(`${label}: ${eur(price)} → ${eur(next)} (AliExpress ${eur(base)} → ${eur(cost)})`);
+      if (old > 0 && price > 0) set([...path, 'oldPrice'], salePrice((old / price) * cost, m));
+      const why = `savikaina ${eur(cost)} = prekė ${eur(sku.item)} + siuntimas ${eur(sku.shipping)}${sku.duty ? ` + muitas ${eur(sku.duty)}` : ''}${sku.from ? `, siunčiama iš ${sku.from}` : ''}`;
+      (prevCost > 0 ? report.changes : report.started).push(`${label}: ${price > 0 ? eur(price) : '–'} → ${eur(next)} (${why})`);
     }
   };
 
@@ -151,55 +138,52 @@ export function applyInfo(doc, info, report) {
 
   const skus = (info.skus ?? []).filter((s) => s && typeof s.attr === 'string');
   const avail = (s) => s.stock == null || s.stock > 0;
-  // Pirmas kartas (arba kaina buvo ne eurais) – tik įsimename tiekėjo kainą eurais
-  const first = !d.sourceSince || (d.sourceCurrency && d.sourceCurrency !== 'EUR');
+  const priced = (s) => s && s.cost > 0;
+  const variants = d.variants ?? [];
+  const coded = variants.map((v, i) => ({ v, i })).filter(({ v }) => v?.sourceSku);
 
-  // --- Prekė. Kaina skaičiuojama nuo pigiausio tinkamo varianto (ne pagal likutį – kad išparduotas variantas nekeistų kainos)
-  const minPrice = (list) => {
-    const p = list.map((s) => s.price).filter((x) => x > 0);
-    return p.length ? Math.min(...p) : null;
-  };
-  const variantCodes = (d.variants ?? []).filter((v) => v?.sourceSku);
-  let cost = null;
-  let available = null;
-  if (variantCodes.length) {
-    // Variantai su kodais tvarkomi atskirai; prekės kaina – variantams be savo kainos
-    const own = variantCodes.filter((v) => v.price == null).map((v) => skus.find((s) => s.attr === v.sourceSku)).filter(Boolean);
-    cost = minPrice(own);
-    // Prekė vėl yra AliExpress – grąžiname, jei buvome pažymėję „neturime“ (variantų likučiai – atskirai)
-    if (skus.length) available = true;
-  } else if (d.sourceSku) {
-    const base = skus.find((s) => s.attr === d.sourceSku);
-    if (!base) report.problems.push(`${title}: AliExpress nebėra varianto „${d.sourceSku}“ – patikrinkite „AliExpress varianto kodą“.`);
-    else {
-      cost = base.price;
-      available = avail(base);
-    }
-  } else if (skus.length) {
-    cost = minPrice(skus);
-    available = skus.some(avail);
-  }
-  if (available !== null) availability([], available, title);
-  if (cost) reprice([], r2(cost), title, first);
-
-  // --- Variantai su AliExpress kodu
-  (d.variants ?? []).forEach((v, i) => {
-    if (!v?.sourceSku) return;
+  // --- Variantai su AliExpress kodu: kiekvienas turi savo kainą
+  for (const { v, i } of coded) {
     const label = `${title} – ${v.name}`;
     const s = skus.find((x) => x.attr === v.sourceSku);
     if (!s) {
       report.problems.push(`${label}: AliExpress nebėra varianto „${v.sourceSku}“.`);
-      return;
+      continue;
     }
     availability(['variants', i], avail(s), label);
-    if (v.price != null) reprice(['variants', i], r2(s.price), label, first || v.sourcePrice == null);
-  });
-
-  if (first) {
-    if (d.sourceCurrency !== 'EUR') set(['sourceCurrency'], 'EUR');
-    set(['sourceSince'], quoted(today));
-    report.started.push(title);
+    if (priced(s)) reprice(['variants', i], s, label);
+    else report.problems.push(`${label}: nepavyko apskaičiuoti savikainos (${s.error || 'nėra siuntimo į Lietuvą'}).`);
   }
+
+  // --- Prekė
+  let base = null;
+  let available = null;
+  if (coded.length) {
+    // Prekės kaina – brangiausio užkoduoto varianto (kad variantai be savo kainos nebūtų nuostolingi)
+    const list = coded.map(({ v }) => skus.find((x) => x.attr === v.sourceSku)).filter(priced);
+    base = list.sort((a, b) => b.cost - a.cost)[0] ?? null;
+    if (skus.length) available = true; // grąžinti, jei buvome pažymėję; variantų likučiai – atskirai
+  } else if (d.sourceSku) {
+    base = skus.find((s) => s.attr === d.sourceSku) ?? null;
+    if (!base) report.problems.push(`${title}: AliExpress nebėra varianto „${d.sourceSku}“ – patikrinkite „AliExpress varianto kodą“.`);
+    else available = avail(base);
+  } else if (skus.length) {
+    // Vienas variantas – jis; keli be kodo – brangiausias (saugiausia), užsakyti automatiškai reikės kodo
+    base = skus.filter(priced).sort((a, b) => b.cost - a.cost)[0] ?? skus[0];
+    available = skus.some(avail);
+    // Įspėjame vieną kartą (ne kasdien)
+    if (skus.length > 1 && !d.sourceWarned) {
+      report.problems.push(`${title}: AliExpress prekė turi ${skus.length} variantus – įrašykite „AliExpress varianto kodą“ (/admin/aliexpress → Prekės variantai), kitaip užsakymas automatiškai nebus sukurtas. Kol kas kaina – pagal brangiausią variantą.`);
+      set(['sourceWarned'], true);
+    }
+  }
+  if (coded.length || d.sourceSku) del(['sourceWarned']);
+  if (available !== null) availability([], available, title);
+  if (base && priced(base)) reprice([], base, title);
+  else if (base) report.problems.push(`${title}: nepavyko apskaičiuoti savikainos (${base.error || 'nėra siuntimo į Lietuvą'}).`);
+
+  // Senoji „kainos sekimo pradžia“ nebereikalinga
+  del(['sourceSince']);
   return changed;
 }
 
@@ -242,20 +226,20 @@ async function main() {
 /** Laiškas savininkui (tik jei yra ką pranešti) */
 async function sendReport(file) {
   const r = JSON.parse(await readFile(file, 'utf8'));
-  if (!r.changes.length && !r.out.length && !r.back.length && !r.problems.length) {
+  if (!r.changes.length && !r.out.length && !r.back.length && !r.problems.length && !r.started.length) {
     console.log('Pranešti nėra ką.');
     return;
   }
   const block = (title, list) => (list.length ? `${title}\n${list.map((x) => `• ${x}`).join('\n')}\n\n` : '');
   const text =
     `AliExpress kainų patikra (${today}).\n\n` +
-    block('Pakeistos kainos (antkainis išlaikytas, svetainė atsinaujins per kelias minutes):', r.changes) +
+    block('Pakeistos kainos (svetainė atsinaujins per kelias minutes):', r.changes) +
     block('AliExpress nebeparduodama – pažymėta „Laikinai neturime“:', r.out) +
     block('Vėl galima pirkti:', r.back) +
     block('Reikia jūsų dėmesio:', r.problems) +
-    block('Pradėtos sekti kainos:', r.started) +
+    block('Naujos prekės – kaina apskaičiuota su siuntimu ir mokesčiais:', r.started) +
     'Prekes galite peržiūrėti ir pataisyti: https://stiklutamsinimas.eu/admin\nŠį laišką siunčia jūsų svetainė automatiškai.';
-  const n = r.changes.length + r.out.length + r.back.length;
+  const n = r.changes.length + r.out.length + r.back.length + r.started.length;
   const subject = n ? `AliExpress kainos: ${n} pakeitim${n === 1 ? 'as' : n < 10 ? 'ai' : 'ų'}` : 'AliExpress kainų patikra: reikia dėmesio';
   await api(await oidcToken(), { action: 'report', subject, text });
   console.log('Ataskaita išsiųsta.');

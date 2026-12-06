@@ -7,7 +7,7 @@
  */
 import { sendMail } from './email.ts';
 import type { Env } from './env.ts';
-import { accessToken, aeConfigured, getProduct, loadToken, placeOrder, productIdFromUrl, type AeOrderItem } from './aliexpress.ts';
+import { accessToken, aeConfigured, getProduct, loadToken, placeOrder, productIdFromUrl, shippingOptions, type AeOrderItem } from './aliexpress.ts';
 import { countyName, type Catalog, type Customer, type PaymentMethod, type PricedOrder, type SupplierEntry } from '../../lib/shop-core.ts';
 
 const PREFIX = 'uzsakymas:';
@@ -152,16 +152,21 @@ export async function fulfilDropship(
       if (!sup || !productId) continue; // ne AliExpress prekė – siunčiate patys
       const label = line.variant ? `${line.title} (${line.variant})` : line.title;
       let sku = line.variant ? sup.variants.find((v) => v.name === line.variant)?.sourceSku : sup.sourceSku;
+      const p = await getProduct(env, session, productId);
+      let chosen = sku ? p.skus.find((x) => x.attr === sku) : undefined;
       if (sku == null || sku === '') {
         // Kodas neįrašytas – tinka tik jei AliExpress prekė turi vieną variantą
-        const p = await getProduct(env, session, productId);
-        if (p.skus.length === 1) sku = '';
-        else {
+        if (p.skus.length === 1) {
+          sku = '';
+          chosen = p.skus[0];
+        } else {
           problems.push(`„${label}“: AliExpress prekė turi ${p.skus.length} variantus – prekės nustatymuose įrašykite „AliExpress varianto kodą“.`);
           continue;
         }
       }
-      items.push({ productId, sku, qty: line.qty, memo: `Order ${order.orderNo}` });
+      // Pigiausias siuntimas – tas pats, nuo kurio skaičiuota jūsų kaina
+      const ship = chosen?.skuId ? await shippingOptions(env, session, productId, chosen.skuId, line.qty).catch(() => []) : [];
+      items.push({ productId, sku, qty: line.qty, memo: `Order ${order.orderNo}`, shipping: ship[0]?.code });
     }
     if (problems.length) return finish({ status: 'klaida', note: problems.join('\n') });
     if (!items.length) return finish({ status: 'praleistas', note: 'Užsakyme nėra AliExpress prekių.' });
