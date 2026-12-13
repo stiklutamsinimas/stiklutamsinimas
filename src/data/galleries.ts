@@ -98,6 +98,7 @@ export const ALT: Record<string, string> = {
   'pleveles/spectra-15c/spectra-15c-bmw-6-gt': 'BMW 6 GT su Spectra 15 C plėvele',
   'pleveles/spectra-15c/spectra-15c-toyota-yaris-cross': 'Toyota Yaris Cross su Spectra 15 C plėvele',
   'pleveles/spectra-15c/spectra-15c-vw-passat': 'VW Passat su Spectra 15 C plėvele',
+  'pleveles/spectra-15c/spectra-15c-bmw-x7-priekines-durys': 'BMW X7 priekinės durys su Spectra 15 C plėvele ant šoninio lango',
   'pleveles/ultravision-ms93c/ultravision-ms93c-priekinis-stiklas': 'Ultra Vision MS93C aterminė plėvelė ant priekinio stiklo',
   'pleveles/ultravision-ms93c/ultravision-ms93c-audi-q8': 'Audi Q8 priekinis stiklas su Ultra Vision MS93C plėvele',
   'pleveles/ultravision-ms93c/ultravision-ms93c-audi-q8-2': 'Audi Q8 su Ultra Vision MS93C plėvele ant priekinio stiklo',
