@@ -74,6 +74,15 @@ export const films: Film[] = [
     folder: 'pleveles/ultravision-ms93c',
   },
   {
+    id: 'purple-13',
+    name: 'Purple 13',
+    use: 'priekiniai',
+    darkness: [13],
+    tone: 'Chameleono efektas – violetinis, rausvas',
+    text: 'Saulės apsaugos plėvelė su violetiniu chameleono efektu – priekiniame stikle žaidžia rausvi, violetiniai ir žalsvi atspalviai, salone mažiau karščio ir akinimo.',
+    folder: 'pleveles/purple-13',
+  },
+  {
     id: 'red-12',
     name: 'Red 12',
     use: 'priekiniai',
