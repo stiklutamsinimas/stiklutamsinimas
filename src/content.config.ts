@@ -46,7 +46,7 @@ const services = defineCollection({
         .array(z.object({ title: z.string().optional(), folder: z.enum(galleryFolders), text: z.string().optional() }))
         .default([]),
       /** Plėvelių pavyzdžiai (automobiliams) */
-      films: z.enum(['visi', 'priekiniai', 'galiniai']).optional(),
+      films: z.enum(['visi', 'visi-nuo-priekiniu', 'priekiniai', 'galiniai']).optional(),
       /** Prieš ir po palyginimai */
       beforeAfter: z
         .array(z.object({ title: z.string(), text: z.string().optional(), before: z.string(), after: z.string() }))

@@ -35,7 +35,7 @@ benefits:
     title: Chameleono efektas
     text: Norintiems išsiskirti – plėvelės su subtiliu spalvų atspindžiu, keičiančiu atspalvį priklausomai nuo kampo.
 
-films: priekiniai
+films: visi-nuo-priekiniu
 
 faq:
   - q: Ar legalu tamsinti priekinius langus?

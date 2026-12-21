@@ -47,15 +47,6 @@ export const films: Film[] = [
     folder: 'pleveles/panthera-230c',
   },
   {
-    id: 'sk-20',
-    name: 'SK 20',
-    use: 'priekiniai',
-    darkness: [20],
-    tone: 'Chameleono efektas – melsvas, violetinis',
-    text: 'Plėvelė, kurios atspalvis keičiasi priklausomai nuo kampo ir šviesos – automobilis išsiskiria iš kitų.',
-    folder: 'pleveles/sk-20',
-  },
-  {
     id: 'spectra-15c',
     name: 'Spectra 15 C',
     use: 'priekiniai',
@@ -63,6 +54,15 @@ export const films: Film[] = [
     tone: 'Beveik nematoma',
     text: 'Skaidri plėvelė priekiniams langams – mažiau karščio ir akinimo, o išvaizda lieka kaip gamyklinė.',
     folder: 'pleveles/spectra-15c',
+  },
+  {
+    id: 'sk-20',
+    name: 'SK 20',
+    use: 'priekiniai',
+    darkness: [20],
+    tone: 'Chameleono efektas – melsvas, violetinis',
+    text: 'Plėvelė, kurios atspalvis keičiasi priklausomai nuo kampo ir šviesos – automobilis išsiskiria iš kitų. Kartu su stiklu gali viršyti 30 % ribą.',
+    folder: 'pleveles/sk-20',
   },
   {
     id: 'ultravision-ms93c',

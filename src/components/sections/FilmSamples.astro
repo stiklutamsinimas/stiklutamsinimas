@@ -8,10 +8,10 @@ import { films, filmUseLabels, type FilmUse } from '@/data/films';
 import { getFolder } from '@/data/galleries';
 
 interface Props {
-  show?: 'visi' | FilmUse;
+  show?: 'visi' | 'visi-nuo-priekiniu' | FilmUse;
 }
 const { show = 'visi' } = Astro.props;
-const uses: FilmUse[] = show === 'visi' ? ['galiniai', 'priekiniai'] : [show];
+const uses: FilmUse[] = show === 'visi' ? ['galiniai', 'priekiniai'] : show === 'visi-nuo-priekiniu' ? ['priekiniai', 'galiniai'] : [show];
 
 const groups = await Promise.all(
   uses.map(async (use) => ({
