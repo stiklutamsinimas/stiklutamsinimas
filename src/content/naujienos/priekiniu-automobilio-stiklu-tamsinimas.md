@@ -26,7 +26,7 @@ Priekiniams langams naudojamos šviesios, šviesą gerai praleidžiančios plėv
 
 - **aterminės** – vos pastebimos, bet atspindi dalį šilumos (pvz. Ultra Vision MS93C, Spectra 15 C);
 - **chameleono efekto** – su spalvų atspindžiu, keičiančiu atspalvį priklausomai nuo kampo (pvz. SK 20, Red 12);
-- **lengvai tonuotos** – iki leistinos 30 % ribos (pvz. Panthera 230 C).
+- **lengvai tonuotos** – pvz. Panthera 230 C (30 %). Kartu su stiklu ji viršija leistiną 30 % ribą.
 
 Visų šių plėvelių nuotraukas ir tamsumo procentus rasite [plėvelių pavyzdžiuose](/priekiniu-stiklu-tamsinimas#pleveles).
 

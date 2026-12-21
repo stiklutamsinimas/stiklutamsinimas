@@ -43,7 +43,7 @@ export const films: Film[] = [
     use: 'priekiniai',
     darkness: [30],
     tone: 'Lengvas neutralus atspalvis',
-    text: 'Tamsiausia leistina plėvelė priekiniams langams – vienodas vaizdas su tamsintais galiniais langais.',
+    text: 'Tamsiausia plėvelė priekiniams langams – vienodas vaizdas su tamsintais galiniais langais. Kartu su stiklu viršija 30 % ribą.',
     folder: 'pleveles/panthera-230c',
   },
   {
@@ -100,6 +100,6 @@ export const filmUseLabels: Record<FilmUse, { title: string; note: string }> = {
   },
   priekiniai: {
     title: 'Priekiniams langams',
-    note: 'Priekinį stiklą ir priekinius šoninius langus leidžiama patamsinti ne daugiau kaip 30 % – visos šios plėvelės atitinka reikalavimą.',
+    note: 'Priekinį stiklą ir priekinius šoninius langus leidžiama patamsinti ne daugiau kaip 30 %, skaičiuojant kartu su pačiu stiklu. Maždaug tiek gaunasi su 15 % plėvele, tačiau priklausomai nuo automobilio rezultatas gali atitikti normą arba ją viršyti.',
   },
 };
