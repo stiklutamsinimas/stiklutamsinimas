@@ -64,8 +64,9 @@ export const films: Film[] = [
     name: 'SK 20',
     use: 'priekiniai',
     darkness: [20],
+    withGlass: 35,
     tone: 'Chameleono efektas – melsvas, violetinis',
-    text: 'Plėvelė, kurios atspalvis keičiasi priklausomai nuo kampo ir šviesos – automobilis išsiskiria iš kitų. Kartu su stiklu gali viršyti 30 % ribą.',
+    text: 'Plėvelė, kurios atspalvis keičiasi priklausomai nuo kampo ir šviesos – automobilis išsiskiria iš kitų. Kartu su stiklu gaunasi apie 35 % – viršija 30 % ribą.',
     folder: 'pleveles/sk-20',
   },
   {
