@@ -75,17 +75,23 @@ const percent = (d: number[]) => (d.length > 1 ? `${d[0]}–${d[d.length - 1]} %
                   </div>
                 </div>
               ) : (
-                <button type="button" class="group relative block overflow-hidden" data-lb-open="0" aria-label={`Žiūrėti ${f.name} pavyzdžius`}>
-                  {f.items[0] && (
+                <button type="button" class="group relative grid overflow-hidden" data-lb-open="0" data-slider aria-label={`Žiūrėti ${f.name} pavyzdžius`}>
+                  {f.items.slice(0, 4).map((img, i) => (
                     <Image
-                      src={f.items[0].src}
-                      alt={f.items[0].alt}
+                      src={img.src}
+                      alt={img.alt}
                       widths={[420, 640, 900]}
                       sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
-                      class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
+                      class:list={[
+                        'col-start-1 row-start-1 aspect-[16/10] w-full object-cover transition-[opacity,transform] duration-700 group-hover:scale-105',
+                        i > 0 && 'opacity-0',
+                      ]}
+                      loading={i === 0 ? undefined : 'lazy'}
+                      hidden={i > 0}
+                      data-slide={i}
                       layout="none"
                     />
-                  )}
+                  ))}
                   <span class="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-[#030b11]/70 px-3 py-1.5 text-xs font-bold text-white backdrop-blur">
                     <Images size={14} aria-hidden="true" />
                     {f.items.length} nuotr.
@@ -160,4 +166,58 @@ const percent = (d: number[]) => (d.length > 1 ? `${d[0]}–${d[d.length - 1]} %
       }),
     );
   });
+  // Automatinė pavyzdžių karuselė: juda tik kai kortelė matoma, sustoja užvedus pelę ir išsijungia esant „mažiau judesio“.
+  // Kitos nuotraukos yra HTML su ALT tekstais, bet paslėptos ir lazy – kraunamos tik prieš rodant.
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) {
+    document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root, n) => {
+      const slides = Array.from(root.querySelectorAll<HTMLImageElement>('[data-slide]'));
+      if (slides.length < 2) return;
+      let cur = 0;
+      let timer: number | undefined;
+      let busy = false;
+      const next = () => {
+        if (busy || document.hidden) return;
+        const to = (cur + 1) % slides.length;
+        const target = slides[to]!;
+        busy = true;
+        const swap = () => {
+          target.classList.remove('opacity-0');
+          slides[cur]!.classList.add('opacity-0');
+          cur = to;
+          root.dataset.lbOpen = String(cur);
+          busy = false;
+        };
+        target.hidden = false;
+        if (target.complete && target.naturalWidth > 0) requestAnimationFrame(swap);
+        else {
+          target.addEventListener('load', swap, { once: true });
+          target.addEventListener(
+            'error',
+            () => {
+              busy = false;
+              target.hidden = true;
+            },
+            { once: true },
+          );
+        }
+      };
+      const start = () => {
+        if (timer === undefined) timer = window.setInterval(next, 4200);
+      };
+      const stop = () => {
+        window.clearInterval(timer);
+        timer = undefined;
+      };
+      new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => (e.isIntersecting ? window.setTimeout(start, n * 350) : stop()));
+        },
+        { threshold: 0.4 },
+      ).observe(root);
+      root.addEventListener('mouseenter', stop);
+      root.addEventListener('mouseleave', start);
+      root.addEventListener('focusin', stop);
+    });
+  }
 </script>
