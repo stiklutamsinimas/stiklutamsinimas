@@ -52,6 +52,8 @@ related:
   - langu-tamsinimas
   - stiklo-dekoravimas
   - mobilus-stiklu-tamsinimas
+articles:
+  - apsaugine-plevele-nuo-isilauzimo
 ---
 
 ## Kaip veikia stiklų šarvavimas

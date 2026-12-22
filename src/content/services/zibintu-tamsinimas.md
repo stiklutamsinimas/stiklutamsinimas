@@ -57,6 +57,10 @@ related:
   - zibintu-poliravimas
   - automobilio-stiklu-tamsinimas
   - lipduku-spausdinimas
+articles:
+  - zibintu-tamsinimas-ka-butina-zinoti
+  - kodel-pagelsta-automobilio-zibintai
+  - kuo-skiriasi-ppf-pleveles
 ---
 
 ## Kam tamsinti žibintus

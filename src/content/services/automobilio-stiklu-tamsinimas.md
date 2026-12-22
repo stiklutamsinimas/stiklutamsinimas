@@ -5,10 +5,10 @@ order: 1
 icon: car
 featured: true
 
-seoTitle: Automobilio stiklų tamsinimas – Panevėžys, Kupiškis, Rokiškis
-seoDescription: Automobilio stiklų tamsinimas (tonavimas) Panevėžyje, Kupiškyje ir Rokiškyje. Kaina nuo 90 €, darbas per 2–3 val., 5–10 metų garantija.
+seoTitle: Stiklų tamsinimas nuo 90 € – Panevėžys, Kupiškis, Rokiškis
+seoDescription: Automobilių langų ir stiklų tamsinimas Panevėžyje, Kupiškyje, Rokiškyje – atvykstama iš visos Lietuvos. Galiniai stiklai nuo 90 €, 2–3 val., 5–10 m. garantija.
 
-h1: Automobilių stiklų tamsinimas
+h1: Automobilių langų ir stiklų tamsinimas
 lead: Tamsiname automobilių stiklus kokybiškomis Solar Screen, Global Window Films ir Ultra Vision plėvelėmis. Vėsesnis salonas, apsauga nuo UV spindulių ir daugiau privatumo – tvarkingai, be burbulų ir su 5–10 metų garantija.
 excerpt: Galiniai stiklai nuo 90 €. Kokybiškos plėvelės, darbas per 2–3 val., 5–10 m. garantija.
 
@@ -65,6 +65,13 @@ related:
   - priekiniu-stiklu-tamsinimas
   - mobilus-stiklu-tamsinimas
   - zibintu-tamsinimas
+articles:
+  - ka-reiskia-tamsinimo-procentai
+  - kiek-kainuoja-stiklu-tamsinimas
+  - kaip-tamsinti-automobilio-stiklus
+  - kuo-skiriasi-langu-tamsinimo-pleveles
+  - kaip-priziureti-tamsintus-stiklus
+  - senos-tamsinimo-pleveles-nuemimas
 ---
 
 ## Kodėl verta tamsinti automobilio stiklus

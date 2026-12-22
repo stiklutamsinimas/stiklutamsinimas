@@ -57,6 +57,9 @@ related:
   - stiklo-dekoravimas
   - langu-tamsinimas
   - zibintu-tamsinimas
+articles:
+  - reklama-ant-automobilio
+  - zenklinimas-plevelemis
 ---
 
 ## Reklamos paslaugos vienoje vietoje

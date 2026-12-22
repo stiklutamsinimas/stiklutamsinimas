@@ -54,6 +54,10 @@ related:
   - apsaugine-plevele
   - stiklo-dekoravimas
   - mobilus-stiklu-tamsinimas
+articles:
+  - karstis-biure-saules-kontroles-plevele
+  - langu-pleveles-daug-panaudojimo-dalyku
+  - pleveles-parduotuves-vitrinai
 ---
 
 ## Plėvelės langams – kokias pasirinkti

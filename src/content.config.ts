@@ -54,6 +54,8 @@ const services = defineCollection({
 
       faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
       related: z.array(reference('services')).default([]),
+      /** Susiję straipsniai – vidinės nuorodos (SEO) */
+      articles: z.array(reference('naujienos')).default([]),
     }),
 });
 

@@ -51,6 +51,13 @@ related:
   - automobilio-stiklu-tamsinimas
   - mobilus-stiklu-tamsinimas
   - automobiliu-stiklu-keitimas
+articles:
+  - priekiniu-automobilio-stiklu-tamsinimas
+  - kaip-pasirinkti-pleveles-priekiniams-langams
+  - chameleono-plevele-priekiniam-stiklui
+  - atermine-plevele-priekiniam-stiklui
+  - langu-tamsinimo-plevele-su-abg-sertifikatu
+  - tamsinti-stiklai-ir-technine-apziura
 ---
 
 ## Ką reikia žinoti apie priekinių stiklų tamsinimą

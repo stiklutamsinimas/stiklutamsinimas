@@ -53,6 +53,9 @@ related:
   - langu-tamsinimas
   - lipduku-spausdinimas
   - apsaugine-plevele
+articles:
+  - zenklinimas-plevelemis
+  - pleveles-parduotuves-vitrinai
 ---
 
 ## Stiklo dekoravimas – stilius ir privatumas

@@ -4,6 +4,7 @@ import { getEntries, render } from 'astro:content';
 import { ArrowRight, CalendarCheck, CircleCheck, MapPin, MessageCircle, Phone, ShieldCheck } from '@lucide/astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
+import PostCard from '@/components/sections/PostCard.astro';
 import SectionHeading from '@/components/ui/SectionHeading.astro';
 import Icon from '@/components/ui/Icon.astro';
 import Benefits from '@/components/sections/Benefits.astro';
@@ -32,6 +33,7 @@ const { entry } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
 const related = await getEntries(d.related);
+const articles = await getEntries(d.articles);
 const url = serviceUrl(entry.id);
 const serviceCities = allCities.filter((c) => c.services.includes(entry.id));
 /** Visa Lietuva, bet prioritetas – mūsų miestai */
@@ -321,6 +323,24 @@ const schema = [
             ))}
           </ul>
           <p class="mt-4 text-muted">{wholeCountryNote}</p>
+        </div>
+      </section>
+    )
+  }
+
+  <!-- Susiję straipsniai -->
+  {
+    articles.length > 0 && (
+      <section class="section bg-bg-2">
+        <div class="container-site">
+          <SectionHeading eyebrow="Patarimai" title="Naudingi straipsniai" />
+          <ul class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {articles.map((post) => (
+              <li>
+                <PostCard post={post} />
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     )
