@@ -5,7 +5,7 @@ order: 3
 icon: layers
 featured: false
 
-seoTitle: Matinė plėvelė stiklui – stiklo matinimas | stiklutamsinimas.eu
+seoTitle: Matinė plėvelė stiklui | stiklutamsinimas.eu
 seoDescription: Matinė plėvelė langams, stiklo durims ir pertvaroms. Stiklo matinimas ir dekoravimas plėvelėmis biurams ir namams, logotipai ant stiklo.
 
 h1: Stiklų dekoravimas plėvelėmis
