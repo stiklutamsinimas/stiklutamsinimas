@@ -11,6 +11,8 @@ export interface Film {
   use: FilmUse;
   /** Tamsumas procentais; serijai – keli variantai */
   darkness: number[];
+  /** Apytikslis bendras tamsumas kartu su gamykliniu stiklu (jei skiriasi nuo plėvelės tamsumo) */
+  withGlass?: number;
   tone: string;
   text: string;
   folder: string;
@@ -42,8 +44,9 @@ export const films: Film[] = [
     name: 'Panthera 230 C',
     use: 'priekiniai',
     darkness: [30],
+    withGlass: 45,
     tone: 'Lengvas neutralus atspalvis',
-    text: 'Tamsiausia plėvelė priekiniams langams – vienodas vaizdas su tamsintais galiniais langais. Kartu su stiklu viršija 30 % ribą.',
+    text: 'Tamsiausia plėvelė priekiniams langams – vienodas vaizdas su tamsintais galiniais langais. Kartu su stiklu gaunasi apie 45 % – viršija 30 % ribą.',
     folder: 'pleveles/panthera-230c',
   },
   {
@@ -51,6 +54,7 @@ export const films: Film[] = [
     name: 'Spectra 15 C',
     use: 'priekiniai',
     darkness: [15],
+    withGlass: 30,
     tone: 'Beveik nematoma',
     text: 'Skaidri plėvelė priekiniams langams – mažiau karščio ir akinimo, o išvaizda lieka kaip gamyklinė.',
     folder: 'pleveles/spectra-15c',
@@ -69,6 +73,7 @@ export const films: Film[] = [
     name: 'Ultra Vision MS93C',
     use: 'priekiniai',
     darkness: [15],
+    withGlass: 30,
     tone: 'Melsvas atspalvis, aterminė',
     text: 'Aterminė plėvelė priekiniam stiklui ir šoniniams langams – atspindi dalį saulės šilumos, matomumas išlieka geras.',
     folder: 'pleveles/ultravision-ms93c',
@@ -78,6 +83,7 @@ export const films: Film[] = [
     name: 'Purple 13',
     use: 'priekiniai',
     darkness: [13],
+    withGlass: 30,
     tone: 'Chameleono efektas – violetinis, rausvas',
     text: 'Saulės apsaugos plėvelė su violetiniu chameleono efektu – priekiniame stikle žaidžia rausvi, violetiniai ir žalsvi atspalviai, salone mažiau karščio ir akinimo.',
     folder: 'pleveles/purple-13',
@@ -87,6 +93,7 @@ export const films: Film[] = [
     name: 'Red 12',
     use: 'priekiniai',
     darkness: [12],
+    withGlass: 30,
     tone: 'Chameleono efektas – rausvas, auksinis',
     text: 'Ryškaus chameleono efekto plėvelė su šiltu rausvu atspalviu – saulėje mirguliuoja skirtingomis spalvomis.',
     folder: 'pleveles/red-12',
