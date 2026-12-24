@@ -23,7 +23,6 @@ const crumbs = [
   { name: 'Apie mus', url: '/apie-mus' },
 ];
 const carCities = cities.filter((c) => c.cars);
-const objectCities = cities.filter((c) => !c.cars);
 const join = (a: string[]) => a.join(', ').replace(/, ([^,]*)$/, ' ir $1');
 
 const why = [
@@ -47,7 +46,7 @@ const why = [
 
 <BaseLayout
   title={`Apie mus – stiklų tamsinimas nuo ${site.foundedYear} m. | stiklutamsinimas.eu`}
-  description={`Stiklų tamsinimas nuo ${site.foundedYear} m.: dirbtuvės ${join(carCities.map((c) => c.nameIn))}, langų plėvelės ir ${join(objectCities.map((c) => c.nameIn))}. ${site.warranty.short}, darbai tik iš anksto susitarus.`}
+  description={`Stiklų tamsinimas nuo ${site.foundedYear} m.: automobiliai ir langų plėvelės ${join(carCities.map((c) => c.nameIn))}. ${site.warranty.short}, darbai tik iš anksto susitarus.`}
   schema={[
     breadcrumbSchema(crumbs),
     {
@@ -69,7 +68,7 @@ const why = [
         as="h1"
         eyebrow="Apie mus"
         title={`Stiklų tamsinimas nuo ${site.foundedYear} m.`}
-        lead={`Esame ${site.domain} – tamsiname automobilių stiklus ir klijuojame plėveles namų, biurų bei įmonių langams. Automobilius tamsiname dirbtuvėse ${join(carCities.map((c) => c.nameIn))}, o pastatų langus – atvykę į objektą, taip pat ${join(objectCities.map((c) => c.nameIn))}.`}
+        lead={`Esame ${site.domain} – tamsiname automobilių stiklus ir klijuojame plėveles namų, biurų bei įmonių langams. Automobilius tamsiname ${join(carCities.map((c) => c.nameIn))}, o pastatų langus – atvykę į objektą.`}
         class="mt-10"
       />
     </div>
@@ -90,7 +89,7 @@ const why = [
             <dd class="mt-1 text-lg font-semibold text-text">{site.appointmentNote}</dd>
           </div>
           <div>
-            <dt class="text-sm font-bold tracking-wide text-muted uppercase">Dirbtuvės (automobiliai ir pastatai)</dt>
+            <dt class="text-sm font-bold tracking-wide text-muted uppercase">Kur dirbame (automobiliai ir pastatai)</dt>
             <dd class="mt-1 space-y-1 text-text">
               {
                 carCities.map((c) => {
@@ -112,13 +111,6 @@ const why = [
                   );
                 })
               }
-            </dd>
-          </div>
-          <div>
-            <dt class="text-sm font-bold tracking-wide text-muted uppercase">Tik pastatams</dt>
-            <dd class="mt-1 text-text">
-              {/* prettier-ignore */}
-              {objectCities.map((c, i) => <>{i > 0 && ', '}<a href={cityUrl(c.slug)} class="font-semibold text-link hover:underline">{c.name}</a></>)}; kitur Lietuvoje – pagal susitarimą
             </dd>
           </div>
           <div>

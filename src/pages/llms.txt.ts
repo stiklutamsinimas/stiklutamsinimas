@@ -24,13 +24,12 @@ export const GET: APIRoute = async ({ site: base }) => {
   const rating = (api?.rating ?? local.rating).toFixed(1).replace('.', ',');
   const count = api?.count ?? local.count;
   const carCities = cities.filter((c) => c.cars);
-  const objectCities = cities.filter((c) => !c.cars);
   const address = (city?: string) => site.locations.find((l) => l.city === city);
 
   const lines: string[] = [
     `# ${site.name} – ${site.domain}`,
     '',
-    `> Automobilių ir pastatų stiklų tamsinimas plėvelėmis Lietuvoje nuo ${site.foundedYear} m. Automobilių stiklus tamsiname dirbtuvėse ${carCities.map((c) => c.nameIn).join(', ').replace(/, ([^,]*)$/, ' ir $1')} (atvykti galima iš visos Lietuvos). Pastatų langų plėveles (saulės kontrolės, veidrodines, matines, apsaugines) klijuojame atvykę į objektą – ${carCities.map((c) => c.nameOf).join(', ').replace(/, ([^,]*)$/, ' ir $1')} rajonuose, ${objectCities.map((c) => c.nameIn).join(' ir ')}, kitur Lietuvoje – pagal susitarimą.`,
+    `> Automobilių ir pastatų stiklų tamsinimas plėvelėmis Lietuvoje nuo ${site.foundedYear} m. Automobilių stiklus tamsiname šiuose miestuose: ${carCities.map((c) => c.name).join(', ')} (atvykti galima iš visos Lietuvos). Pastatų langų plėveles (saulės kontrolės, veidrodines, matines, apsaugines) klijuojame atvykę į objektą – visuose šiuose miestuose ir jų rajonuose, kitur Lietuvoje – pagal susitarimą.`,
     '',
     '## Svarbiausi faktai',
     '',
@@ -51,18 +50,11 @@ export const GET: APIRoute = async ({ site: base }) => {
     '',
     'Tiksli kaina pasakoma iš anksto pagal automobilio modelį ir pasirinktą plėvelę.',
     '',
-    '## Dirbtuvės (automobiliai ir pastatai)',
+    '## Kur dirbame (automobiliai ir pastatai)',
     '',
     ...carCities.map((c) => {
       const loc = address(c.location);
-      return `- [${c.keyword} ${c.nameIn}](${abs(cityUrl(c.slug))}): ${loc ? `${loc.street}, ${c.name}. ` : ''}Aptarnaujame ir: ${c.areas.join(', ')}.`;
-    }),
-    '',
-    '## Tik pastatai ir objektai (automobilių čia netamsiname)',
-    '',
-    ...objectCities.map((c) => {
-      const loc = address(c.location);
-      return `- [${c.keyword} ${c.nameIn}](${abs(cityUrl(c.slug))}): ${loc ? `${loc.street}, ${c.name}. ` : ''}${clean(c.areasText)}`;
+      return `- [${c.keyword} ${c.nameIn}](${abs(cityUrl(c.slug))}): ${loc ? `${loc.street}, ${c.name}. ` : ''}${c.areas.length ? `Aptarnaujame ir: ${c.areas.join(', ')}.` : ''}`;
     }),
     '',
     '## Paslaugos',
@@ -99,7 +91,7 @@ export const GET: APIRoute = async ({ site: base }) => {
     '',
     '## In English',
     '',
-    `${site.name} (${site.domain}) is a car and building window tinting company in Lithuania, operating since ${site.foundedYear}. Car window tinting is done at our workshops in ${carCities.map((c) => `${c.name} (${address(c.location)?.street})`).join(', ')}; customers can come from anywhere in Lithuania. Window films for homes and offices (solar control, mirror, frosted, safety films) are installed on site in these districts, in Vilnius and Kaunas, and elsewhere by arrangement. Rear window tinting costs ${formatRange(carPrices[0])} (hatchback) to ${formatRange(carPrices[carPrices.length - 1])} (minibus) and takes 2–3 hours; warranty 5–10 years depending on the film. Work by appointment only: ${site.phoneDisplay} (also WhatsApp, Viber).`,
+    `${site.name} (${site.domain}) is a car and building window tinting company in Lithuania, operating since ${site.foundedYear}. Car window tinting is done in ${carCities.map((c) => `${c.name} (${address(c.location)?.street})`).join(', ')}; customers can come from anywhere in Lithuania. Window films for homes and offices (solar control, mirror, frosted, safety films) are installed on site in these cities and districts, and elsewhere by arrangement. Rear window tinting costs ${formatRange(carPrices[0])} (hatchback) to ${formatRange(carPrices[carPrices.length - 1])} (minibus) and takes 2–3 hours; warranty 5–10 years depending on the film. Work by appointment only: ${site.phoneDisplay} (also WhatsApp, Viber).`,
     '',
   );
 

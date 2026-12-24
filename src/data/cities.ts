@@ -2,8 +2,8 @@
  * MIESTŲ PUSLAPIAI – /stiklu-tamsinimas-<slug> (pvz. /stiklu-tamsinimas-kupiskis).
  *
  * Svarbiausi miestai – Kupiškis, Rokiškis, Panevėžys ir aplinkiniai rajonai:
- * čia tamsiname automobilius ir klijuojame plėveles pastatams.
- * Vilnius ir Kaunas – TIK pastatai / objektai (langų, durų, pertvarų plėvelės).
+ * Automobilius tamsiname ir plėveles pastatams klijuojame Kupiškyje, Rokiškyje,
+ * Panevėžyje, Vilniuje ir Kaune.
  */
 export interface City {
   slug: string;
@@ -37,7 +37,6 @@ const priceAnswer =
   'Galinių stiklų tamsinimas: hečbekui 90–120 €, kupė 90–110 €, sedanui 100–130 €, visureigiui 110–130 €, minivenui 120–150 €, mikroautobusui 145–180 €. Tikslią kainą pasakysime pagal automobilio modelį ir plėvelę.';
 const carServices = ['automobilio-stiklu-tamsinimas', 'priekiniu-stiklu-tamsinimas', 'zibintu-tamsinimas', 'zibintu-poliravimas', 'automobiliu-stiklu-keitimas'];
 const buildingServices = ['langu-tamsinimas', 'stiklo-dekoravimas', 'apsaugine-plevele'];
-const objectsOnly = 'Automobilių stiklus tamsiname mūsų dirbtuvėse Kupiškyje, Rokiškyje ir Panevėžyje.';
 
 export const cities: City[] = [
   {
@@ -126,7 +125,7 @@ export const cities: City[] = [
     cars: true,
     keyword: 'Stiklų tamsinimas',
     location: 'Panevėžys',
-    seoTitle: 'Stiklų tamsinimas Panevėžyje – automobiliai, žibintai',
+    seoTitle: 'Langų ir stiklų tamsinimas Panevėžyje – nuo 90 €',
     seoDescription:
       'Automobilio stiklų tamsinimas ir žibintų poliravimas Panevėžyje, Molainių g. 15. Nuo 90 €, 5–10 m. garantija. Langų plėvelės visame Panevėžio rajone.',
     lead: 'Automobilio stiklų tamsinimas, žibintų tamsinimas ir poliravimas bei langų plėvelės Panevėžyje – Molainių g. 15. Aptarnaujame ir Panevėžio rajoną.',
@@ -162,20 +161,20 @@ export const cities: City[] = [
     name: 'Vilnius',
     nameIn: 'Vilniuje',
     nameOf: 'Vilniaus',
-    cars: false,
+    cars: true,
     keyword: 'Langų tamsinimas',
     location: 'Vilnius',
-    seoTitle: 'Langų tamsinimas Vilniuje – plėvelės pastatams',
+    seoTitle: 'Langų ir automobilių stiklų tamsinimas Vilniuje',
     seoDescription:
-      'Langų tamsinimas ir plėvelės pastatams Vilniuje: veidrodinė plėvelė langams, plėvelės nuo saulės ir karščio, matinės ir apsauginės plėvelės biurams.',
-    lead: 'Langų tamsinimas ir plėvelės pastatams Vilniuje – veidrodinės, saulės kontrolės, matinės ir apsauginės plėvelės namams, biurams ir verslui. Atvykstame į objektą.',
+      'Automobilių stiklų tamsinimas nuo 90 € ir langų plėvelės namams bei biurams Vilniuje. 5–10 m. garantija, tik iš anksto susitarus.',
+    lead: 'Automobilių stiklų tamsinimas, langų tamsinimas ir plėvelės pastatams Vilniuje – veidrodinės, saulės kontrolės, matinės ir apsauginės plėvelės namams, biurams ir verslui. Atvykstame į objektą.',
     intro: [
-      'Vilniuje klijuojame **plėveles pastatams**: langams, stiklinėms durims, pertvaroms ir vitrinoms. Atvykstame į objektą, įvertiname stiklus ir pasiūlome tinkamą plėvelę. Kontaktinis adresas Vilniuje – **Verkių g. 50**.',
+      'Vilniuje tamsiname **automobilių stiklus** ir klijuojame **plėveles pastatams**: langams, stiklinėms durims, pertvaroms ir vitrinoms. Atvykstame į objektą, įvertiname stiklus ir pasiūlome tinkamą plėvelę. Kontaktinis adresas Vilniuje – **Verkių g. 50**.',
       'Sostinėje daug biurų ir naujos statybos namų su dideliais langais, todėl populiarios **veidrodinės ir saulės kontrolės plėvelės** – jos sumažina karštį ir akinimą, o biurams – ir **matinės plėvelės** stiklinėms pertvaroms. Aukštus stiklinius fasadus klijuojame naudodami keltuvą.',
     ],
     areas: [],
-    areasText: `Pastatų langus klijuojame visame Vilniuje ir Vilniaus rajone. ${objectsOnly}`,
-    services: [...buildingServices, 'mobilus-stiklu-tamsinimas'],
+    areasText: `Pastatų langus klijuojame visame Vilniuje ir Vilniaus rajone.`,
+    services: [...carServices, ...buildingServices, 'mobilus-stiklu-tamsinimas'],
     gallery: [
       'veidrodines/fasado-stiklu-klijavimas-keltuvu',
       'matines/biuro-duru-ir-sienos-matinimas',
@@ -189,7 +188,7 @@ export const cities: City[] = [
     ],
     faq: [
       { q: 'Ar atvykstate klijuoti langų plėvelių į biurą ar namus Vilniuje?', a: 'Taip. Pastatų langus, stiklines duris, pertvaras ir vitrinas klijuojame objekte – visame Vilniuje. Aukštus stiklinius fasadus klijuojame naudodami keltuvą.' },
-      { q: 'Ar tamsinate automobilius Vilniuje?', a: `Vilniuje klijuojame tik plėveles pastatų langams, durims ir pertvaroms. ${objectsOnly} Iki Panevėžio – apie 1,5 val. kelio, o darbas trunka 2–3 val., todėl automobilį atsiimsite tą pačią dieną.` },
+      { q: 'Ar tamsinate automobilius Vilniuje?', a: 'Taip. Automobilių stiklus tamsiname ir Vilniuje – paskambinkite, suderinsime laiką ir vietą.' },
       { q: 'Kiek kainuoja langų tamsinimas Vilniuje?', a: 'Kaina priklauso nuo stiklų ploto, plėvelės rūšies ir darbo sąlygų (pvz., ar reikia keltuvo). Atvykstame įvertinti ir pateikiame pasiūlymą iš anksto.' },
       { q: 'Ar pro veidrodinę plėvelę matysis vakare?', a: 'Dieną veidrodinė plėvelė iš lauko atrodo kaip veidrodis. Vakare, įjungus šviesą viduje, efektas apsiverčia – privatumui tada reikia užuolaidų arba matinės plėvelės.' },
       { q: 'Kokia garantija suteikiama?', a: 'Atliktiems darbams suteikiame nuo 5 iki 10 metų garantiją – trukmė priklauso nuo plėvelės rūšies.' },
@@ -200,20 +199,20 @@ export const cities: City[] = [
     name: 'Kaunas',
     nameIn: 'Kaune',
     nameOf: 'Kauno',
-    cars: false,
+    cars: true,
     keyword: 'Langų tamsinimas',
     location: 'Kaunas',
-    seoTitle: 'Langų tamsinimas Kaune – plėvelės pastatams',
+    seoTitle: 'Langų ir automobilių stiklų tamsinimas Kaune',
     seoDescription:
-      'Langų tamsinimas ir plėvelės pastatams Kaune – atvykstame į objektą: veidrodinės, saulės kontrolės, matinės ir apsauginės plėvelės namams ir biurams.',
-    lead: 'Langų tamsinimas ir plėvelės pastatams Kaune – atvykstame į jūsų namus, biurą ar įmonę ir klijuojame plėveles langams, durims ir pertvaroms vietoje.',
+      'Automobilių stiklų tamsinimas nuo 90 € ir langų plėvelės namams bei biurams Kaune. 5–10 m. garantija, tik iš anksto susitarus.',
+    lead: 'Automobilių stiklų tamsinimas, langų tamsinimas ir plėvelės pastatams Kaune – atvykstame į jūsų namus, biurą ar įmonę ir klijuojame plėveles langams, durims ir pertvaroms vietoje.',
     intro: [
-      'Kaune klijuojame **plėveles pastatams** – atvykstame į objektą su visa reikalinga įranga. Namams, biurams ir parduotuvėms klijuojame **veidrodines, saulės kontrolės, matines ir apsaugines** plėveles. Kontaktinis adresas Kaune – **Partizanų g. 25**.',
+      'Kaune tamsiname **automobilių stiklus** ir klijuojame **plėveles pastatams** – atvykstame į objektą su visa reikalinga įranga. Namams, biurams ir parduotuvėms klijuojame **veidrodines, saulės kontrolės, matines ir apsaugines** plėveles. Kontaktinis adresas Kaune – **Partizanų g. 25**.',
       'Didelius biurų langus ir stiklines pertvaras dažnai renkamasi apklijuoti **matine plėvele** – patalpa lieka šviesi, o vaizdas į vidų paslepiamas. Saulėtoje pusėje esantiems langams siūlome **saulės kontrolės plėveles**, kurios sumažina karštį ir akinimą.',
     ],
     areas: [],
-    areasText: `Pastatų langus klijuojame visame Kaune ir Kauno rajone – pagal susitarimą. ${objectsOnly}`,
-    services: [...buildingServices, 'mobilus-stiklu-tamsinimas'],
+    areasText: `Pastatų langus klijuojame visame Kaune ir Kauno rajone – pagal susitarimą.`,
+    services: [...carServices, ...buildingServices, 'mobilus-stiklu-tamsinimas'],
     gallery: [
       'veidrodines/veidrodine-plevele-dideliam-langui',
       'matines/laukiamojo-pertvaru-matinimas',
@@ -227,7 +226,7 @@ export const cities: City[] = [
     ],
     faq: [
       { q: 'Kur jus rasti Kaune?', a: 'Kontaktinis adresas Kaune – Partizanų g. 25, Kaunas. Plėveles pastatams klijuojame atvykę į objektą. Darbai atliekami tik iš anksto susitarus.' },
-      { q: 'Ar tamsinate automobilius Kaune?', a: `Kaune klijuojame tik plėveles pastatų langams, durims ir pertvaroms. ${objectsOnly} Iki Panevėžio – apie 1,5 val. kelio, o darbas trunka 2–3 val., todėl automobilį atsiimsite tą pačią dieną.` },
+      { q: 'Ar tamsinate automobilius Kaune?', a: 'Taip. Automobilių stiklus tamsiname ir Kaune – paskambinkite, suderinsime laiką ir vietą.' },
       { q: 'Kiek kainuoja langų tamsinimas Kaune?', a: 'Kaina priklauso nuo stiklų ploto, plėvelės rūšies ir atvykimo. Atsiųskite langų nuotraukas ar matmenis – pateiksime pasiūlymą iš anksto.' },
       { q: 'Ar klijuojate matines plėveles biurų pertvaroms Kaune?', a: 'Taip – matines, dekoratyvines ir spalvotas plėveles stiklinėms pertvaroms ir durims, taip pat logotipus ant stiklo.' },
       { q: 'Kokia garantija suteikiama?', a: 'Atliktiems darbams suteikiame nuo 5 iki 10 metų garantiją – trukmė priklauso nuo plėvelės rūšies.' },

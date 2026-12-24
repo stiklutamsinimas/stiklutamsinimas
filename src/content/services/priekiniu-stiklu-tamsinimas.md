@@ -5,7 +5,7 @@ order: 2
 icon: sun
 featured: true
 
-seoTitle: Priekinių stiklų tamsinimas iki 30 % | stiklutamsinimas.eu
+seoTitle: Priekinių stiklų tamsinimas – Panevėžys, Kupiškis, Rokiškis
 seoDescription: Priekinio stiklo tamsinimas Panevėžyje, Kupiškyje ir Rokiškyje – aterminės (soliarinės) ir chameleono plėvelės iki 30 %, mažiau karščio, geras matomumas.
 
 h1: Priekinių stiklų tamsinimas

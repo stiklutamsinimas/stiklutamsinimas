@@ -5,7 +5,7 @@ order: 5
 icon: sparkles
 featured: true
 
-seoTitle: Žibintų poliravimas – skaidrūs žibintai | stiklutamsinimas.eu
+seoTitle: Žibintų poliravimas Panevėžyje, Kupiškyje, Rokiškyje
 seoDescription: Žibintų poliravimas Panevėžyje, Kupiškyje ir Rokiškyje – pašaliname pageltimą ir matiškumą, padengiame apsauga. Šviesesnis kelias naktį.
 
 h1: Žibintų poliravimas
