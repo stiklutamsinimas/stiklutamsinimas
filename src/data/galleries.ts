@@ -151,6 +151,8 @@ export const ALT: Record<string, string> = {
   'matines/lango-matinimas': 'Lango matinimas matine plėvele',
   'matines/stiklo-matinimas-matine-plevele': 'Stiklas, padengtas matine plėvele',
   'matines/matine-juosta-ant-stiklo': 'Matinė juosta ant stiklo',
+  'matines/biuro-pertvaros-serksnas-matine-plevele': 'Biuro stiklinė pertvara su durimis, užklijuota matine (šerkšno) plėvele',
+  'matines/biuro-pertvaros-serksnas-matine-plevele-2': 'Matinė šerkšno plėvelė ant biuro stiklinės pertvaros ir durų, vaizdas iš arčiau',
 
   // ---- Veidrodinės plėvelės
   'veidrodines/fasado-stiklu-klijavimas-keltuvu': 'Komercinio pastato stiklinio fasado klijavimas plėvele naudojant keltuvą',
