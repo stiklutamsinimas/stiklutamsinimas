@@ -144,6 +144,7 @@ collections:
           - { label: 'Įrankiai: mentelės ir brauktukai', value: menteles }
           - { label: 'Įrankiai: peiliai ir grandikliai', value: peiliai }
           - { label: 'Įrankiai: rinkiniai', value: rinkiniai }
+          - { label: 'Įrankiai: pirštinės, magnetai ir priedai', value: priedai }
           - { label: 'Įrankiai: žibintų šlifavimas', value: zibintu-slifavimas }
       - label: 'Kaina, €'
         name: price
