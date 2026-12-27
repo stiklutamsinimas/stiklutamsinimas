@@ -84,7 +84,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Plėvelė pakeičia žibinto spalvą. Vieno 30 × 60 cm gabalo pakanka mažesniems arba rūko žibintams.

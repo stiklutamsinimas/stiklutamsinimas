@@ -52,7 +52,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Plėvelė prisiima smulkius įbrėžimus ir nešvarumus vietoj žibinto. Kai ji nusidėvi, ją nuimate ir užklijuojate naują.

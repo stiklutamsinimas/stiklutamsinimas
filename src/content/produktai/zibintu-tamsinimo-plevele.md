@@ -79,11 +79,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
-sourceCost: 16.58
-sourceShipping: 2.99
-sourceDuty: 3
-sourceFrom: CN
 ---
 
 Plėvelė pritamsina žibintą ir saugo jį nuo smulkių įbrėžimų. Pašildyta ji gražiai gula ant lenktų formų.
