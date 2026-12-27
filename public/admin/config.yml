@@ -130,6 +130,21 @@ collections:
         options:
           - { label: 'Plėvelės', value: pleveles }
           - { label: 'Įrankiai', value: irankiai }
+      - label: 'Grupė'
+        name: group
+        widget: select
+        required: false
+        hint: 'Pagal ją prekės suskirstomos parduotuvės puslapyje. Rinkitės tos pačios kategorijos grupę. Tuščia – „Kitos prekės“.'
+        options:
+          - { label: 'Plėvelės: žibintų tamsinimo', value: zibintu-tamsinimas }
+          - { label: 'Plėvelės: spalvotos žibintams', value: zibintu-spalvotos }
+          - { label: 'Plėvelės: skaidrios žibintams', value: zibintu-skaidrios }
+          - { label: 'Plėvelės: automobilio stiklams', value: automobilio-stiklams }
+          - { label: 'Plėvelės: langams', value: langams }
+          - { label: 'Įrankiai: mentelės ir brauktukai', value: menteles }
+          - { label: 'Įrankiai: peiliai ir grandikliai', value: peiliai }
+          - { label: 'Įrankiai: rinkiniai', value: rinkiniai }
+          - { label: 'Įrankiai: žibintų šlifavimas', value: zibintu-slifavimas }
       - label: 'Kaina, €'
         name: price
         widget: number

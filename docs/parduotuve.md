@@ -14,6 +14,7 @@ Meniu nuoroda „Parduotuvė“ ir krepšelio ženkliukas atsiranda **automatiš
 |---|---|
 | Pavadinimas | Su raktažodžiais: „Saulės kontrolės plėvelė Silver 20“, ne „Plėvelė 1“. Iš jo sudaromas adresas. |
 | Kategorija | Plėvelės arba Įrankiai |
+| Grupė | Smulkesnis skirstymas parduotuvės puslapyje, pvz. „Žibintų tamsinimo plėvelės“ ar „Peiliai ir grandikliai“ |
 | Kaina, € | Galutinė kaina pirkėjui. Jei variantų kainos skiriasi – mažiausia. |
 | Matavimo vienetas | Plėvelėms metrais – „m“ (kaina už 1 m), įrankiams – „vnt.“ |
 | Mažiausias kiekis | Pvz. plėvelę parduodate nuo 2 m – įrašykite 2 |
@@ -96,4 +97,5 @@ Visi kintamieji įrašomi: **Cloudflare → Workers & Pages → stiklutamsinimas
 | `src/server/shop/*` | El. laiškai (Resend), Paysera, Stripe, MD5 |
 
 Nauja kategorija: `src/lib/shop.ts` (`shopCategories`) + `src/content.config.ts` (`category` enum) + `public/admin/config.yml` (pasirinkimai).
+Nauja grupė: `src/lib/shop.ts` (`shopGroups`) + `src/content.config.ts` (`group` enum) + `public/admin/config.yml` (pasirinkimai).
 Išjungti parduotuvę visai: `src/config/site.ts` → `features.shop = false`.
