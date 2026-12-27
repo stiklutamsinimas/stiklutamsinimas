@@ -60,7 +60,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Apsauginė plėvelė minkšta, todėl kieta mentelė gali ją įspausti. Ši mentelė linksta ir prisitaiko prie lenktų formų.
