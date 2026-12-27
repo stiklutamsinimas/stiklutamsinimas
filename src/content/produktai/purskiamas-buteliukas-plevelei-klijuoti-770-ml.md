@@ -44,6 +44,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Gausiai sudrėkintą plėvelę lengva pastumti į vietą. Tada vandenį išstumkite [brauktuku su rankena](/parduotuve/irankiai/brauktukas-su-rankena-stiklams-ir-plevelei).

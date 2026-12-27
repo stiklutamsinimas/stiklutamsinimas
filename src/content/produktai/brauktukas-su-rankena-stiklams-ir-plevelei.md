@@ -57,6 +57,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Šis brauktukas skirtas didesniems plotams: šoniniams ir galiniams stiklams.

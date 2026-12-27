@@ -57,6 +57,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 - **Pirštinės** – laikyti ir tempti plėvelę. Pirštų galai padengti, todėl plėvelė neslysta.
