@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Brauktukas su rankena stiklams ir plėvelei. Įrankis plėvelėms klijuoti, žibintams ir stiklams.
