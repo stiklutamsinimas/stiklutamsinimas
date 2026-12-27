@@ -3,7 +3,8 @@ import { MessageCircle, PackageOpen, Store, Truck } from '@lucide/astro';
 import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
 import ProductCard from './ProductCard.astro';
 import CartLink from './CartLink.astro';
-import { categoryUrl, shopCategories, shopUrl, type Product } from '@/lib/shop';
+import { categoryUrl, groupProducts, isDropship, shopCategories, shopUrl, supplierDeliveryOption, type Product } from '@/lib/shop';
+import { money } from '@/lib/shop-core';
 import { site, telHref } from '@/config/site';
 
 interface Props {
@@ -17,6 +18,10 @@ interface Props {
 const { title, lead, products, current, crumbs } = Astro.props;
 
 const tabs = [{ href: shopUrl, label: 'Visos prekės', active: !current }, ...shopCategories.map((c) => ({ href: categoryUrl(c.slug), label: c.name, active: current === c.slug }))];
+const sections = groupProducts(products);
+// Pristatymo tekstas turi atitikti prekes: tiekėjo prekės siunčiamos tik į namus, atsiimti jų negalima
+const supplier = supplierDeliveryOption && products.some(isDropship) ? supplierDeliveryOption : null;
+const allSupplier = Boolean(supplier) && products.every(isDropship);
 ---
 
 <div class="container-site pt-8 pb-24">
@@ -43,13 +48,31 @@ const tabs = [{ href: shopUrl, label: 'Visos prekės', active: !current }, ...sh
 
   {
     products.length ? (
-      <ul class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {products.map((p, i) => (
-          <li>
-            <ProductCard product={p} eager={i < 4} />
-          </li>
+      <>
+        {sections.length > 1 && (
+          <nav class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="Prekių grupės">
+            {sections.map((s) => (
+              <a href={`#${s.id}`} class="py-1 font-semibold text-link underline underline-offset-4">
+                {s.name} ({s.products.length})
+              </a>
+            ))}
+          </nav>
+        )}
+        {sections.map((s, n) => (
+          <section id={s.id} class="mt-12 scroll-mt-28" aria-labelledby={`${s.id}-h`}>
+            <h2 id={`${s.id}-h`} class="text-2xl sm:text-3xl">
+              {s.name}
+            </h2>
+            <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {s.products.map((p, i) => (
+                <li>
+                  <ProductCard product={p} eager={n === 0 && i < 4} />
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </ul>
+      </>
     ) : (
       <div class="card mt-10 flex flex-col items-center px-6 py-16 text-center">
         <span class="icon-bubble size-16">
@@ -67,21 +90,34 @@ const tabs = [{ href: shopUrl, label: 'Visos prekės', active: !current }, ...sh
     )
   }
 
-  <ul class="mt-14 grid gap-5 md:grid-cols-3">
+  <ul class:list={['mt-14 grid gap-5', allSupplier ? 'md:grid-cols-2' : 'md:grid-cols-3']}>
     <li class="card flex gap-4 p-6">
       <span class="icon-bubble"><Truck size={22} aria-hidden="true" /></span>
       <div>
         <p class="font-bold text-text">Pristatymas visoje Lietuvoje</p>
-        <p class="mt-1 text-sm text-muted">Į paštomatą arba kurjeriu į namus ar biurą.</p>
+        {!allSupplier && <p class="mt-1 text-sm text-muted">Į paštomatą arba kurjeriu į namus ar biurą.</p>}
+        {
+          supplier && (
+            <p class="mt-1 text-sm text-muted">
+              {allSupplier ? '' : 'Dalis prekių: '}
+              {supplier.name}
+              {supplier.price ? ` – ${money(supplier.price)}` : ' – nemokamai'}. {supplier.note}
+            </p>
+          )
+        }
       </div>
     </li>
-    <li class="card flex gap-4 p-6">
-      <span class="icon-bubble"><Store size={22} aria-hidden="true" /></span>
-      <div>
-        <p class="font-bold text-text">Atsiėmimas nemokamai</p>
-        <p class="mt-1 text-sm text-muted">Kupiškyje, Rokiškyje ir Panevėžyje – iš anksto susitarus.</p>
-      </div>
-    </li>
+    {
+      !allSupplier && (
+        <li class="card flex gap-4 p-6">
+          <span class="icon-bubble"><Store size={22} aria-hidden="true" /></span>
+          <div>
+            <p class="font-bold text-text">Atsiėmimas nemokamai</p>
+            <p class="mt-1 text-sm text-muted">Kupiškyje, Rokiškyje ir Panevėžyje – iš anksto susitarus.</p>
+          </div>
+        </li>
+      )
+    }
     <li class="card flex gap-4 p-6">
       <span class="icon-bubble"><MessageCircle size={22} aria-hidden="true" /></span>
       <div>

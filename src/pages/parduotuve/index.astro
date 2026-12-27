@@ -17,13 +17,13 @@ const featured = [...products].sort((a, b) => Number(b.data.featured) - Number(a
 
 <BaseLayout
   title="Parduotuvė – plėvelės ir įrankiai | stiklutamsinimas.eu"
-  description="Plėvelės stiklams ir automobiliams bei įrankiai jų klijavimui. Pristatymas į paštomatą visoje Lietuvoje, atsiėmimas Kupiškyje, Rokiškyje ir Panevėžyje."
+  description="Plėvelės žibintams ir įrankiai joms klijuoti: tamsinimo, spalvotos ir skaidrios plėvelės, mentelės, peiliai, rinkiniai. Pristatome visoje Lietuvoje."
   noindex={products.length === 0}
   schema={[breadcrumbSchema(crumbs)]}
 >
   <ShopListing
     title="Plėvelės ir įrankiai"
-    lead="Tos pačios plėvelės ir įrankiai, kuriais dirbame patys. Pristatome į paštomatą visoje Lietuvoje arba atsiimkite mūsų dirbtuvėse."
+    lead="Plėvelės žibintams ir įrankiai joms užklijuoti. Pasirinkite grupę arba paskambinkite – patarsime."
     products={featured}
     crumbs={crumbs}
   />

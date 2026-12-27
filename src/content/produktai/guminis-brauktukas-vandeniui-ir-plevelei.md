@@ -1,26 +1,48 @@
 ---
-title: "Guminis brauktukas vandeniui ir plėvelei"
+title: "Mažas guminis brauktukas siauroms vietoms"
 category: irankiai
-description: "Guminis brauktukas vandeniui išstumti klijuojant plėvelę. Tinka stiklams ir lygiems paviršiams."
-price: 15.99
+group: menteles
+description: "Siauras 6 cm guminis brauktukas ilgu kotu. Išstumia vandenį iš po plėvelės ten, kur didelis brauktukas netelpa."
+price: 13.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-1.avif
   - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-2.avif
   - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-3.avif
   - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-4.avif
   - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-5.avif
-  - ../../assets/produktai/guminis-brauktukas-vandeniui-ir-plevelei-6.avif
-imageAlt: "Guminis brauktukas vandeniui ir plėvelei"
+imageAlt: "Mažas guminis brauktukas siauroms vietoms"
+variantLabel: "Ilgis"
+variants:
+  - name: "17 cm"
+    price: 10.99
+    inStock: true
+    sourceSku: "14:350852#17cm pink"
+    sourceCost: 8.68
+  - name: "22 cm"
+    price: 11.99
+    inStock: true
+    sourceSku: "14:350686#22cm pink"
+    sourceCost: 8.98
+  - name: "17 cm ir 22 cm komplektas"
+    price: 13.99
+    inStock: true
+    sourceSku: "14:350850#2 size pink"
+    sourceCost: 10.68
+specs:
+  - label: "Medžiaga"
+    value: "Guma, plastikas"
+  - label: "Galvutės plotis"
+    value: "6 cm"
+brand: "NeoWrap"
 featured: false
-order: 100
-draft: true
+order: 30
+draft: false
 source: "https://www.aliexpress.com/item/1005009742486012.html"
-sourcePrice: 6.52
+sourcePrice: 4.69
 sourceCurrency: EUR
-sourceCost: 12.51
+sourceCost: 10.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -28,7 +50,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
-Guminis brauktukas vandeniui išstumti klijuojant plėvelę. Tinka stiklams ir lygiems paviršiams.
+Naudokite klijuodami plėvelę ant žibintų, mažų stiklų ir prie tarpiklių. Tinka ir vandeniui nuo veidrodėlių nubraukti.

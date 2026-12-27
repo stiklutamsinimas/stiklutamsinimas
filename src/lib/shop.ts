@@ -16,15 +16,50 @@ export const shopCategories = [
     name: 'Plėvelės',
     title: 'Plėvelės stiklams ir automobiliams',
     description:
-      'Automobilių tamsinimo, saulės kontrolės, veidrodinės, matinės ir apsauginės plėvelės. Tos pačios, kurias klijuojame patys – su patarimu, kaip pasirinkti.',
+      'Plėvelės žibintams, automobilio stiklams ir langams: tamsinančios, spalvotos, skaidrios ir apsauginės. Patarsime, kaip pasirinkti.',
   },
   {
     slug: 'irankiai',
     name: 'Įrankiai',
     title: 'Įrankiai plėvelių klijavimui',
-    description: 'Mentelės, peiliai, purkštuvai, karšto oro pistoletai ir kitos priemonės plėvelėms klijuoti – išbandytos mūsų darbe.',
+    description: 'Mentelės, peiliai, grandikliai, rinkiniai ir žibintų šlifavimo priemonės. Viskas, ko reikia plėvelei užklijuoti.',
   },
 ] as const;
+
+/**
+ * Grupės kategorijos viduje (laukas `group`). Rodomos tik tos, kuriose yra prekių; prekės be grupės – „Kitos prekės“.
+ * Nauja grupė: čia + src/content.config.ts (`group`) + public/admin/config.yml.
+ */
+export const shopGroups = [
+  { slug: 'zibintu-tamsinimas', category: 'pleveles', name: 'Žibintų tamsinimo plėvelės' },
+  { slug: 'zibintu-spalvotos', category: 'pleveles', name: 'Spalvotos žibintų plėvelės' },
+  { slug: 'zibintu-skaidrios', category: 'pleveles', name: 'Skaidrios žibintų plėvelės' },
+  { slug: 'automobilio-stiklams', category: 'pleveles', name: 'Plėvelės automobilio stiklams' },
+  { slug: 'langams', category: 'pleveles', name: 'Plėvelės langams' },
+  { slug: 'menteles', category: 'irankiai', name: 'Mentelės ir brauktukai' },
+  { slug: 'peiliai', category: 'irankiai', name: 'Peiliai ir grandikliai' },
+  { slug: 'rinkiniai', category: 'irankiai', name: 'Įrankių rinkiniai' },
+  { slug: 'zibintu-slifavimas', category: 'irankiai', name: 'Žibintų šlifavimas' },
+] as const satisfies readonly { slug: string; category: (typeof shopCategories)[number]['slug']; name: string }[];
+
+export interface ProductSection {
+  id: string;
+  name: string;
+  products: Product[];
+}
+
+/** Prekės suskirstytos į grupes (grupių eilės tvarka); prekės be grupės arba su kitos kategorijos grupe – kategorijos gale */
+export function groupProducts(products: Product[]): ProductSection[] {
+  return shopCategories.flatMap((c) => {
+    const own = products.filter((p) => p.data.category === c.slug);
+    const groups = shopGroups.filter((g) => g.category === c.slug);
+    const rest = own.filter((p) => !groups.some((g) => g.slug === p.data.group));
+    return [
+      ...groups.map((g) => ({ id: g.slug, name: g.name, products: own.filter((p) => p.data.group === g.slug) })),
+      { id: `${c.slug}-kitos`, name: rest.length === own.length ? c.name : `Kitos prekės: ${c.name.toLowerCase()}`, products: rest },
+    ].filter((s) => s.products.length > 0);
+  });
+}
 
 export type CategorySlug = (typeof shopCategories)[number]['slug'];
 export const categoryBySlug = (slug: string) => shopCategories.find((c) => c.slug === slug);

@@ -93,6 +93,21 @@ const produktai = defineCollection({
     z.object({
       title: z.string().min(3).max(100),
       category: z.enum(['pleveles', 'irankiai']),
+      /** Grupė kategorijos viduje – src/lib/shop.ts (shopGroups) */
+      group: z
+        .enum([
+          'zibintu-tamsinimas',
+          'zibintu-spalvotos',
+          'zibintu-skaidrios',
+          'automobilio-stiklams',
+          'langams',
+          'menteles',
+          'peiliai',
+          'rinkiniai',
+          'zibintu-slifavimas',
+        ])
+        .or(z.literal('').transform(() => null))
+        .nullish(),
       /** Trumpas aprašymas – kortelėje ir Google paieškoje */
       description: z.string().min(20).max(320),
       /** Kaina eurais (galutinė pirkėjui) */
