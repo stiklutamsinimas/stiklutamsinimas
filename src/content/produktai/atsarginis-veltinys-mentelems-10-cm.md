@@ -44,7 +44,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Susidėvėjęs arba purvinas veltinys braižo plėvelę. Keiskite jį, kai tik pasišiaušia.

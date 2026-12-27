@@ -52,7 +52,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Priglauskite kreiptuvą prie krašto, įstatykite peilį į griovelį ir traukite abu kartu. Taip liks lygus, vienodo pločio kraštas.
