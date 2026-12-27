@@ -8,10 +8,10 @@ unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-1.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-2.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-3.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-4.avif
+  - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-1.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-5.avif
 imageAlt: "Didelis plėvelių klijavimo įrankių rinkinys"
 variantLabel: "Komplektas"
