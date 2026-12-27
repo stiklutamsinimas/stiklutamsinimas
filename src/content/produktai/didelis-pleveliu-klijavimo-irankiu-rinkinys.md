@@ -12,21 +12,23 @@ images:
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-3.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-4.avif
   - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-1.avif
-  - ../../assets/produktai/didelis-pleveliu-klijavimo-irankiu-rinkinys-5.avif
 imageAlt: "Didelis plėvelių klijavimo įrankių rinkinys"
 variantLabel: "Komplektas"
 variants:
   - name: "15 dalių"
+    image: 1
     price: 15.99
     inStock: true
     sourceSku: "14:350853#Kit 15 Pcs"
     sourceCost: 12.58
   - name: "17 dalių, su saugiu pjovikliu"
+    image: 2
     price: 16.99
     inStock: true
     sourceSku: "14:10#Kit 17 Pcs"
     sourceCost: 13.7
   - name: "45 dalys, su magnetais ir pirštinėmis"
+    image: 3
     price: 46.99
     inStock: true
     sourceSku: "14:350852#Kit 45 Pcs"

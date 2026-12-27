@@ -127,6 +127,8 @@ const produktai = defineCollection({
             name: z.string().min(1),
             price: z.number().nonnegative().nullish(),
             inStock: z.boolean().default(true),
+            /** Kelinta prekės nuotrauka (nuo 1) rodoma pasirinkus variantą */
+            image: z.number().int().min(1).nullish(),
             /** AliExpress varianto kodas (sku_attr) – automatiniam užsakymui. Žr. /admin/aliexpress */
             sourceSku: z.string().nullish(),
             /** Kainų patikra (scripts/aliexpress-kainos.mjs): savikaina ir ar „neturime“ pažymėjo ji */

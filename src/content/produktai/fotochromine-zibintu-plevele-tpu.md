@@ -8,9 +8,9 @@ unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/fotochromine-zibintu-plevele-tpu-1.avif
   - ../../assets/produktai/fotochromine-zibintu-plevele-tpu-2.avif
   - ../../assets/produktai/fotochromine-zibintu-plevele-tpu-3.avif
+  - ../../assets/produktai/fotochromine-zibintu-plevele-tpu-1.avif
 imageAlt: "Fotochrominė žibintų plėvelė (TPU)"
 variantLabel: "Dydis"
 variants:

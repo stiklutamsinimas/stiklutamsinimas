@@ -9,8 +9,7 @@ minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/atsarginis-veltinys-mentelems-10-cm-1.avif
-  - ../../assets/produktai/atsarginis-veltinys-mentelems-10-cm-2.avif
-  - ../../assets/produktai/atsarginis-veltinys-mentelems-10-cm-3.avif
+  - ../../assets/produktai/atsarginis-veltinys-mentelems-10-cm-2.webp
   - ../../assets/produktai/atsarginis-veltinys-mentelems-10-cm-4.avif
 imageAlt: "Atsarginis veltinys mentelėms, 10 cm"
 variantLabel: "Kiekis"

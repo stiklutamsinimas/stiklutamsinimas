@@ -10,18 +10,19 @@ inStock: true
 images:
   - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-5.avif
   - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-1.avif
-  - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-2.avif
   - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-3.avif
-  - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-6.avif
+  - ../../assets/produktai/mentele-su-veltiniu-plevelems-klijuoti-6.webp
 imageAlt: "Mentelė su veltiniu plėvelėms klijuoti"
 variantLabel: "Kiekis"
 variants:
   - name: "1 vnt."
+    image: 1
     price: 9.99
     inStock: true
     sourceSku: "14:350686#QP10-Felt-Squeegee"
     sourceCost: 7.52
   - name: "4 vnt."
+    image: 4
     price: 11.99
     inStock: true
     sourceSku: "14:350850#QP10-4PCS"

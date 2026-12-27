@@ -10,9 +10,8 @@ inStock: true
 images:
   - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-1.avif
   - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-2.avif
-  - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-3.avif
-  - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-4.avif
-  - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-5.avif
+  - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-3.webp
+  - ../../assets/produktai/minksta-silikonine-mentele-apsauginei-plevelei-4.webp
 imageAlt: "Minkšta silikoninė mentelė apsauginei plėvelei"
 variantLabel: "Dydis ir forma"
 variants:

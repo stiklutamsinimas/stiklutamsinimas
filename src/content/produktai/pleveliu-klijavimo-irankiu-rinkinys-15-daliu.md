@@ -9,8 +9,6 @@ minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/pleveliu-klijavimo-irankiu-rinkinys-15-daliu-1.avif
-  - ../../assets/produktai/pleveliu-klijavimo-irankiu-rinkinys-15-daliu-2.avif
-  - ../../assets/produktai/pleveliu-klijavimo-irankiu-rinkinys-15-daliu-3.avif
   - ../../assets/produktai/pleveliu-klijavimo-irankiu-rinkinys-15-daliu-5.avif
 imageAlt: "Plėvelių klijavimo įrankių rinkinys, 15 dalių"
 specs:

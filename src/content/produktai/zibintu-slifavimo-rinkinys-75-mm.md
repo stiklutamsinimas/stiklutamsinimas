@@ -8,25 +8,28 @@ unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-1.avif
+  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-5.webp
+  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-6.webp
+  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-1.webp
   - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-2.avif
   - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-3.avif
-  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-5.avif
-  - ../../assets/produktai/zibintu-slifavimo-rinkinys-75-mm-6.avif
 imageAlt: "Žibintų šlifavimo rinkinys, 75 mm"
 variantLabel: "Komplektas"
 variants:
   - name: "30 diskų (P1500–P5000)"
+    image: 1
     price: 13.99
     inStock: true
     sourceSku: "14:200013902#30Pcs 1500-5000;200007763:201336100"
     sourceCost: 10.88
   - name: "60 diskų (P800–P5000)"
+    image: 2
     price: 15.99
     inStock: true
     sourceSku: "14:201800840#60Pcs 800-5000;200007763:201336100"
     sourceCost: 12.88
   - name: "65 dalys: 60 diskų ir priedai gręžtuvui"
+    image: 3
     price: 21.99
     inStock: true
     sourceSku: "14:1254#65Pcs 800-5000;200007763:201336100"

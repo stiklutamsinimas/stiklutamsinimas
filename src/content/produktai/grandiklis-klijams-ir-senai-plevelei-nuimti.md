@@ -11,8 +11,6 @@ images:
   - ../../assets/produktai/grandiklis-klijams-ir-senai-plevelei-nuimti-1.avif
   - ../../assets/produktai/grandiklis-klijams-ir-senai-plevelei-nuimti-2.avif
   - ../../assets/produktai/grandiklis-klijams-ir-senai-plevelei-nuimti-3.avif
-  - ../../assets/produktai/grandiklis-klijams-ir-senai-plevelei-nuimti-4.avif
-  - ../../assets/produktai/grandiklis-klijams-ir-senai-plevelei-nuimti-5.avif
 imageAlt: "Grandiklis klijams ir senai plėvelei nuimti"
 specs:
   - label: "Ilgis"

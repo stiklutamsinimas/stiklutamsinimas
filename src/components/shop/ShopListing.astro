@@ -63,7 +63,7 @@ const allSupplier = Boolean(supplier) && products.every(isDropship);
             <h2 id={`${s.id}-h`} class="text-2xl sm:text-3xl">
               {s.name}
             </h2>
-            <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <ul class="mt-6 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
               {s.products.map((p, i) => (
                 <li>
                   <ProductCard product={p} eager={n === 0 && i < 4} />

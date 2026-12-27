@@ -17,16 +17,19 @@ imageAlt: "Kreiptuvas lygiam plėvelės pjovimui"
 variantLabel: "Kampas"
 variants:
   - name: "90°"
+    image: 4
     price: 11.99
     inStock: true
     sourceSku: "14:350852#90 degree"
     sourceCost: 8.84
   - name: "140°"
+    image: 5
     price: 12.99
     inStock: true
     sourceSku: "14:350853#140 degree"
     sourceCost: 9.84
   - name: "2 vnt.: 90° ir 140°"
+    image: 2
     price: 10.99
     inStock: true
     sourceSku: "14:350850#2pcs"

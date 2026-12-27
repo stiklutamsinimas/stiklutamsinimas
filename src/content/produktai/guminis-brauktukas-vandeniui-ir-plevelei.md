@@ -16,16 +16,19 @@ imageAlt: "Mažas guminis brauktukas siauroms vietoms"
 variantLabel: "Ilgis"
 variants:
   - name: "17 cm"
+    image: 2
     price: 10.99
     inStock: true
     sourceSku: "14:350852#17cm pink"
     sourceCost: 8.68
   - name: "22 cm"
+    image: 4
     price: 11.99
     inStock: true
     sourceSku: "14:350686#22cm pink"
     sourceCost: 8.98
   - name: "17 cm ir 22 cm komplektas"
+    image: 2
     price: 13.99
     inStock: true
     sourceSku: "14:350850#2 size pink"

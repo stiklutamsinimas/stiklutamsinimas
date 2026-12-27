@@ -8,54 +8,63 @@ unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/zibintu-tamsinimo-plevele-1.avif
   - ../../assets/produktai/zibintu-tamsinimo-plevele-4.avif
   - ../../assets/produktai/zibintu-tamsinimo-plevele-5.avif
   - ../../assets/produktai/zibintu-tamsinimo-plevele-6.avif
+  - ../../assets/produktai/zibintu-tamsinimo-plevele-1.webp
 imageAlt: "Žibintų tamsinimo plėvelė"
 variantLabel: "Atspalvis ir dydis"
 variants:
   - name: "Šviesiai juoda, 40 × 60 cm"
+    image: 1
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282807#Light black;200007763:201336100"
     sourceCost: 8.62
   - name: "Šviesiai juoda, 40 × 120 cm"
+    image: 1
     price: 12.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282807#Light black;200007763:201336100"
     sourceCost: 9.92
   - name: "Šviesiai juoda, 40 × 200 cm"
+    image: 1
     price: 17.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282807#Light black;200007763:201336100"
     sourceCost: 14.08
   - name: "Tamsiai juoda, 40 × 60 cm"
+    image: 2
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282808#Deep black;200007763:201336100"
     sourceCost: 8.58
   - name: "Tamsiai juoda, 40 × 120 cm"
+    image: 2
     price: 13.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282808#Deep black;200007763:201336100"
     sourceCost: 10.71
   - name: "Tamsiai juoda, 40 × 200 cm"
+    image: 2
     price: 17.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282808#Deep black;200007763:201336100"
     sourceCost: 14.13
   - name: "Matinė juoda, 40 × 60 cm"
+    image: 3
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282809#Matte black;200007763:201336100"
     sourceCost: 8.46
   - name: "Matinė juoda, 40 × 120 cm"
+    image: 3
     price: 12.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282809#Matte black;200007763:201336100"
     sourceCost: 9.74
   - name: "Matinė juoda, 40 × 200 cm"
+    image: 3
     price: 16.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282809#Matte black;200007763:201336100"

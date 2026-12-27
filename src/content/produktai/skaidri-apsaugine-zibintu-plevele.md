@@ -10,7 +10,6 @@ inStock: true
 images:
   - ../../assets/produktai/skaidri-apsaugine-zibintu-plevele-1.avif
   - ../../assets/produktai/skaidri-apsaugine-zibintu-plevele-2.avif
-  - ../../assets/produktai/skaidri-apsaugine-zibintu-plevele-3.avif
   - ../../assets/produktai/skaidri-apsaugine-zibintu-plevele-4.avif
   - ../../assets/produktai/skaidri-apsaugine-zibintu-plevele-5.avif
 imageAlt: "Skaidri apsauginė žibintų plėvelė"

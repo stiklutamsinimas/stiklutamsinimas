@@ -10,28 +10,30 @@ inStock: true
 images:
   - ../../assets/produktai/pirstines-ir-antpirsciai-plevelems-klijuoti-1.avif
   - ../../assets/produktai/pirstines-ir-antpirsciai-plevelems-klijuoti-2.avif
-  - ../../assets/produktai/pirstines-ir-antpirsciai-plevelems-klijuoti-3.avif
-  - ../../assets/produktai/pirstines-ir-antpirsciai-plevelems-klijuoti-4.avif
   - ../../assets/produktai/pirstines-ir-antpirsciai-plevelems-klijuoti-5.avif
 imageAlt: "Pirštinės ir antpirščiai plėvelėms klijuoti"
 variantLabel: "Rinkinys"
 variants:
   - name: "Pirštinės M, 1 pora"
+    image: 2
     price: 10.99
     inStock: true
     sourceSku: "14:350852#1 pair M;200007763:201336100"
     sourceCost: 8
   - name: "Pirštinės L, 1 pora"
+    image: 2
     price: 10.99
     inStock: true
     sourceSku: "14:350850#1 pair L;200007763:201336100"
     sourceCost: 8.08
   - name: "Antpirščiai, 5 vnt."
+    image: 1
     price: 9.99
     inStock: true
     sourceSku: "14:173#5pcs Finger Sleeve;200007763:201336100"
     sourceCost: 7.99
   - name: "Antpirščiai, 10 vnt."
+    image: 1
     price: 11.99
     inStock: true
     sourceSku: "14:175#10pcs Finger Sleeve;200007763:201336100"
