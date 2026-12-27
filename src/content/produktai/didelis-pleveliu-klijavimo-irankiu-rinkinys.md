@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Didelis plėvelių klijavimo įrankių rinkinys. Įrankis plėvelėms klijuoti, žibintams ir stiklams.
