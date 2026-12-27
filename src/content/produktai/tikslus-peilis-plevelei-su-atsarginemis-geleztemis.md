@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Tikslus peiliukas plėvelei apipjauti aplink žibintą ir smulkioms detalėms. Komplekte yra atsarginės geležtės.

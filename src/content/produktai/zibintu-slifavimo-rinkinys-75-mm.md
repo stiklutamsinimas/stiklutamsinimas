@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Šlifavimo diskai pageltusiems ir subraižytiems žibintams atnaujinti. Naudokite prieš poliruodami arba klijuodami plėvelę.

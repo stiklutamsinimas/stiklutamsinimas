@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Siauros mentelės plėvelės kraštams įkišti į tarpus ir išlyginti kampuose. Patogios klijuojant žibintus.
