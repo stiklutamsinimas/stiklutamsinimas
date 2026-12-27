@@ -22,7 +22,7 @@ export const shopCategories = [
     slug: 'irankiai',
     name: 'Įrankiai',
     title: 'Įrankiai plėvelių klijavimui',
-    description: 'Mentelės, peiliai, grandikliai, rinkiniai ir žibintų šlifavimo priemonės. Viskas, ko reikia plėvelei užklijuoti.',
+    description: 'Mentelės, brauktukai, peiliai, rinkiniai, pirštinės, magnetai ir žibintų šlifavimo priemonės. Viskas, ko reikia plėvelei užklijuoti.',
   },
 ] as const;
 
@@ -39,6 +39,7 @@ export const shopGroups = [
   { slug: 'menteles', category: 'irankiai', name: 'Mentelės ir brauktukai' },
   { slug: 'peiliai', category: 'irankiai', name: 'Peiliai ir grandikliai' },
   { slug: 'rinkiniai', category: 'irankiai', name: 'Įrankių rinkiniai' },
+  { slug: 'priedai', category: 'irankiai', name: 'Pirštinės, magnetai ir priedai' },
   { slug: 'zibintu-slifavimas', category: 'irankiai', name: 'Žibintų šlifavimas' },
 ] as const satisfies readonly { slug: string; category: (typeof shopCategories)[number]['slug']; name: string }[];
 

@@ -1,7 +1,8 @@
 ---
 title: "Kreiptuvas lygiam plėvelės pjovimui"
 category: irankiai
-description: "Kreiptuvas lygiam plėvelės pjovimui. Įrankis plėvelėms klijuoti, žibintams ir stiklams."
+group: peiliai
+description: "Mažas plastikinis kreiptuvas su grioveliais peiliui. Padeda nupjauti plėvelę tiesiai ir vienodu atstumu nuo krašto."
 price: 12.99
 unit: vnt.
 minQty: 1
@@ -13,9 +14,33 @@ images:
   - ../../assets/produktai/kreiptuvas-lygiam-pleveles-pjovimui-4.avif
   - ../../assets/produktai/kreiptuvas-lygiam-pleveles-pjovimui-5.avif
 imageAlt: "Kreiptuvas lygiam plėvelės pjovimui"
+variantLabel: "Kampas"
+variants:
+  - name: "90°"
+    price: 11.99
+    inStock: true
+    sourceSku: "14:350852#90 degree"
+    sourceCost: 8.84
+  - name: "140°"
+    price: 12.99
+    inStock: true
+    sourceSku: "14:350853#140 degree"
+    sourceCost: 9.84
+  - name: "2 vnt.: 90° ir 140°"
+    price: 10.99
+    inStock: true
+    sourceSku: "14:350850#2pcs"
+    sourceCost: 8.21
+specs:
+  - label: "Medžiaga"
+    value: "Plastikas"
+  - label: "90° modelis"
+    value: "5,8 × 3,5 cm"
+  - label: "140° modelis"
+    value: "7,5 × 3,5 cm"
 featured: false
-order: 100
-draft: true
+order: 43
+draft: false
 source: "https://www.aliexpress.com/item/1005008554727160.html"
 sourcePrice: 3.85
 sourceCurrency: EUR
@@ -29,4 +54,9 @@ priceRound: true
 dropship: true
 ---
 
-Kreiptuvas lygiam plėvelės pjovimui. Įrankis plėvelėms klijuoti, žibintams ir stiklams.
+Priglauskite kreiptuvą prie krašto, įstatykite peilį į griovelį ir traukite abu kartu. Taip liks lygus, vienodo pločio kraštas.
+
+- **90°** – stačiam kraštui.
+- **140°** – nuožulniam kraštui.
+
+Peilis į komplektą neįeina.
