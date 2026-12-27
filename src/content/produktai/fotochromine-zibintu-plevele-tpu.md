@@ -54,6 +54,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Plėvelė reaguoja į saulės UV spindulius. Saulėje ji tamsėja, šešėlyje ir naktį šviesėja.
