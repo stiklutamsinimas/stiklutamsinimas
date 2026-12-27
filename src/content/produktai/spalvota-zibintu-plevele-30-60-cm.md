@@ -11,7 +11,7 @@ images:
   - ../../assets/produktai/spalvota-zibintu-plevele-30-60-cm-1.avif
   - ../../assets/produktai/spalvota-zibintu-plevele-30-60-cm-2.avif
   - ../../assets/produktai/spalvota-zibintu-plevele-30-60-cm-3.avif
-  - ../../assets/produktai/spalvota-zibintu-plevele-30-60-cm-5.avif
+  - ../../assets/produktai/spalvota-zibintu-plevele-30-60-cm-5.webp
 imageAlt: "Spalvota žibintų plėvelė, 30 × 60 cm"
 variantLabel: "Spalva"
 variants:

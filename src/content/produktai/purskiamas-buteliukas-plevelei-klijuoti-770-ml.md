@@ -10,17 +10,18 @@ inStock: true
 images:
   - ../../assets/produktai/purskiamas-buteliukas-plevelei-klijuoti-770-ml-1.webp
   - ../../assets/produktai/purskiamas-buteliukas-plevelei-klijuoti-770-ml-2.avif
-  - ../../assets/produktai/purskiamas-buteliukas-plevelei-klijuoti-770-ml-3.webp
   - ../../assets/produktai/purskiamas-buteliukas-plevelei-klijuoti-770-ml-4.avif
 imageAlt: "Purškiamas buteliukas plėvelei klijuoti, 770 ml"
 variantLabel: "Spalva"
 variants:
   - name: "Juodas"
+    image: 1
     price: 16.99
     inStock: true
     sourceSku: "14:200002984#1PC Black;200007763:201336100"
     sourceCost: 13.11
   - name: "Raudonas"
+    image: 2
     price: 16.99
     inStock: true
     sourceSku: "14:175#1PC Red;200007763:201336100"

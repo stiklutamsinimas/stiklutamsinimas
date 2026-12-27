@@ -14,9 +14,9 @@ export const shopCategories = [
   {
     slug: 'pleveles',
     name: 'Plėvelės',
-    title: 'Plėvelės stiklams ir automobiliams',
+    title: 'Plėvelės žibintams',
     description:
-      'Plėvelės žibintams, automobilio stiklams ir langams: tamsinančios, spalvotos, skaidrios ir apsauginės. Patarsime, kaip pasirinkti.',
+      'Tamsinimo, spalvotos ir skaidrios apsauginės plėvelės automobilio žibintams. Patarsime, kaip pasirinkti.',
   },
   {
     slug: 'irankiai',

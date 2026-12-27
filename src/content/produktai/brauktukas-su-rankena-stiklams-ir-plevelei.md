@@ -12,26 +12,29 @@ images:
   - ../../assets/produktai/brauktukas-su-rankena-stiklams-ir-plevelei-2.avif
   - ../../assets/produktai/brauktukas-su-rankena-stiklams-ir-plevelei-3.avif
   - ../../assets/produktai/brauktukas-su-rankena-stiklams-ir-plevelei-4.avif
-  - ../../assets/produktai/brauktukas-su-rankena-stiklams-ir-plevelei-5.avif
 imageAlt: "Brauktukas su rankena stiklams ir plėvelei"
 variantLabel: "Modelis"
 variants:
   - name: "Ilga rankena, mėlynas kraštas"
+    image: 2
     price: 12.99
     inStock: true
     sourceSku: "14:350850#Triangle blue;200007763:201336100"
     sourceCost: 9.98
   - name: "Ilga rankena, žalias kraštas"
+    image: 1
     price: 12.99
     inStock: true
     sourceSku: "14:350852#Triangle green;200007763:201336100"
     sourceCost: 10.19
   - name: "Trumpa rankena, mėlynas kraštas"
+    image: 1
     price: 12.99
     inStock: true
     sourceSku: "14:173#short handle blue;200007763:201336100"
     sourceCost: 9.81
   - name: "2 vnt.: ilga ir trumpa rankena"
+    image: 1
     price: 15.99
     inStock: true
     sourceSku: "14:10#blue kit 2pcs;200007763:201336100"

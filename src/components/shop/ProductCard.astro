@@ -11,6 +11,7 @@ interface Props {
 const { product: p, eager = false } = Astro.props;
 const { min, max } = priceRange(p);
 const out = !p.data.inStock || (p.data.variants.length > 0 && p.data.variants.every((v) => !v.inStock));
+const options = p.data.variants.length;
 ---
 
 <a href={productUrl(p)} class="card card-hover group flex h-full flex-col overflow-hidden">
@@ -19,7 +20,7 @@ const out = !p.data.inStock || (p.data.variants.length > 0 && p.data.variants.ev
       src={p.data.images[0]!}
       alt={p.data.imageAlt ?? p.data.title}
       widths={[320, 480, 640]}
-      sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw"
+      sizes="(min-width:1024px) 25vw, 50vw"
       class="size-full object-cover transition duration-500 group-hover:scale-105"
       loading={eager ? 'eager' : 'lazy'}
       layout="none"
@@ -31,9 +32,10 @@ const out = !p.data.inStock || (p.data.variants.length > 0 && p.data.variants.ev
     }
     {out && <span class="absolute top-3 right-3 rounded-full bg-card/90 px-3 py-1 text-xs font-bold text-muted">Laikinai nėra</span>}
   </div>
-  <div class="flex flex-1 flex-col p-5">
+  <div class="flex flex-1 flex-col p-3.5 sm:p-5">
     {p.data.brand && <p class="text-xs font-bold tracking-[0.14em] text-muted uppercase">{p.data.brand}</p>}
-    <h3 class="mt-1 text-base leading-snug font-bold text-text group-hover:text-link">{p.data.title}</h3>
+    <h3 class="mt-1 text-sm leading-snug font-bold text-text sm:text-base group-hover:text-link">{p.data.title}</h3>
+    {options > 1 && <p class="mt-1 text-xs text-muted sm:text-sm">{p.data.variantLabel ?? 'Variantai'}: {options} {options % 10 === 0 || (options > 10 && options < 20) ? 'pasirinkimų' : 'pasirinkimai'}</p>}
     <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-3">
       <span class="text-lg font-extrabold text-link">
         {min !== max && 'nuo '}

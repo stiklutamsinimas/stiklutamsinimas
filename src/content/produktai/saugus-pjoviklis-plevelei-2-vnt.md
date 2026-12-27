@@ -9,19 +9,20 @@ minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-1.avif
+  - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-4.webp
+  - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-5.webp
   - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-2.avif
-  - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-3.avif
-  - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-4.avif
-  - ../../assets/produktai/saugus-pjoviklis-plevelei-2-vnt-5.avif
 imageAlt: "Saugus pjoviklis plėvelei, 2 vnt."
 variantLabel: "Spalva"
 variants:
   - name: "Mėlyni, 2 vnt."
+    image: 2
     price: 13.99
     inStock: true
     sourceSku: "5:361386;200000182:173#2Pcs Blue"
     sourceCost: 10.5
   - name: "Oranžiniai, 2 vnt."
+    image: 3
     price: 13.99
     inStock: true
     sourceSku: "5:361386;200000182:350852#2Pcs Orange"

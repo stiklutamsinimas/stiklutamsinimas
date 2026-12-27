@@ -8,7 +8,7 @@ unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/mazos-menteles-kampams-ir-tarpams-2.avif
+  - ../../assets/produktai/mazos-menteles-kampams-ir-tarpams-2.webp
   - ../../assets/produktai/mazos-menteles-kampams-ir-tarpams-1.avif
   - ../../assets/produktai/mazos-menteles-kampams-ir-tarpams-3.avif
   - ../../assets/produktai/mazos-menteles-kampams-ir-tarpams-4.avif
@@ -17,16 +17,19 @@ imageAlt: "Mažos mentelės kampams ir tarpams"
 variantLabel: "Komplektas"
 variants:
   - name: "3 vnt. (žalios)"
+    image: 1
     price: 9.99
     inStock: true
     sourceSku: "14:175#3pcs"
     sourceCost: 7.88
   - name: "1 vnt. (juoda, su magnetu)"
+    image: 5
     price: 11.99
     inStock: true
     sourceSku: "14:193#one Black"
     sourceCost: 9.36
   - name: "4 vnt. (3 žalios ir juoda)"
+    image: 2
     price: 13.99
     inStock: true
     sourceSku: "14:173#4Pcs"

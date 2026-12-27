@@ -9,19 +9,19 @@ minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/magnetai-plevelei-prilaikyti-1.avif
-  - ../../assets/produktai/magnetai-plevelei-prilaikyti-2.avif
   - ../../assets/produktai/magnetai-plevelei-prilaikyti-3.avif
-  - ../../assets/produktai/magnetai-plevelei-prilaikyti-4.avif
-  - ../../assets/produktai/magnetai-plevelei-prilaikyti-5.avif
+  - ../../assets/produktai/magnetai-plevelei-prilaikyti-5.webp
 imageAlt: "Magnetai plėvelei prilaikyti"
 variantLabel: "Kiekis"
 variants:
   - name: "1 vnt., juodas"
+    image: 3
     price: 13.99
     inStock: true
     sourceSku: "14:193#A black"
     sourceCost: 10.49
   - name: "2 vnt., mėlyni"
+    image: 2
     price: 14.99
     inStock: true
     sourceSku: "14:350850#2pcs blue"

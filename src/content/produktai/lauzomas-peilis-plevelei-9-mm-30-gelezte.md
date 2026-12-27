@@ -9,10 +9,8 @@ minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-1.avif
-  - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-2.avif
-  - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-3.avif
-  - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-4.avif
   - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-5.avif
+  - ../../assets/produktai/lauzomas-peilis-plevelei-9-mm-30-gelezte-2.avif
 imageAlt: "Laužomas peilis plėvelei, 9 mm, 30° geležtė"
 variantLabel: "Komplektas"
 variants:
