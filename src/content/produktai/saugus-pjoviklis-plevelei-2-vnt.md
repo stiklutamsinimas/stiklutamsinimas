@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Saugus pjoviklis plėvelei, 2 vnt.. Įrankis plėvelėms klijuoti, žibintams ir stiklams.

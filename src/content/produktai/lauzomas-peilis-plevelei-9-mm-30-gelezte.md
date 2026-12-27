@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Laužomas peilis plėvelei, 9 mm, 30° geležtė. Įrankis plėvelėms klijuoti, žibintams ir stiklams.

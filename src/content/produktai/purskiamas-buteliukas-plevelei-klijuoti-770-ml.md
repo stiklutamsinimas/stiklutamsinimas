@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Purškiamas buteliukas plėvelei klijuoti, 770 ml. Įrankis plėvelėms klijuoti, žibintams ir stiklams.

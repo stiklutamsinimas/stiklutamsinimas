@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Atsarginis veltinys mentelėms, 10 cm. Įrankis plėvelėms klijuoti, žibintams ir stiklams.
