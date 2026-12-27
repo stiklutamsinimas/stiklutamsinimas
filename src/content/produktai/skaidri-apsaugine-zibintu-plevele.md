@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Skaidri blizgi plėvelė žibintams. Apsaugo žibintą nuo smulkių įbrėžimų ir nekeičia jo spalvos.

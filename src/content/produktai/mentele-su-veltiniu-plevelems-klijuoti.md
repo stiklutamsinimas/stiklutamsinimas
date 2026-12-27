@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Plastikinė mentelė su minkštu veltinio kraštu. Išlygina plėvelę, išstumia orą ir vandenį, nebraižo paviršiaus.

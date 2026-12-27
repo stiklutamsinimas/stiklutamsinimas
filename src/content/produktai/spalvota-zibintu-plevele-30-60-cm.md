@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Spalvota lipni plėvelė žibintams ir rūko žibintams. Pasirinkite spalvą: geltona, oranžinė, raudona, mėlyna, žalia ir kitos.

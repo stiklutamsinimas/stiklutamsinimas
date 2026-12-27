@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Plėvelė žibintams, kuri saulėje patamsėja, o be saulės vėl tampa skaidri. Pagaminta iš tvirto TPU.
