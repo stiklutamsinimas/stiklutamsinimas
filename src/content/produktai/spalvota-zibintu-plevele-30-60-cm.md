@@ -19,52 +19,52 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "200000182:200211869#Gold 30X60CM"
-    sourceCost: 9.42
+    sourceCost: 9.52
   - name: "Geltona (fluorescencinė)"
     price: 11.99
     inStock: true
     sourceSku: "200000182:173#Fluorescence 30X60CM"
-    sourceCost: 9.4
+    sourceCost: 9.5
   - name: "Oranžinė"
     price: 12.99
     inStock: true
     sourceSku: "200000182:193#Orange 30X60CM"
-    sourceCost: 9.68
+    sourceCost: 9.78
   - name: "Raudona"
     price: 11.99
     inStock: true
     sourceSku: "200000182:691#Red 30X60CM"
-    sourceCost: 9.35
+    sourceCost: 9.46
   - name: "Rožinė"
     price: 11.99
     inStock: true
     sourceSku: "200000182:200000914#Pink 30X60CM"
-    sourceCost: 9.52
+    sourceCost: 9.63
   - name: "Violetinė"
     price: 11.99
     inStock: true
     sourceSku: "200000182:200013901#Purple  30X60CM"
-    sourceCost: 9.3
+    sourceCost: 9.4
   - name: "Šviesiai mėlyna"
     price: 11.99
     inStock: true
     sourceSku: "200000182:29#Light Blue 30X60CM"
-    sourceCost: 9.42
+    sourceCost: 9.52
   - name: "Tamsiai mėlyna"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:94#Dark blue 30X60CM"
-    sourceCost: 9.63
+    sourceCost: 9.78
   - name: "Žalia"
     price: 11.99
     inStock: true
     sourceSku: "200000182:350853#Green  30X60CM"
-    sourceCost: 9.38
+    sourceCost: 9.48
   - name: "Šviesiai juoda"
     price: 11.99
     inStock: true
     sourceSku: "200000182:350850#Light Black 30X60CM"
-    sourceCost: 8.83
+    sourceCost: 8.92
 specs:
   - label: "Medžiaga"
     value: "PVC"
@@ -74,9 +74,9 @@ featured: false
 order: 30
 draft: false
 source: "https://www.aliexpress.com/item/1005007792356624.html"
-sourcePrice: 3.69
+sourcePrice: 3.79
 sourceCurrency: EUR
-sourceCost: 9.68
+sourceCost: 9.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

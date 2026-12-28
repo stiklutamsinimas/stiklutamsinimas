@@ -33,7 +33,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "200000182:350853#10pcs blades"
-    sourceCost: 8.92
+    sourceCost: 8.93
 specs:
   - label: "Geležtės plotis"
     value: "9 mm"

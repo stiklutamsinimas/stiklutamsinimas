@@ -21,7 +21,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:350852#90 degree"
-    sourceCost: 8.84
+    sourceCost: 8.83
   - name: "140°"
     image: 5
     price: 12.99

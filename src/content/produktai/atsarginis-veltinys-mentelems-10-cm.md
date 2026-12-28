@@ -23,7 +23,7 @@ variants:
     price: 16.99
     inStock: true
     sourceSku: "14:193#40Pcs"
-    sourceCost: 13.08
+    sourceCost: 13.09
 specs:
   - label: "Dydis"
     value: "10 × 5 cm"
@@ -33,9 +33,9 @@ featured: false
 order: 36
 draft: false
 source: "https://www.aliexpress.com/item/1005007849297586.html"
-sourcePrice: 7.09
+sourcePrice: 7.1
 sourceCurrency: EUR
-sourceCost: 13.08
+sourceCost: 13.09
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

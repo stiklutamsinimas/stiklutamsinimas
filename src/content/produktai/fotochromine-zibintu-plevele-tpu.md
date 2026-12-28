@@ -3,7 +3,7 @@ title: "Fotochrominė žibintų plėvelė (TPU)"
 category: pleveles
 group: zibintu-tamsinimas
 description: "Plėvelė saulėje patamsėja, o be saulės vėl tampa skaidri. Pagaminta iš TPU. Dieną žibintai tamsūs, naktį – šviesūs."
-price: 53.99
+price: 52.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -18,22 +18,22 @@ variants:
     price: 16.99
     inStock: true
     sourceSku: "5:872#30x50CM-11.8x19IN;355:203282807#Clear to black gray"
-    sourceCost: 13.19
+    sourceCost: 12.98
   - name: "30 × 100 cm"
     price: 24.99
     inStock: true
     sourceSku: "5:4182#30x100CM-11.8x39IN;355:203282807#Clear to black gray"
-    sourceCost: 19.78
+    sourceCost: 19.48
   - name: "30 × 200 cm"
-    price: 53.99
+    price: 52.99
     inStock: true
     sourceSku: "5:115781#30x200CM-11.8x78IN;355:203282807#Clear to black gray"
-    sourceCost: 43.58
+    sourceCost: 42.58
   - name: "40 × 100 cm"
-    price: 45.99
+    price: 44.99
     inStock: true
     sourceSku: "5:361386#40x100CM-15.8x39IN;355:203282807#Clear to black gray"
-    sourceCost: 37.28
+    sourceCost: 36.38
 specs:
   - label: "Medžiaga"
     value: "TPU"
@@ -44,9 +44,9 @@ featured: false
 order: 20
 draft: false
 source: "https://www.aliexpress.com/item/1005012218215738.html"
-sourcePrice: 37.59
+sourcePrice: 36.59
 sourceCurrency: EUR
-sourceCost: 43.58
+sourceCost: 42.58
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

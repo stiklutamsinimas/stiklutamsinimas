@@ -26,13 +26,13 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "14:350852#Triangle green;200007763:201336100"
-    sourceCost: 10.19
+    sourceCost: 10.18
   - name: "Trumpa rankena, mėlynas kraštas"
     image: 1
     price: 12.99
     inStock: true
     sourceSku: "14:173#short handle blue;200007763:201336100"
-    sourceCost: 9.81
+    sourceCost: 9.82
   - name: "2 vnt.: ilga ir trumpa rankena"
     image: 1
     price: 15.99

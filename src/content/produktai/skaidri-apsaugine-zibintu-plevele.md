@@ -24,7 +24,7 @@ variants:
     price: 15.99
     inStock: true
     sourceSku: "5:361386#30X100cm;200000182:350686#C-Clear"
-    sourceCost: 12.71
+    sourceCost: 12.72
   - name: "30 × 120 cm"
     price: 16.99
     inStock: true
