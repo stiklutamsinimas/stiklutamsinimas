@@ -38,7 +38,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:193#30 pcs blades;200007763:201336100"
-    sourceCost: 9.59
+    sourceCost: 9.6
 specs:
   - label: "Kotas"
     value: "Aliuminio lydinys"

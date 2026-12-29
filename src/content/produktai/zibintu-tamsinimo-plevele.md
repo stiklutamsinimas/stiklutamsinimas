@@ -20,25 +20,25 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 8.71
+    sourceCost: 8.72
   - name: "Šviesiai juoda, 40 × 120 cm"
     image: 1
     price: 12.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 10.04
+    sourceCost: 10.08
   - name: "Šviesiai juoda, 40 × 200 cm"
     image: 1
     price: 17.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 14.29
+    sourceCost: 14.32
   - name: "Tamsiai juoda, 40 × 60 cm"
     image: 2
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282808#Deep black;200007763:201336100"
-    sourceCost: 8.63
+    sourceCost: 8.68
   - name: "Tamsiai juoda, 40 × 120 cm"
     image: 2
     price: 13.99
@@ -50,7 +50,7 @@ variants:
     price: 17.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282808#Deep black;200007763:201336100"
-    sourceCost: 14.38
+    sourceCost: 14.41
   - name: "Matinė juoda, 40 × 60 cm"
     image: 3
     price: 10.99
@@ -68,7 +68,7 @@ variants:
     price: 16.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282809#Matte black;200007763:201336100"
-    sourceCost: 13.6
+    sourceCost: 13.62
 specs:
   - label: "Medžiaga"
     value: "PVC"
@@ -78,9 +78,9 @@ featured: true
 order: 10
 draft: false
 source: "https://www.aliexpress.com/item/1005009738340127.html"
-sourcePrice: 8.39
+sourcePrice: 8.42
 sourceCurrency: EUR
-sourceCost: 14.38
+sourceCost: 14.41
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

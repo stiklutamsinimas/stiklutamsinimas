@@ -21,13 +21,13 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:350852#90 degree"
-    sourceCost: 8.83
+    sourceCost: 8.88
   - name: "140°"
     image: 5
     price: 12.99
     inStock: true
     sourceSku: "14:350853#140 degree"
-    sourceCost: 9.84
+    sourceCost: 9.88
   - name: "2 vnt.: 90° ir 140°"
     image: 2
     price: 10.99
@@ -45,9 +45,9 @@ featured: false
 order: 43
 draft: false
 source: "https://www.aliexpress.com/item/1005008554727160.html"
-sourcePrice: 3.85
+sourcePrice: 3.89
 sourceCurrency: EUR
-sourceCost: 9.84
+sourceCost: 9.88
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

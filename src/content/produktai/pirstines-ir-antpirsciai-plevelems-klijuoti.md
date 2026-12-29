@@ -25,19 +25,19 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "14:350850#1 pair L;200007763:201336100"
-    sourceCost: 8.08
+    sourceCost: 8.09
   - name: "Antpirščiai, 5 vnt."
     image: 1
-    price: 9.99
+    price: 10.99
     inStock: true
     sourceSku: "14:173#5pcs Finger Sleeve;200007763:201336100"
-    sourceCost: 7.99
+    sourceCost: 8.01
   - name: "Antpirščiai, 10 vnt."
     image: 1
     price: 11.99
     inStock: true
     sourceSku: "14:175#10pcs Finger Sleeve;200007763:201336100"
-    sourceCost: 8.88
+    sourceCost: 8.89
 specs:
   - label: "Pirštinės M"
     value: "Ilgis 20,5 cm, plotis 9 cm"
@@ -49,9 +49,9 @@ featured: false
 order: 64
 draft: false
 source: "https://www.aliexpress.com/item/1005010376540021.html"
-sourcePrice: 2.89
+sourcePrice: 2.9
 sourceCurrency: EUR
-sourceCost: 8.88
+sourceCost: 8.89
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

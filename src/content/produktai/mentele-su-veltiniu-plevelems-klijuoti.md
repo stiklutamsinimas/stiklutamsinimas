@@ -20,13 +20,13 @@ variants:
     price: 9.99
     inStock: true
     sourceSku: "14:350686#QP10-Felt-Squeegee"
-    sourceCost: 7.52
+    sourceCost: 7.53
   - name: "4 vnt."
     image: 4
     price: 11.99
     inStock: true
     sourceSku: "14:350850#QP10-4PCS"
-    sourceCost: 9.43
+    sourceCost: 9.44
 specs:
   - label: "Medžiaga"
     value: "Plastikas, veltinis"
@@ -36,9 +36,9 @@ featured: true
 order: 10
 draft: false
 source: "https://www.aliexpress.com/item/1005007857094569.html"
-sourcePrice: 3.44
+sourcePrice: 3.45
 sourceCurrency: EUR
-sourceCost: 9.43
+sourceCost: 9.44
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

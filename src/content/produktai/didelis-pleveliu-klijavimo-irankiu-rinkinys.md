@@ -3,7 +3,7 @@ title: "Didelis plėvelių klijavimo įrankių rinkinys"
 category: irankiai
 group: rinkiniai
 description: "Mentelės, įrankiai kampams, peilis ir atsarginis veltinys viename rinkinyje. Pasirinkite 15, 17 arba 45 dalis."
-price: 46.99
+price: 47.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -20,19 +20,19 @@ variants:
     price: 15.99
     inStock: true
     sourceSku: "14:350853#Kit 15 Pcs"
-    sourceCost: 12.58
+    sourceCost: 12.59
   - name: "17 dalių, su saugiu pjovikliu"
     image: 2
     price: 16.99
     inStock: true
     sourceSku: "14:10#Kit 17 Pcs"
-    sourceCost: 13.7
+    sourceCost: 13.72
   - name: "45 dalys, su magnetais ir pirštinėmis"
     image: 3
-    price: 46.99
+    price: 47.99
     inStock: true
     sourceSku: "14:350852#Kit 45 Pcs"
-    sourceCost: 38.28
+    sourceCost: 38.38
 specs:
   - label: "15 dalių"
     value: "4 mentelės, 3 įrankiai kampams, 2 veltiniai, peilis, 5 geležtės"
@@ -44,9 +44,9 @@ featured: false
 order: 61
 draft: false
 source: "https://www.aliexpress.com/item/1005012177014696.html"
-sourcePrice: 32.29
+sourcePrice: 32.39
 sourceCurrency: EUR
-sourceCost: 38.28
+sourceCost: 38.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

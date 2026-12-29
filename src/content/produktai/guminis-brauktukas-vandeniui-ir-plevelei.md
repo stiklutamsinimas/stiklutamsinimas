@@ -20,7 +20,7 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "14:350852#17cm pink"
-    sourceCost: 8.68
+    sourceCost: 8.69
   - name: "22 cm"
     image: 4
     price: 11.99

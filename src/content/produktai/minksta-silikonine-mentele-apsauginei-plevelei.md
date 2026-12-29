@@ -24,17 +24,17 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "14:173#A T-6.5cm"
-    sourceCost: 10.04
+    sourceCost: 10.08
   - name: "10 cm, stačiakampė"
     price: 13.99
     inStock: true
     sourceSku: "14:350852#A 10cm"
-    sourceCost: 11.09
+    sourceCost: 11.11
   - name: "10 cm, įstriža"
     price: 13.99
     inStock: true
     sourceSku: "14:350686#A T-10cm"
-    sourceCost: 11.08
+    sourceCost: 11.1
   - name: "3 vnt.: 3, 6 ir 10 cm"
     price: 20.99
     inStock: true
