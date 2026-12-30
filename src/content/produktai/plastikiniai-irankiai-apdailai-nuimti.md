@@ -1,7 +1,8 @@
 ---
 title: "Plastikiniai įrankiai apdailai nuimti"
 category: irankiai
-description: "Plastikiniai įrankiai durų apdailai ir spaustukams nuimti. Nebraižo dažų ir plastiko."
+group: priedai
+description: "Plastikiniai įrankiai durų apdailai, juostelėms ir spaustukams nuimti prieš klijuojant plėvelę."
 price: 11.99
 unit: vnt.
 minQty: 1
@@ -11,15 +12,22 @@ images:
   - ../../assets/produktai/plastikiniai-irankiai-apdailai-nuimti-2.avif
   - ../../assets/produktai/plastikiniai-irankiai-apdailai-nuimti-3.avif
   - ../../assets/produktai/plastikiniai-irankiai-apdailai-nuimti-4.avif
-  - ../../assets/produktai/plastikiniai-irankiai-apdailai-nuimti-5.avif
 imageAlt: "Plastikiniai įrankiai apdailai nuimti"
+specs:
+  - label: "Komplekte"
+    value: "4 įrankiai"
+  - label: "Ilgiai"
+    value: "22, 19, 16 ir 14 cm"
+  - label: "Medžiaga"
+    value: "Plastikas"
+sourceSku: "14:691#4pcs-cqb"
 featured: false
-order: 100
-draft: true
+order: 67
+draft: false
 source: "https://www.aliexpress.com/item/1005012172639964.html"
-sourcePrice: 3.34
+sourcePrice: 3.09
 sourceCurrency: EUR
-sourceCost: 9.33
+sourceCost: 9.08
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -29,4 +37,6 @@ priceRound: true
 dropship: true
 ---
 
-Plastikiniai įrankiai durų apdailai ir spaustukams nuimti. Nebraižo dažų ir plastiko.
+Nuėmus apdailą plėvelę galima užlenkti už krašto. Tada kraštas laikosi geriau ir jo nesimato.
+
+Plastikas minkštesnis už metalą, todėl mažiau rizikuojate subraižyti dažus. Kelkite pamažu, arčiau spaustuko. Šaltyje plastikinės detalės trapios – salonas turi būti šiltas.

@@ -105,6 +105,7 @@ const produktai = defineCollection({
           'peiliai',
           'rinkiniai',
           'priedai',
+          'valymas',
           'zibintu-slifavimas',
         ])
         .or(z.literal('').transform(() => null))

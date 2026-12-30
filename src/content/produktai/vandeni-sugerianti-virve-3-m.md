@@ -1,8 +1,9 @@
 ---
 title: "Vandenį sugerianti virvė, 3 m"
 category: irankiai
-description: "Minkšta pinta virvė. Sugeria vandenį prie stiklo krašto ir saugo prietaisų skydelį."
-price: 20.99
+group: priedai
+description: "Minkšta pinta virvė prie stiklo krašto. Sugeria vandenį, kad jis nebėgtų ant prietaisų skydelio."
+price: 14.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -12,13 +13,21 @@ images:
   - ../../assets/produktai/vandeni-sugerianti-virve-3-m-3.avif
   - ../../assets/produktai/vandeni-sugerianti-virve-3-m-4.avif
 imageAlt: "Vandenį sugerianti virvė, 3 m"
+specs:
+  - label: "Ilgis"
+    value: "3 m"
+  - label: "Storis"
+    value: "apie 2,5 cm"
+  - label: "Spalva"
+    value: "Juoda, raudona ir balta"
+sourceSku: "14:193#Black Red White;200007763:201336100"
 featured: false
-order: 100
-draft: true
+order: 68
+draft: false
 source: "https://www.aliexpress.com/item/1005010285561263.html"
-sourcePrice: 10.59
+sourcePrice: 5.4
 sourceCurrency: EUR
-sourceCost: 16.58
+sourceCost: 11.39
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -28,4 +37,6 @@ priceRound: true
 dropship: true
 ---
 
-Minkšta pinta virvė. Sugeria vandenį prie stiklo krašto ir saugo prietaisų skydelį.
+Klijuojant plėvelę šlapiuoju būdu vanduo teka žemyn. Virvę patieskite palei stiklo apačią, ir ji jį sugers.
+
+Permirkusią virvę išgręžkite. Elektroniką papildomai uždenkite [apsaugine plėvele su lipnia juosta](/parduotuve/irankiai/apsaugine-uzdengimo-plevele-su-lipnia-juosta-20-m).
