@@ -1,7 +1,7 @@
 ---
 title: "Valytuvų svirties nuėmiklis"
 category: irankiai
-group: stiklu-keitimas
+group: ""
 description: "Metalinis nuėmiklis valytuvų svirčiai. Praverčia keičiant priekinį stiklą arba pačią svirtį."
 price: 14.99
 unit: vnt.
@@ -18,7 +18,7 @@ specs:
 sourceSku: "14:350853#Silver"
 featured: false
 order: 76
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005007011726433.html"
 sourcePrice: 5.39
 sourceCurrency: EUR
