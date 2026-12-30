@@ -78,8 +78,8 @@ Kasdien ryte ir iškart pakeitus prekes (GitHub Actions `.github/workflows/aliex
 
 - **Pasikeitė prekės kaina, siuntimas ar muitas** – jūsų kaina perskaičiuojama.
 - **Prekės / varianto AliExpress nebėra** – pažymima „Laikinai neturime“ (nupirkti negalima). Kai vėl atsiranda – grąžinama.
-- **Savikaina pasikeitė daugiau nei 2,5 karto** – nekeičiama (gali būti klaida), tik pranešama.
-- Apie pakeitimus gaunate laišką „AliExpress kainos: … pakeitimai“. Svetainė atsinaujina per kelias minutes.
+- **Savikaina pasikeitė daugiau nei 2,5 karto** – nekeičiama (gali būti klaida), tik įrašoma ataskaitoje.
+- Laiškai apie kainas nesiunčiami. Ataskaita: GitHub → Actions → „AliExpress kainos“ → paskutinis paleidimas. Svetainė atsinaujina per kelias minutes.
 
 Ką „neturime“ pažymėjote patys – kainų patikra neliečia.
 Paleisti ranka: GitHub → Actions → „AliExpress kainos“ → Run workflow.

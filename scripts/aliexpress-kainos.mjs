@@ -7,12 +7,12 @@
  *  - kaina = savikaina × (1 + antkainis %) + priedas, apvalinant iki ,99 (src/lib/pricing.ts; laukai markup, markupFixed, priceRound);
  *  - variantams su „AliExpress varianto kodu“ – atskira kaina pagal jų savikainą;
  *  - jei AliExpress prekės/varianto nebėra – pažymima „neturime“ (inStock: false, sourceOut: true), kai vėl yra – grąžinama;
- *  - savikaina pasikeitė daugiau nei 2,5 karto – nekeičiama, tik pranešama (gali būti klaida).
+ *  - savikaina pasikeitė daugiau nei 2,5 karto – nekeičiama, tik įrašoma ataskaitoje (gali būti klaida).
  *
- * node --experimental-strip-types scripts/aliexpress-kainos.mjs                 – patikra, pakeisti failai, ataskaita į $REPORT_FILE
- * node --experimental-strip-types scripts/aliexpress-kainos.mjs --report FAILAS – išsiųsti ataskaitą laišku (po git push)
+ * node --experimental-strip-types scripts/aliexpress-kainos.mjs – patikra, pakeisti failai, ataskaita GitHub Actions paleidimo puslapyje
+ * Laiškai apie kainas nesiunčiami (savininko prašymu, 2026-12-30).
  */
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { appendFile, readdir, readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
@@ -188,7 +188,6 @@ export function applyInfo(doc, info, report) {
 }
 
 async function main() {
-  const reportFile = process.env.REPORT_FILE;
   const files = (await readdir(DIR)).filter((f) => f.endsWith('.md'));
   const items = [];
   for (const f of files) {
@@ -220,34 +219,24 @@ async function main() {
     }
   }
   console.log(JSON.stringify(report, null, 2));
-  if (reportFile) await writeFile(reportFile, JSON.stringify(report));
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, reportText(report));
 }
 
-/** Laiškas savininkui (tik jei yra ką pranešti) */
-async function sendReport(file) {
-  const r = JSON.parse(await readFile(file, 'utf8'));
-  if (!r.changes.length && !r.out.length && !r.back.length && !r.problems.length && !r.started.length) {
-    console.log('Pranešti nėra ką.');
-    return;
-  }
-  const block = (title, list) => (list.length ? `${title}\n${list.map((x) => `• ${x}`).join('\n')}\n\n` : '');
-  const text =
-    `AliExpress kainų patikra (${today}).\n\n` +
-    block('Pakeistos kainos (svetainė atsinaujins per kelias minutes):', r.changes) +
-    block('AliExpress nebeparduodama – pažymėta „Laikinai neturime“:', r.out) +
-    block('Vėl galima pirkti:', r.back) +
-    block('Reikia jūsų dėmesio:', r.problems) +
-    block('Naujos prekės – kaina apskaičiuota su siuntimu ir mokesčiais:', r.started) +
-    'Prekes galite peržiūrėti ir pataisyti: https://stiklutamsinimas.eu/admin\nŠį laišką siunčia jūsų svetainė automatiškai.';
-  const n = r.changes.length + r.out.length + r.back.length + r.started.length;
-  const subject = n ? `AliExpress kainos: ${n} pakeitim${n === 1 ? 'as' : n < 10 ? 'ai' : 'ų'}` : 'AliExpress kainų patikra: reikia dėmesio';
-  await api(await oidcToken(), { action: 'report', subject, text });
-  console.log('Ataskaita išsiųsta.');
+/** Ataskaita GitHub Actions paleidimo puslapyje (laiškai savininko prašymu nesiunčiami) */
+export function reportText(r) {
+  const block = (title, list) => (list.length ? `### ${title}\n${list.map((x) => `- ${x}`).join('\n')}\n\n` : '');
+  return (
+    `## AliExpress kainų patikra (${today})\n\n` +
+    (block('Pakeistos kainos', r.changes) +
+      block('AliExpress nebeparduodama – pažymėta „Laikinai neturime“', r.out) +
+      block('Vėl galima pirkti', r.back) +
+      block('Reikia dėmesio', r.problems) +
+      block('Naujos prekės – kaina apskaičiuota su siuntimu ir mokesčiais', r.started) || 'Pakeitimų nėra.\n')
+  );
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const i = process.argv.indexOf('--report');
-  (i > 0 ? sendReport(process.argv[i + 1]) : main()).catch((e) => {
+  main().catch((e) => {
     console.error(e.message || e);
     process.exit(1);
   });

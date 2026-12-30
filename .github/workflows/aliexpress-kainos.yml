@@ -1,6 +1,6 @@
 # AliExpress prekių kainos ir likučiai (scripts/aliexpress-kainos.mjs): kaina = (prekė + siuntimas + muitas) × antkainis,
 # išparduotos pažymimos „neturime“. Kasdien ir iškart pakeitus prekes (importas, /admin).
-# Pakeitimai įrašomi į saugyklą (svetainė atsinaujina pati), apie juos – laiškas. Paslapčių nereikia (GitHub OIDC).
+# Pakeitimai įrašomi į saugyklą (svetainė atsinaujina pati), ataskaita – paleidimo puslapyje (laiškai nesiunčiami). Paslapčių nereikia (GitHub OIDC).
 name: AliExpress kainos
 
 on:
@@ -35,7 +35,6 @@ jobs:
       - name: Patikrinti kainas
         env:
           YAML_FROM: ${{ runner.temp }}/deps/
-          REPORT_FILE: ${{ runner.temp }}/ataskaita.json
         run: node --experimental-strip-types --no-warnings scripts/aliexpress-kainos.mjs
 
       - name: Įrašyti pakeitimus
@@ -46,8 +45,3 @@ jobs:
           git commit -qam "AliExpress kainų ir likučių atnaujinimas $(date -u +%F)"
           git pull -q --rebase origin main
           git push -q origin HEAD:main
-
-      - name: Laiškas apie pakeitimus
-        env:
-          YAML_FROM: ${{ runner.temp }}/deps/
-        run: node --experimental-strip-types --no-warnings scripts/aliexpress-kainos.mjs --report "$RUNNER_TEMP/ataskaita.json"
