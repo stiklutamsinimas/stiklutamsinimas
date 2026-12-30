@@ -1,7 +1,8 @@
 ---
 title: "Valytuvų svirties nuėmiklis"
 category: irankiai
-description: "Metalinis nuėmiklis, skirtas valytuvų svirčiai nuimti ir sumontuoti keičiant priekinį stiklą."
+group: stiklu-keitimas
+description: "Metalinis nuėmiklis valytuvų svirčiai. Praverčia keičiant priekinį stiklą arba pačią svirtį."
 price: 14.99
 unit: vnt.
 minQty: 1
@@ -11,9 +12,13 @@ images:
   - ../../assets/produktai/valytuvu-svirties-nuemiklis-2.avif
   - ../../assets/produktai/valytuvu-svirties-nuemiklis-3.avif
 imageAlt: "Valytuvų svirties nuėmiklis"
+specs:
+  - label: "Tipas"
+    value: "Dviejų kablių, su varžtu"
+sourceSku: "14:350853#Silver"
 featured: false
-order: 100
-draft: true
+order: 76
+draft: false
 source: "https://www.aliexpress.com/item/1005007011726433.html"
 sourcePrice: 5.39
 sourceCurrency: EUR
@@ -27,4 +32,10 @@ priceRound: true
 dropship: true
 ---
 
-Metalinis nuėmiklis, skirtas valytuvų svirčiai nuimti ir sumontuoti. Idealiai tinka priekinio stiklo keitimui arba valytuvų svirties keitimui. Pagamintas iš tvirto metalo, užtikrinančio patikimą naudojimą.
+Valytuvo svirtis dažnai prirūdija prie ašies. Nuėmiklis ją nukelia tolygiai, todėl nereikia laužti atsuktuvu.
+
+1. Nuimkite dangtelį ir atsukite svirties veržlę.
+2. Užkabinkite nuėmiklį už svirties.
+3. Sukite rankenėlę, kol svirtis atsilaisvins.
+
+Prieš pirkdami patikrinkite, ar aplink jūsų svirties ašį yra vietos nuėmikliui.

@@ -21,8 +21,8 @@ export const shopCategories = [
   {
     slug: 'irankiai',
     name: 'Įrankiai',
-    title: 'Įrankiai plėvelių klijavimui',
-    description: 'Mentelės, brauktukai, peiliai, rinkiniai, pirštinės, magnetai, valymo ir žibintų šlifavimo priemonės. Viskas, ko reikia plėvelei užklijuoti.',
+    title: 'Įrankiai plėvelėms, stiklams ir žibintams',
+    description: 'Mentelės, brauktukai, peiliai, rinkiniai, pirštinės, magnetai, valymo, žibintų poliravimo, stiklų keitimo ir kėbulo apsaugos prekės.',
   },
 ] as const;
 
@@ -41,7 +41,9 @@ export const shopGroups = [
   { slug: 'rinkiniai', category: 'irankiai', name: 'Įrankių rinkiniai' },
   { slug: 'priedai', category: 'irankiai', name: 'Pirštinės, magnetai ir priedai' },
   { slug: 'valymas', category: 'irankiai', name: 'Valymas ir paviršiaus paruošimas' },
-  { slug: 'zibintu-slifavimas', category: 'irankiai', name: 'Žibintų šlifavimas' },
+  { slug: 'zibintu-slifavimas', category: 'irankiai', name: 'Žibintų šlifavimas ir poliravimas' },
+  { slug: 'stiklu-keitimas', category: 'irankiai', name: 'Stiklų keitimo įrankiai' },
+  { slug: 'kebulo-apsauga', category: 'irankiai', name: 'Kėbulo apsauga' },
 ] as const satisfies readonly { slug: string; category: (typeof shopCategories)[number]['slug']; name: string }[];
 
 export interface ProductSection {
