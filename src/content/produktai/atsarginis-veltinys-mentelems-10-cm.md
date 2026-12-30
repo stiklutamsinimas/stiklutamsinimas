@@ -1,7 +1,7 @@
 ---
 title: "Atsarginis veltinys mentelėms, 10 cm"
 category: irankiai
-group: menteles
+group: kebulo-aptraukimas
 description: "Lipnus veltinio kraštas 10 cm mentelėms. Pakeiskite susidėvėjusį veltinį ir mentelė vėl nebraižys plėvelės."
 price: 16.99
 unit: vnt.
@@ -30,7 +30,7 @@ specs:
   - label: "Tvirtinimas"
     value: "Lipni nugarėlė"
 featured: false
-order: 36
+order: 41
 draft: false
 source: "https://www.aliexpress.com/item/1005007849297586.html"
 sourcePrice: 7.19

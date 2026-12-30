@@ -1,7 +1,7 @@
 ---
 title: "Atsarginės geležtės grandikliui"
 category: irankiai
-group: peiliai
+group: stiklu-tamsinimas
 description: "Metalinės geležtės grandikliui. Padeda nuo stiklo nuimti klijus, lipdukus ir seną plėvelę."
 price: 20.99
 unit: vnt.
@@ -32,7 +32,7 @@ specs:
   - label: "Medžiaga"
     value: "Plienas"
 featured: false
-order: 45
+order: 20
 draft: false
 source: "https://www.aliexpress.com/item/1005007706583808.html"
 sourcePrice: 10.39

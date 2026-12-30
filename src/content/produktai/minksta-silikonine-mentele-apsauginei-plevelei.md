@@ -1,7 +1,7 @@
 ---
 title: "Minkšta silikoninė mentelė apsauginei plėvelei"
 category: irankiai
-group: menteles
+group: zibintu-klijavimas
 description: "Lanksti silikoninė mentelė be aštrių kraštų. Išstumia vandenį iš po apsauginės plėvelės ir jos nebraižo."
 price: 20.99
 unit: vnt.
@@ -46,7 +46,7 @@ specs:
   - label: "Aukštis"
     value: "7,5 cm"
 featured: false
-order: 34
+order: 33
 draft: false
 source: "https://www.aliexpress.com/item/1005006982350592.html"
 sourcePrice: 10.59

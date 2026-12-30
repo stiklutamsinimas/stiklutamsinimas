@@ -1,7 +1,7 @@
 ---
 title: "Mentelė su veltiniu plėvelėms klijuoti"
 category: irankiai
-group: menteles
+group: kebulo-aptraukimas
 description: "Plastikinė 10 cm mentelė su minkštu veltinio kraštu. Išlygina plėvelę, išstumia orą ir vandenį, nebraižo paviršiaus."
 price: 11.99
 unit: vnt.
@@ -33,7 +33,7 @@ specs:
   - label: "Dydis"
     value: "10 × 7,3 cm"
 featured: true
-order: 10
+order: 40
 draft: false
 source: "https://www.aliexpress.com/item/1005007857094569.html"
 sourcePrice: 3.45

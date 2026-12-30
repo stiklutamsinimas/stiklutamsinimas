@@ -1,7 +1,7 @@
 ---
 title: "Apsauginė uždengimo plėvelė su lipnia juosta, 20 m"
 category: irankiai
-group: valymas
+group: stiklu-tamsinimas
 description: "Plona plėvelė su lipnia juosta krašte. Uždengia saloną ir kėbulą nuo vandens, dulkių ir dažų."
 price: 21.99
 unit: vnt.
@@ -46,7 +46,7 @@ specs:
   - label: "Tvirtinimas"
     value: "Lipni juosta viename krašte"
 featured: false
-order: 73
+order: 23
 draft: false
 source: "https://www.aliexpress.com/item/1005007864138727.html"
 sourcePrice: 11.29

@@ -1,7 +1,7 @@
 ---
 title: "Kreiptuvas lygiam plėvelės pjovimui"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Mažas plastikinis kreiptuvas su grioveliais peiliui. Padeda nupjauti plėvelę tiesiai ir vienodu atstumu nuo krašto."
 price: 12.99
 unit: vnt.
@@ -42,7 +42,7 @@ specs:
   - label: "140° modelis"
     value: "7,5 × 3,5 cm"
 featured: false
-order: 43
+order: 65
 draft: false
 source: "https://www.aliexpress.com/item/1005008554727160.html"
 sourcePrice: 3.89

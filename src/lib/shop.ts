@@ -22,7 +22,7 @@ export const shopCategories = [
     slug: 'irankiai',
     name: 'Įrankiai',
     title: 'Įrankiai plėvelių klijavimui',
-    description: 'Mentelės, brauktukai, peiliai, rinkiniai, pirštinės, magnetai, valymo ir žibintų šlifavimo priemonės. Viskas, ko reikia plėvelei užklijuoti.',
+    description: 'Įrankiai stiklų tamsinimui, žibintų klijavimui, kėbulo aptraukimui plėvele ir lipdukams. Suskirstyti pagal darbą.',
   },
 ] as const;
 
@@ -36,12 +36,11 @@ export const shopGroups = [
   { slug: 'zibintu-skaidrios', category: 'pleveles', name: 'Skaidrios žibintų plėvelės' },
   { slug: 'automobilio-stiklams', category: 'pleveles', name: 'Plėvelės automobilio stiklams' },
   { slug: 'langams', category: 'pleveles', name: 'Plėvelės langams' },
-  { slug: 'menteles', category: 'irankiai', name: 'Mentelės ir brauktukai' },
-  { slug: 'peiliai', category: 'irankiai', name: 'Peiliai ir grandikliai' },
-  { slug: 'rinkiniai', category: 'irankiai', name: 'Įrankių rinkiniai' },
-  { slug: 'priedai', category: 'irankiai', name: 'Pirštinės, magnetai ir priedai' },
-  { slug: 'valymas', category: 'irankiai', name: 'Valymas ir paviršiaus paruošimas' },
-  { slug: 'zibintu-slifavimas', category: 'irankiai', name: 'Žibintų šlifavimas' },
+  { slug: 'stiklu-tamsinimas', category: 'irankiai', name: 'Stiklų tamsinimui' },
+  { slug: 'zibintu-klijavimas', category: 'irankiai', name: 'Žibintų klijavimui' },
+  { slug: 'kebulo-aptraukimas', category: 'irankiai', name: 'Kėbulo aptraukimui plėvele' },
+  { slug: 'lipdukai', category: 'irankiai', name: 'Lipdukams' },
+  { slug: 'visiems-darbams', category: 'irankiai', name: 'Peiliai ir rinkiniai visiems darbams' },
 ] as const satisfies readonly { slug: string; category: (typeof shopCategories)[number]['slug']; name: string }[];
 
 export interface ProductSection {

@@ -1,7 +1,7 @@
 ---
 title: "Mažas guminis brauktukas siauroms vietoms"
 category: irankiai
-group: menteles
+group: stiklu-tamsinimas
 description: "Siauras 6 cm guminis brauktukas ilgu kotu. Išstumia vandenį iš po plėvelės ten, kur didelis brauktukas netelpa."
 price: 13.99
 unit: vnt.
@@ -40,7 +40,7 @@ specs:
     value: "6 cm"
 brand: "NeoWrap"
 featured: false
-order: 30
+order: 11
 draft: false
 source: "https://www.aliexpress.com/item/1005009742486012.html"
 sourcePrice: 4.7
