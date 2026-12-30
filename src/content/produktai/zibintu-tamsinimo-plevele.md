@@ -3,10 +3,10 @@ title: "Žibintų tamsinimo plėvelė"
 category: pleveles
 group: zibintu-tamsinimas
 description: "Lipni PVC plėvelė galiniams ir priekiniams žibintams tamsinti. Pasirinkite atspalvį ir ilgį. Plotis – 40 cm."
-price: 17.99
+price: 19.99
 unit: vnt.
 minQty: 1
-inStock: false
+inStock: true
 images:
   - ../../assets/produktai/zibintu-tamsinimo-plevele-4.avif
   - ../../assets/produktai/zibintu-tamsinimo-plevele-5.avif
@@ -20,7 +20,7 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 8.72
+    sourceCost: 8.73
   - name: "Šviesiai juoda, 40 × 120 cm"
     image: 1
     price: 12.99
@@ -29,10 +29,10 @@ variants:
     sourceCost: 10.08
   - name: "Šviesiai juoda, 40 × 200 cm"
     image: 1
-    price: 17.99
+    price: 19.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 14.32
+    sourceCost: 16.08
   - name: "Tamsiai juoda, 40 × 60 cm"
     image: 2
     price: 10.99
@@ -41,22 +41,22 @@ variants:
     sourceCost: 8.68
   - name: "Tamsiai juoda, 40 × 120 cm"
     image: 2
-    price: 13.99
+    price: 14.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282808#Deep black;200007763:201336100"
-    sourceCost: 10.88
+    sourceCost: 11.88
   - name: "Tamsiai juoda, 40 × 200 cm"
     image: 2
-    price: 17.99
+    price: 19.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282808#Deep black;200007763:201336100"
-    sourceCost: 14.41
+    sourceCost: 16.18
   - name: "Matinė juoda, 40 × 60 cm"
     image: 3
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282809#Matte black;200007763:201336100"
-    sourceCost: 8.54
+    sourceCost: 8.58
   - name: "Matinė juoda, 40 × 120 cm"
     image: 3
     price: 12.99
@@ -65,10 +65,10 @@ variants:
     sourceCost: 9.88
   - name: "Matinė juoda, 40 × 200 cm"
     image: 3
-    price: 16.99
+    price: 18.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282809#Matte black;200007763:201336100"
-    sourceCost: 13.62
+    sourceCost: 15.18
 specs:
   - label: "Medžiaga"
     value: "PVC"
@@ -78,9 +78,9 @@ featured: true
 order: 10
 draft: false
 source: "https://www.aliexpress.com/item/1005009738340127.html"
-sourcePrice: 8.42
+sourcePrice: 10.19
 sourceCurrency: EUR
-sourceCost: 14.41
+sourceCost: 16.18
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -88,7 +88,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceOut: true
 ---
 
 Plėvelė pritamsina žibintą ir saugo jį nuo smulkių įbrėžimų. Pašildyta ji gražiai gula ant lenktų formų.

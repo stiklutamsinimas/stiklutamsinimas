@@ -19,7 +19,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:29#A 3cm"
-    sourceCost: 9.12
+    sourceCost: 9.14
   - name: "6 cm, įstriža"
     price: 12.99
     inStock: true
@@ -29,17 +29,17 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:350852#A 10cm"
-    sourceCost: 11.11
+    sourceCost: 11.14
   - name: "10 cm, įstriža"
     price: 13.99
     inStock: true
     sourceSku: "14:350686#A T-10cm"
-    sourceCost: 11.1
+    sourceCost: 11.13
   - name: "3 vnt.: 3, 6 ir 10 cm"
     price: 20.99
     inStock: true
     sourceSku: "14:175#3 Sizes"
-    sourceCost: 16.58
+    sourceCost: 16.68
 specs:
   - label: "Medžiaga"
     value: "Silikoninė guma"
@@ -49,9 +49,9 @@ featured: false
 order: 33
 draft: false
 source: "https://www.aliexpress.com/item/1005006982350592.html"
-sourcePrice: 10.59
+sourcePrice: 10.69
 sourceCurrency: EUR
-sourceCost: 16.58
+sourceCost: 16.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

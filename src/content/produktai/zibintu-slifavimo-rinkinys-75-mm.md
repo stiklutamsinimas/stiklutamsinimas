@@ -21,19 +21,19 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:200013902#30Pcs 1500-5000;200007763:201336100"
-    sourceCost: 10.88
+    sourceCost: 10.9
   - name: "60 diskų (P800–P5000)"
     image: 2
     price: 15.99
     inStock: true
     sourceSku: "14:201800840#60Pcs 800-5000;200007763:201336100"
-    sourceCost: 12.88
+    sourceCost: 12.9
   - name: "65 dalys: 60 diskų ir priedai gręžtuvui"
     image: 3
     price: 21.99
     inStock: true
     sourceSku: "14:1254#65Pcs 800-5000;200007763:201336100"
-    sourceCost: 17.08
+    sourceCost: 17.18
 specs:
   - label: "Disko skersmuo"
     value: "75 mm"
@@ -43,9 +43,9 @@ featured: false
 order: 30
 draft: false
 source: "https://www.aliexpress.com/item/1005010439332521.html"
-sourcePrice: 11.09
+sourcePrice: 11.19
 sourceCurrency: EUR
-sourceCost: 17.08
+sourceCost: 17.18
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
