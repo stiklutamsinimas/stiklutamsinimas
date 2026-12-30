@@ -1,7 +1,7 @@
 ---
 title: "Vakuuminis siurbtukas stiklams ir įlenkimams"
 category: irankiai
-group: stiklu-keitimas
+group: ""
 description: "Siurbtukas su rankena. Padeda prilaikyti stiklą montuojant ir ištraukti nedidelį kėbulo įlenkimą."
 price: 13.99
 unit: vnt.
@@ -40,7 +40,7 @@ specs:
     value: "Skersmuo 11,5 cm, aukštis 9 cm"
 featured: false
 order: 75
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010089177361.html"
 sourcePrice: 5.21
 sourceCurrency: EUR

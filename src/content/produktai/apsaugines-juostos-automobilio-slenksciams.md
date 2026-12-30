@@ -1,7 +1,7 @@
 ---
 title: "Apsauginės juostos automobilio slenksčiams"
 category: irankiai
-group: kebulo-apsauga
+group: ""
 description: "Lipnios anglies pluošto rašto juostos durelių slenksčiams. Saugo dažus nuo batų ir krovinių."
 price: 11.99
 unit: vnt.
@@ -40,7 +40,7 @@ specs:
     value: "PVC, anglies pluošto raštas"
 featured: false
 order: 81
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005007306675515.html"
 sourcePrice: 2.95
 sourceCurrency: EUR

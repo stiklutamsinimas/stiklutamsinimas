@@ -1,7 +1,7 @@
 ---
 title: "Durelių krašto apsaugos, 4 vnt."
 category: irankiai
-group: kebulo-apsauga
+group: ""
 description: "Minkštos apsaugos durelių kraštams. Saugo dažus, kai durelės atsitrenkia į sieną ar kitą automobilį."
 price: 10.99
 unit: vnt.
@@ -39,7 +39,7 @@ specs:
     value: "Lipni juostelė"
 featured: false
 order: 80
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005006863921057.html"
 sourcePrice: 2.33
 sourceCurrency: EUR

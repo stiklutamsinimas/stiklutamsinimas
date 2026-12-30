@@ -1,7 +1,7 @@
 ---
 title: "Detalių valymo šepetėliai, 5 vnt."
 category: irankiai
-group: valymas
+group: ""
 description: "Penkių dydžių šepetėliai. Išvalo grotelių, mygtukų, emblemų ir sandarinimo gumų tarpus."
 price: 12.99
 unit: vnt.
@@ -25,7 +25,7 @@ specs:
 sourceSku: "14:173#5Pcs"
 featured: false
 order: 78
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005006982605663.html"
 sourcePrice: 4.39
 sourceCurrency: EUR
