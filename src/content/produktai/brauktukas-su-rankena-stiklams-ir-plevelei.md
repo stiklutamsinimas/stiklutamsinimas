@@ -20,25 +20,25 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "14:350850#Triangle blue;200007763:201336100"
-    sourceCost: 9.98
+    sourceCost: 9.99
   - name: "Ilga rankena, žalias kraštas"
     image: 1
     price: 12.99
     inStock: true
     sourceSku: "14:350852#Triangle green;200007763:201336100"
-    sourceCost: 10.2
+    sourceCost: 10.22
   - name: "Trumpa rankena, mėlynas kraštas"
     image: 1
     price: 12.99
     inStock: true
     sourceSku: "14:173#short handle blue;200007763:201336100"
-    sourceCost: 9.83
+    sourceCost: 9.88
   - name: "2 vnt.: ilga ir trumpa rankena"
     image: 1
     price: 15.99
     inStock: true
     sourceSku: "14:10#blue kit 2pcs;200007763:201336100"
-    sourceCost: 12.58
+    sourceCost: 12.6
 specs:
   - label: "Ilgos rankenos modelis"
     value: "24 × 13 cm"
@@ -50,9 +50,9 @@ featured: false
 order: 35
 draft: false
 source: "https://www.aliexpress.com/item/1005010044154208.html"
-sourcePrice: 6.59
+sourcePrice: 6.61
 sourceCurrency: EUR
-sourceCost: 12.58
+sourceCost: 12.6
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

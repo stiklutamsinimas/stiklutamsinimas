@@ -20,7 +20,7 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "14:350852#17cm pink"
-    sourceCost: 8.69
+    sourceCost: 8.71
   - name: "22 cm"
     image: 4
     price: 11.99
@@ -32,7 +32,7 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:350850#2 size pink"
-    sourceCost: 10.68
+    sourceCost: 10.69
 specs:
   - label: "Medžiaga"
     value: "Guma, plastikas"
@@ -43,9 +43,9 @@ featured: false
 order: 30
 draft: false
 source: "https://www.aliexpress.com/item/1005009742486012.html"
-sourcePrice: 4.69
+sourcePrice: 4.7
 sourceCurrency: EUR
-sourceCost: 10.68
+sourceCost: 10.69
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

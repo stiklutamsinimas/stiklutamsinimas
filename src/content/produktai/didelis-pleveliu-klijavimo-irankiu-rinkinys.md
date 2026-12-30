@@ -20,19 +20,19 @@ variants:
     price: 15.99
     inStock: true
     sourceSku: "14:350853#Kit 15 Pcs"
-    sourceCost: 12.59
+    sourceCost: 12.68
   - name: "17 dalių, su saugiu pjovikliu"
     image: 2
-    price: 16.99
+    price: 17.99
     inStock: true
     sourceSku: "14:10#Kit 17 Pcs"
-    sourceCost: 13.72
+    sourceCost: 13.78
   - name: "45 dalys, su magnetais ir pirštinėmis"
     image: 3
     price: 47.99
     inStock: true
     sourceSku: "14:350852#Kit 45 Pcs"
-    sourceCost: 38.38
+    sourceCost: 38.58
 specs:
   - label: "15 dalių"
     value: "4 mentelės, 3 įrankiai kampams, 2 veltiniai, peilis, 5 geležtės"
@@ -44,9 +44,9 @@ featured: false
 order: 61
 draft: false
 source: "https://www.aliexpress.com/item/1005012177014696.html"
-sourcePrice: 32.39
+sourcePrice: 32.59
 sourceCurrency: EUR
-sourceCost: 38.38
+sourceCost: 38.58
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

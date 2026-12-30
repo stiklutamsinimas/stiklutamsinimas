@@ -6,7 +6,7 @@ description: "Lipni PVC plėvelė galiniams ir priekiniams žibintams tamsinti. 
 price: 17.99
 unit: vnt.
 minQty: 1
-inStock: true
+inStock: false
 images:
   - ../../assets/produktai/zibintu-tamsinimo-plevele-4.avif
   - ../../assets/produktai/zibintu-tamsinimo-plevele-5.avif
@@ -88,6 +88,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceOut: true
 ---
 
 Plėvelė pritamsina žibintą ir saugo jį nuo smulkių įbrėžimų. Pašildyta ji gražiai gula ant lenktų formų.

@@ -3,7 +3,7 @@ title: "Skaidri apsauginė žibintų plėvelė"
 category: pleveles
 group: zibintu-skaidrios
 description: "Skaidri blizgi PVC plėvelė žibintams. Saugo nuo smulkių įbrėžimų ir nekeičia žibinto spalvos. Plotis – 30 cm."
-price: 16.99
+price: 17.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -19,17 +19,17 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "5:100014064#30X60cm;200000182:350686#C-Clear"
-    sourceCost: 11.14
+    sourceCost: 11.18
   - name: "30 × 100 cm"
     price: 15.99
     inStock: true
     sourceSku: "5:361386#30X100cm;200000182:350686#C-Clear"
     sourceCost: 12.78
   - name: "30 × 120 cm"
-    price: 16.99
+    price: 17.99
     inStock: true
     sourceSku: "5:203611026#30X120cm;200000182:350686#C-Clear"
-    sourceCost: 13.71
+    sourceCost: 13.78
 specs:
   - label: "Medžiaga"
     value: "PVC"
@@ -41,9 +41,9 @@ featured: false
 order: 40
 draft: false
 source: "https://www.aliexpress.com/item/1005010218564794.html"
-sourcePrice: 7.72
+sourcePrice: 7.79
 sourceCurrency: EUR
-sourceCost: 13.71
+sourceCost: 13.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

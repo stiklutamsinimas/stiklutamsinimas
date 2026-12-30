@@ -3,7 +3,7 @@ title: "Mažos mentelės kampams ir tarpams"
 category: irankiai
 group: menteles
 description: "Siauros mentelės plėvelės kraštams užkišti ir išlyginti. Patogios aplink žibintus, kampuose ir po tarpikliais."
-price: 13.99
+price: 14.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -21,19 +21,19 @@ variants:
     price: 9.99
     inStock: true
     sourceSku: "14:175#3pcs"
-    sourceCost: 7.88
+    sourceCost: 7.92
   - name: "1 vnt. (juoda, su magnetu)"
     image: 5
     price: 11.99
     inStock: true
     sourceSku: "14:193#one Black"
-    sourceCost: 9.36
+    sourceCost: 9.49
   - name: "4 vnt. (3 žalios ir juoda)"
     image: 2
-    price: 13.99
+    price: 14.99
     inStock: true
     sourceSku: "14:173#4Pcs"
-    sourceCost: 11.18
+    sourceCost: 11.38
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
@@ -44,9 +44,9 @@ featured: false
 order: 20
 draft: false
 source: "https://www.aliexpress.com/item/1005008077647303.html"
-sourcePrice: 5.19
+sourcePrice: 5.39
 sourceCurrency: EUR
-sourceCost: 11.18
+sourceCost: 11.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

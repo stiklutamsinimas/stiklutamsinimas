@@ -33,7 +33,7 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "14:350850#2pcs"
-    sourceCost: 8.21
+    sourceCost: 8.23
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
