@@ -1,21 +1,40 @@
 ---
 title: "Mažas siurbtukas įlenkimams traukti"
 category: irankiai
-description: "Kompaktiškas siurbtukas, skirtas greitam automobilių įlenkimų traukimui, veikia su 12 V maitinimu ir turi patogią rankeną."
+group: ilenkimu-traukimas
+description: "Rankinis siurbtukas negiliems įlenkimams ištraukti. Klijų nereikia."
 price: 12.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/mazas-siurbtukas-ilenkimams-traukti-1.avif
-  - ../../assets/produktai/mazas-siurbtukas-ilenkimams-traukti-2.avif
+  - ../../assets/produktai/mazas-siurbtukas-ilenkimams-traukti-2.webp
   - ../../assets/produktai/mazas-siurbtukas-ilenkimams-traukti-3.avif
   - ../../assets/produktai/mazas-siurbtukas-ilenkimams-traukti-4.avif
 imageAlt: "Mažas siurbtukas įlenkimams traukti"
-sku: "1005013393396206"
+variantLabel: "Kiekis"
+variants:
+  - name: "1 vnt."
+    price: 10.99
+    inStock: true
+    image: 1
+    sourceSku: "14:193#1pc"
+    sourceCost: 8.35
+  - name: "2 vnt."
+    price: 12.99
+    inStock: true
+    image: 2
+    sourceSku: "14:201733807#2pcs"
+    sourceCost: 10.08
+specs:
+  - label: "Valdymas"
+    value: "Ranka, su užspaudžiama rankena"
+  - label: "Tinka"
+    value: "Lygiems, negiliems įlenkimams"
 featured: false
-order: 100
-draft: true
+order: 79
+draft: false
 source: "https://www.aliexpress.com/item/1005013393396206.html"
 sourcePrice: 4.09
 sourceCurrency: EUR
@@ -29,11 +48,8 @@ priceRound: true
 dropship: true
 ---
 
-Šis mažas siurbtukas yra specialiai sukurtas automobilių įlenkimų traukimui. Jis yra kompaktiškas, lengvas ir patogus naudoti, todėl puikiai tinka tiek profesionalams, tiek mėgėjams.
+1. Nuvalykite paviršių ir sudrėkinkite siurbtuko kraštą.
+2. Prispauskite siurbtuką prie įlenkimo ir suspauskite rankenas.
+3. Trumpai patraukite į save.
 
-- Veikia su 12 V maitinimu (baterija arba automobilio elektros tinklas)
-- Ergonomiška rankena užtikrina patogų laikymą ir tikslų valdymą
-- Greita ir efektyvi įlenkimų traukimo technologija, leidžianti atkurti automobilio paviršiaus formą be įbrėžimų
-- Universalus siurblio galvutės dydis, tinkamas daugumai įprastų įlenkimų
-
-Naudojimas yra paprastas: prijunkite siurblį prie maitinimo šaltinio, padėkite siurblio galvutę ant įlenkimo ir lėtai traukite, kol įlenkimas išlygėja. Idealiai tinka smulkiems įlenkimams, įbrėžimams ir kitoms paviršiaus deformacijoms.
+Padeda, kai įlenkimas platus ir be aštrių briaunų. Mažam ar aštriam įlenkimui rinkitės trauktuvą su klijuojamais grybeliais.
