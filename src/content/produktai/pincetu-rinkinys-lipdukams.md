@@ -1,7 +1,8 @@
 ---
-title: "Pincetų rinkinys lipdukams"
+title: "Pincetų rinkinys lipdukams, 6 vnt."
 category: irankiai
-description: "Pincetų rinkinys lipdukams 6 vnt"
+group: lipdukai
+description: "Šeši smailūs pincetai mažoms lipduko detalėms paimti ir plėvelės likučiams nurinkti."
 price: 11.99
 unit: vnt.
 minQty: 1
@@ -10,11 +11,18 @@ images:
   - ../../assets/produktai/pincetu-rinkinys-lipdukams-1.avif
   - ../../assets/produktai/pincetu-rinkinys-lipdukams-2.avif
   - ../../assets/produktai/pincetu-rinkinys-lipdukams-3.avif
-imageAlt: "Pincetų rinkinys lipdukams"
-sku: "1005006783098194"
+imageAlt: "Pincetų rinkinys lipdukams, 6 vnt."
+specs:
+  - label: "Kiekis"
+    value: "6 vnt."
+  - label: "Medžiaga"
+    value: "Plienas"
+  - label: "Galai"
+    value: "Tiesūs ir lenktas"
+sourceSku: "14:193#Black 6pcs"
 featured: false
-order: 100
-draft: true
+order: 53
+draft: false
 source: "https://www.aliexpress.com/item/1005006783098194.html"
 sourcePrice: 3.35
 sourceCurrency: EUR
@@ -28,4 +36,6 @@ priceRound: true
 dropship: true
 ---
 
-Pincetų rinkinys lipdukams 6 vnt
+Plonais galais patogu išimti raidžių vidurius ir uždėti mažas detales. Lenktas pincetas padeda ten, kur ranka užstoja vaizdą.
+
+Galai labai smailūs, laikykite atokiau nuo vaikų.
