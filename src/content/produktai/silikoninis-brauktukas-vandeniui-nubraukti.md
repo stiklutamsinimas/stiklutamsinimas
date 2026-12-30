@@ -1,8 +1,9 @@
 ---
 title: "Silikoninis brauktukas vandeniui nubraukti"
 category: irankiai
-description: "Lankstus silikoninis brauktukas, skirtas žymėti ir braukti ant vandens bei drėgnų paviršių – greitai džiūsta, nesiskverbia ir nesukelia nuosėdų."
-price: 23.99
+group: stiklu-tamsinimas
+description: "Minkštas silikoninis brauktukas stiklams, veidrodėliams ir kėbului. Nubraukia vandenį po plovimo."
+price: 17.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -12,14 +13,21 @@ images:
   - ../../assets/produktai/silikoninis-brauktukas-vandeniui-nubraukti-3.avif
   - ../../assets/produktai/silikoninis-brauktukas-vandeniui-nubraukti-4.avif
 imageAlt: "Silikoninis brauktukas vandeniui nubraukti"
-sku: "1005007877565074"
+specs:
+  - label: "Ašmenys"
+    value: "Silikonas"
+  - label: "Kiekis"
+    value: "1 vnt."
+  - label: "Tinka"
+    value: "Stiklams, veidrodėliams, kėbului"
+sourceSku: "14:193#Car Wash Wiper 1PC"
 featured: false
-order: 100
-draft: true
+order: 26
+draft: false
 source: "https://www.aliexpress.com/item/1005007877565074.html"
-sourcePrice: 13.29
+sourcePrice: 8.41
 sourceCurrency: EUR
-sourceCost: 19.28
+sourceCost: 14.4
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -29,11 +37,8 @@ priceRound: true
 dropship: true
 ---
 
-Silikoninis brauktukas puikiai tinka žymėti įvairius paviršius, kurie yra veikiami vandens ar drėgmės – pavyzdžiui, vamzdžius, sraigtas, laivų konstrukcijas ar lauko įrangą.
+Braukite iš viršaus į apačią, po kiekvieno braukimo nušluostykite kraštą.
 
-- Lanksti silikoninė medžiaga, atspari vandeniui ir drėgmei.
-- Greitai džiūsta, nesukelia nuosėdų ar dėmių.
-- Neskenksminga aplinkai ir netoksiška.
-- Lengvai nuimama be įrankių, nesukeliant paviršiaus pažeidimų.
+Pirma nuplaukite purvą. Po brauktuku likęs smėlis gali subraižyti dažus.
 
-Naudojimas: tiesiog užrašykite norimą ženklą arba liniją ant švaraus, šiek tiek drėgno paviršiaus. Brauktukas sukietės per kelias minutes, suteikdamas patikimą žymėjimą.
+Plėvelei klijuoti rinkitės kietesnį guminį brauktuką.

@@ -1,22 +1,43 @@
 ---
 title: "Drožtukas plastikinėms mentelėms galąsti"
 category: irankiai
-description: "Drožtukas, skirtas plastikinėms mentelėms galąsti ir apdoroti, puikiai tinka stiklo tamsinimo filmų montavimui."
+group: stiklu-tamsinimas
+description: "Nudrožia atšipusį arba įbrėžtą mentelės kraštą. Mentelė vėl braukia lygiai, naujos pirkti nereikia."
 price: 10.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-1.avif
-  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-2.avif
-  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-3.avif
-  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-4.avif
-  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-5.avif
+  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-1.webp
+  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-2.webp
+  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-3.webp
+  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-4.webp
+  - ../../assets/produktai/droztukas-plastikinems-mentelems-galasti-5.webp
 imageAlt: "Drožtukas plastikinėms mentelėms galąsti"
-sku: "1005008554541649"
+variantLabel: "Spalva"
+variants:
+  - name: "Mėlynas"
+    price: 9.99
+    inStock: true
+    image: 1
+    sourceSku: "14:173#Blue"
+    sourceCost: 7.78
+  - name: "Geltonas"
+    price: 10.99
+    inStock: true
+    image: 2
+    sourceSku: "14:366#Yellow"
+    sourceCost: 8.72
+specs:
+  - label: "Dydis"
+    value: "9,5 × 4,5 cm"
+  - label: "Tinka"
+    value: "Plastikinėms plėvelių klijavimo mentelėms"
+  - label: "Kiekis"
+    value: "1 vnt."
 featured: false
-order: 100
-draft: true
+order: 27
+draft: false
 source: "https://www.aliexpress.com/item/1005008554541649.html"
 sourcePrice: 2.73
 sourceCurrency: EUR
@@ -30,11 +51,6 @@ priceRound: true
 dropship: true
 ---
 
-Drožtukas skirtas plastikinėms mentelėms galąsti ir apdoroti, kad būtų lengviau montuoti ir prižiūrėti stiklo tamsinimo filmus.
+Įstatykite mentelės kraštą į griovelį ir patraukite per visą ilgį. Pakartokite, kol kraštas bus lygus.
 
-- Pagamintas iš aukštos kokybės plieno, užtikrinančio ilgaamžiškumą.
-- Ergonomiška rankena suteikia patogų ir tvirtą sukimo kontrolę.
-- Ilgis apie 150 mm, tinkamas tiek profesionalams, tiek mėgėjams.
-- Idealiai tinka naudoti su įvairių tipų plastikinėmis mentelėmis ir kitais tamsinimo filmų įrankiais.
-
-Naudojimo patarimai: dirbkite švarioje, gerai apšviestoje vietoje, laikykite įrankį sausoje aplinkoje, kad išvengtumėte korozijos.
+Prieš drožiant nuimkite nuo mentelės veltinį. Viduje yra aštrus peiliukas, laikykite atokiau nuo vaikų.

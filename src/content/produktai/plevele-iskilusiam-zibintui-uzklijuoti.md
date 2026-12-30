@@ -1,7 +1,8 @@
 ---
-title: "Plėvelė įskilusiam žibintui užklijuoti"
+title: "Plėvelė įskilusiam žibintui užklijuoti, 3 spalvos"
 category: irankiai
-description: "Savitvirtanti plėvelė, skirta įklijuoti įskilusiems automobilio žibintams, apsaugo nuo įbrėžimų ir suteikia estetinį efektą. Galima pasirinkti iš trijų spalvų."
+group: zibintu-klijavimas
+description: "Trys lipnūs lapeliai įskilusiam žibinto stiklui laikinai uždengti: raudonas, oranžinis ir skaidrus."
 price: 14.99
 unit: vnt.
 minQty: 1
@@ -10,12 +11,19 @@ images:
   - ../../assets/produktai/plevele-iskilusiam-zibintui-uzklijuoti-1.avif
   - ../../assets/produktai/plevele-iskilusiam-zibintui-uzklijuoti-2.avif
   - ../../assets/produktai/plevele-iskilusiam-zibintui-uzklijuoti-3.avif
-  - ../../assets/produktai/plevele-iskilusiam-zibintui-uzklijuoti-4.avif
-imageAlt: "Plėvelė įskilusiam žibintui užklijuoti"
-sku: "1005008144925373"
+  - ../../assets/produktai/plevele-iskilusiam-zibintui-uzklijuoti-4.webp
+imageAlt: "Plėvelė įskilusiam žibintui užklijuoti, 3 spalvos"
+specs:
+  - label: "Lapelio dydis"
+    value: "192 × 95 mm"
+  - label: "Kiekis"
+    value: "3 vnt.: raudonas, oranžinis, skaidrus"
+  - label: "Paviršius"
+    value: "Raštuotas, panašus į žibinto stiklą"
+sourceSku: "14:175#A"
 featured: false
-order: 100
-draft: true
+order: 36
+draft: false
 source: "https://www.aliexpress.com/item/1005008144925373.html"
 sourcePrice: 5.55
 sourceCurrency: EUR
@@ -29,8 +37,6 @@ priceRound: true
 dropship: true
 ---
 
-Plėvelė skirta įklijuoti įskilusiems automobilio žibintams, apsaugo nuo įbrėžimų, purvo ir smulkių pažeidimų. Savitvirtanti konstrukcija leidžia lengvai ir greitai pritaikyti be papildomų klijų. Galima pasirinkti iš trijų spalvų, kad atitiktų jūsų automobilio dizainą.
-- Savitvirtanti plėvelė
-- Tris spalvas: juoda, mėlyna, raudona
-- Apsauga nuo įbrėžimų ir purvo
-- Lengva įklijuoti be papildomų priemonių
+Žibintą nuplaukite, nuriebalinkite ir išdžiovinkite. Iškirpkite lapelį kiek didesnį už įskilimą, priklijuokite ir prispauskite kraštus.
+
+Tai laikinas sprendimas, kol pakeisite žibintą. Techninės apžiūros metu taip suremontuotas žibintas gali netikti.
