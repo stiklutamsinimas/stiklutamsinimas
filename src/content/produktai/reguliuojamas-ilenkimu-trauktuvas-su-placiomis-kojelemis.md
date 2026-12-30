@@ -1,7 +1,8 @@
 ---
-title: "Reguliuojamas įlenkimų trauktuvas su plačiomis kojelėmis"
+title: "Reguliuojamas įlenkimų trauktuvas plačiomis kojelėmis"
 category: irankiai
-description: "Reguliuojamas įrankis, skirtas efektyviai ištraukti įlenkimus iš automobilių kėbulo, su plačiomis stabilizuojančiomis kojelėmis ir reguliuojamu rankenos ilgiu."
+group: ilenkimu-traukimas
+description: "Trauktuvas su perstatomomis kojelėmis. Atstumą pritaikysite prie įlenkimo dydžio."
 price: 28.99
 unit: vnt.
 minQty: 1
@@ -12,11 +13,37 @@ images:
   - ../../assets/produktai/reguliuojamas-ilenkimu-trauktuvas-su-placiomis-kojelemis-3.avif
   - ../../assets/produktai/reguliuojamas-ilenkimu-trauktuvas-su-placiomis-kojelemis-4.avif
   - ../../assets/produktai/reguliuojamas-ilenkimu-trauktuvas-su-placiomis-kojelemis-5.avif
-imageAlt: "Reguliuojamas įlenkimų trauktuvas su plačiomis kojelėmis"
-sku: "1005006904590441"
+imageAlt: "Reguliuojamas įlenkimų trauktuvas plačiomis kojelėmis"
+variantLabel: "Komplektas"
+variants:
+  - name: "Trauktuvas ir 18 grybelių"
+    price: 21.99
+    inStock: true
+    image: 1
+    sourceSku: "14:193#Puller with 18 Tabs"
+    sourceCost: 17.18
+  - name: "Trauktuvas ir 10 grybelių"
+    price: 25.99
+    inStock: true
+    image: 3
+    sourceSku: "14:175#Puller with 10 Tabs"
+    sourceCost: 20.38
+  - name: "Trauktuvas ir 22 grybeliai"
+    price: 28.99
+    inStock: true
+    image: 2
+    sourceSku: "14:496#Puller with 22 Tabs"
+    sourceCost: 23.18
+specs:
+  - label: "Trauktuvo ilgis"
+    value: "Apie 18 cm"
+  - label: "Kojelės"
+    value: "Perstatomos, su minkštais padais"
+  - label: "Komplekte nėra"
+    value: "Klijų pistoleto ir klijų lazdelių"
 featured: false
-order: 100
-draft: true
+order: 71
+draft: false
 source: "https://www.aliexpress.com/item/1005006904590441.html"
 sourcePrice: 17.19
 sourceCurrency: EUR
@@ -30,4 +57,6 @@ priceRound: true
 dropship: true
 ---
 
-Šis reguliuojamas įlenkimų trauktuvas yra patikimas įrankis profesionaliems ir mėgėjų automobilių remontui. Plačios, tvirtos kojelės suteikia stabilumą dirbant ant įvairių paviršių, o reguliuojama rankena leidžia pritaikyti įrankį prie skirtingų įlenkimų gylio ir pločio. Įrankis pagamintas iš aukštos kokybės plieno, užtikrinančio ilgaamžiškumą ir atsparumą nusidėvėjimui.
+Plačiau pastatytos kojelės atsiremia už įlenkimo ribų, todėl juo patogiau traukti didesnius įlenkimus.
+
+Priklijuokite grybelį karštais klijais, uždėkite trauktuvą ir pamažu spauskite rankenas. Tinka įlenkimams be dažų pažeidimo.

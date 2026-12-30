@@ -144,6 +144,7 @@ collections:
           - { label: 'Įrankiai: stiklų tamsinimui', value: stiklu-tamsinimas }
           - { label: 'Įrankiai: žibintų klijavimui', value: zibintu-klijavimas }
           - { label: 'Įrankiai: kėbulo aptraukimui plėvele', value: kebulo-aptraukimas }
+          - { label: 'Įrankiai: įlenkimų traukimui', value: ilenkimu-traukimas }
           - { label: 'Įrankiai: lipdukams', value: lipdukai }
           - { label: 'Įrankiai: peiliai ir rinkiniai visiems darbams', value: visiems-darbams }
       - label: 'Kaina, €'

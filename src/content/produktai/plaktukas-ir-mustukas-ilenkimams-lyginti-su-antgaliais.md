@@ -1,21 +1,26 @@
 ---
-title: "Plaktukas ir muštukas įlenkimams lyginti su antgaliais"
+title: "Plaktukas ir muštukas įlenkimams lyginti, su antgaliais"
 category: irankiai
-description: "Plaktukas ir muštukas įlenkimams lyginti su antgaliais"
+group: ilenkimu-traukimas
+description: "Minkštas plaktukas ir muštukas su 9 keičiamais antgaliais. Nuleidžia iškilimus, likusius po traukimo."
 price: 20.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais-1.avif
-  - ../../assets/produktai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais-2.avif
   - ../../assets/produktai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais-3.avif
-  - ../../assets/produktai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais-4.avif
-imageAlt: "Plaktukas ir muštukas įlenkimams lyginti su antgaliais"
-sku: "1005010632257090"
+  - ../../assets/produktai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais-4.webp
+imageAlt: "Plaktukas ir muštukas įlenkimams lyginti, su antgaliais"
+specs:
+  - label: "Komplekte"
+    value: "Plaktukas, muštukas ir 9 antgaliai"
+  - label: "Plaktuko galvutės"
+    value: "Guminė ir poliuretaninė"
+sourceSku: "14:193#XJCQJB10PCS"
 featured: false
-order: 100
-draft: true
+order: 75
+draft: false
 source: "https://www.aliexpress.com/item/1005010632257090.html"
 sourcePrice: 10.29
 sourceCurrency: EUR
@@ -29,4 +34,6 @@ priceRound: true
 dropship: true
 ---
 
-Plaktukas ir muštukas įlenkimams lyginti su antgaliais
+Ištraukus įlenkimą, aplink jį dažnai lieka iškilimų. Pridėkite muštuko antgalį prie iškilimo ir lengvai stuksenkite plaktuku.
+
+Smailus antgalis skirtas taškui, bukas – platesniam plotui. Stuksenkite silpnai ir vis pasitikrinkite šviesoje.
