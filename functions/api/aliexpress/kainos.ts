@@ -2,11 +2,9 @@
  * POST /api/aliexpress/kainos – kasdienė AliExpress kainų ir likučių patikra (scripts/aliexpress-kainos.mjs).
  * Kviesti gali tik šios saugyklos GitHub Actions darbas „aliexpress-kainos.yml“ (GitHub OIDC raktas – slaptažodžių nereikia).
  *   { action: 'lookup', ids: ['1005…', …] } → kiekvieno varianto savikaina Lietuvoje (prekė + siuntimas + muitas) ir likučiai
- *   { action: 'report', subject, text }     → laiškas savininkui
  */
-import { json, loadCatalog, type Ctx } from '../../../src/server/shop/env.ts';
+import { json, type Ctx } from '../../../src/server/shop/env.ts';
 import { accessToken, productCosts } from '../../../src/server/shop/aliexpress.ts';
-import { mailOwner } from '../../../src/server/shop/dropship.ts';
 import { verifyGithubOidc } from '../../../src/server/shop/oidc.ts';
 
 const AUDIENCE = 'stiklutamsinimas-kainos';
@@ -18,13 +16,7 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
   const denied = await verifyGithubOidc(token, { audience: AUDIENCE, workflow: 'aliexpress-kainos.yml' }).catch((e) => (e as Error).message);
   if (denied) return json({ ok: false, error: `Prieiga uždrausta: ${denied}` }, 403);
 
-  const body = (await request.json().catch(() => ({}))) as { action?: string; ids?: unknown; subject?: string; text?: string };
-
-  if (body.action === 'report') {
-    const catalog = await loadCatalog(request, env);
-    const sent = await mailOwner(env, catalog, String(body.subject ?? 'AliExpress kainų patikra'), String(body.text ?? ''));
-    return json({ ok: true, sent });
-  }
+  const body = (await request.json().catch(() => ({}))) as { action?: string; ids?: unknown };
 
   if (body.action !== 'lookup' || !Array.isArray(body.ids)) return json({ ok: false, error: 'Netinkama užklausa' }, 400);
   const ids = body.ids.map(String).filter((id) => /^\d{6,20}$/.test(id));
