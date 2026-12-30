@@ -1,28 +1,41 @@
 ---
 title: "Įlenkimų stūmimo strypas su keičiamais antgaliais"
 category: irankiai
-description: "Įlenkimų stūmimo strypas su keičiamais antgaliais"
-price: 28.99
+group: ilenkimu-traukimas
+description: "Lenktas strypas įlenkimui išstumti iš vidinės pusės. Antgalį parinksite pagal įlenkimo formą."
+price: 37.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-1.avif
-  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-2.avif
-  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-3.avif
-  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-4.avif
+  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-1.webp
+  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-2.webp
+  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-3.webp
+  - ../../assets/produktai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais-4.webp
 imageAlt: "Įlenkimų stūmimo strypas su keičiamais antgaliais"
-sku: "1005009949353842"
+specs:
+  - label: "Ilgis"
+    value: "Apie 50 cm"
+  - label: "Antgaliai"
+    value: "12 juodų ir 3 balti rutuliukai"
+sourceSku: "14:193#Tools"
+brand: "Besper"
 featured: false
-order: 100
-draft: true
+order: 77
+draft: false
 source: "https://www.aliexpress.com/item/1005009949353842.html"
 sourcePrice: 24.79
 sourceCurrency: EUR
+sourceCost: 30.78
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
 ---
 
-Įlenkimų stūmimo strypas su keičiamais antgaliais
+Įkiškite strypą už skardos ir mažais spustelėjimais stumkite įlenkimą iš vidaus. Smailus antgalis skirtas mažam taškui, rutuliukas – platesniam plotui.
+
+Tinka ten, kur galima pasiekti vidinę skardos pusę: sparnams, dureliams, dangčiui. Prieš darbą pasitreniruokite ant senos detalės.

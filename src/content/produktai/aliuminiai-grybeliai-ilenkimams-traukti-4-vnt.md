@@ -1,7 +1,8 @@
 ---
-title: "Aliuminiai grybeliai įlenkimams traukti 4 vnt"
+title: "Aliuminiai grybeliai įlenkimams traukti, 4 vnt."
 category: irankiai
-description: "Aliuminiai grybeliai įlenkimams traukti 4 vnt"
+group: ilenkimu-traukimas
+description: "Tvirti daugkartiniai grybeliai trauktuvui. Keturi skirtingi skersmenys, aukštis reguliuojamas."
 price: 23.99
 unit: vnt.
 minQty: 1
@@ -11,11 +12,18 @@ images:
   - ../../assets/produktai/aliuminiai-grybeliai-ilenkimams-traukti-4-vnt-2.avif
   - ../../assets/produktai/aliuminiai-grybeliai-ilenkimams-traukti-4-vnt-3.avif
   - ../../assets/produktai/aliuminiai-grybeliai-ilenkimams-traukti-4-vnt-4.avif
-imageAlt: "Aliuminiai grybeliai įlenkimams traukti 4 vnt"
-sku: "1005009278244210"
+imageAlt: "Aliuminiai grybeliai įlenkimams traukti, 4 vnt."
+specs:
+  - label: "Skersmuo"
+    value: "9, 15, 18 ir 23 mm"
+  - label: "Aukštis"
+    value: "34 mm"
+  - label: "Medžiaga"
+    value: "Aliuminis"
+sourceSku: "14:365462;200007763:201336100"
 featured: false
-order: 100
-draft: true
+order: 74
+draft: false
 source: "https://www.aliexpress.com/item/1005009278244210.html"
 sourcePrice: 12.69
 sourceCurrency: EUR
@@ -29,4 +37,6 @@ priceRound: true
 dropship: true
 ---
 
-Aliuminiai grybeliai įlenkimams traukti 4 vnt
+Metalinis grybelis nelinksta, todėl jėga tenka pačiam įlenkimui. Aukštį sureguliuosite sukdami galvutę.
+
+Klijuokite karštais klijais, o po darbo nuvalykite spiritu. Trauktuvo komplekte nėra.

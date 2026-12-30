@@ -1,7 +1,8 @@
 ---
-title: "Nailoniniai muštukai įlenkimams lyginti 3 vnt"
+title: "Nailoniniai muštukai įlenkimams lyginti, 3 vnt."
 category: irankiai
-description: "Nailoniniai muštukai įlenkimams lyginti 3 vnt"
+group: ilenkimu-traukimas
+description: "Balti nailoniniai muštukai iškilimams nuleisti. Dažus tausoja labiau nei metaliniai."
 price: 16.99
 unit: vnt.
 minQty: 1
@@ -9,11 +10,18 @@ inStock: true
 images:
   - ../../assets/produktai/nailoniniai-mustukai-ilenkimams-lyginti-3-vnt-1.avif
   - ../../assets/produktai/nailoniniai-mustukai-ilenkimams-lyginti-3-vnt-2.avif
-imageAlt: "Nailoniniai muštukai įlenkimams lyginti 3 vnt"
-sku: "1005010019297332"
+imageAlt: "Nailoniniai muštukai įlenkimams lyginti, 3 vnt."
+specs:
+  - label: "Rinkinyje"
+    value: "1 mažas ir 2 dideli"
+  - label: "Medžiaga"
+    value: "Nailonas"
+  - label: "Magnetai"
+    value: "Prilimpa prie plieninio kėbulo"
+sourceSku: "14:496#White"
 featured: false
-order: 100
-draft: true
+order: 76
+draft: false
 source: "https://www.aliexpress.com/item/1005010019297332.html"
 sourcePrice: 7.31
 sourceCurrency: EUR
@@ -27,4 +35,6 @@ priceRound: true
 dropship: true
 ---
 
-Nailoniniai muštukai įlenkimams lyginti 3 vnt
+Pridėkite galiuką prie iškilimo ir lengvai stuksenkite plaktuku. Magnetai laiko muštuką prie plieninio kėbulo, kad jis nenuriedėtų.
+
+Plaktuko komplekte nėra.

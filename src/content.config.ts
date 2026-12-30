@@ -104,6 +104,7 @@ const produktai = defineCollection({
           'stiklu-tamsinimas',
           'zibintu-klijavimas',
           'kebulo-aptraukimas',
+          'ilenkimu-traukimas',
           'lipdukai',
           'visiems-darbams',
         ])
