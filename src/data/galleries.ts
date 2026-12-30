@@ -64,6 +64,7 @@ export const ALT: Record<string, string> = {
   'darbai/vw-caddy-baltas': 'Baltas VW Caddy su tamsintais langais',
   'darbai/peugeot-rifter-tamsinti-langai': 'Peugeot Rifter su tamsintais galiniais langais',
   'darbai/renault-trafic-tamsinti-langai': 'Renault Trafic su tamsintais salono langais',
+  'darbai/toyota-corolla-cross-tamsinti-stiklai': 'Baltas Toyota Corolla Cross su tamsintais galiniais stiklais',
 
   // ---- Plėvelių pavyzdžiai
   'pleveles/onyx-15/onyx-15-chrysler-300': 'Chrysler 300 su ONYX 15 plėvele galiniuose languose',
