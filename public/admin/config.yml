@@ -146,7 +146,9 @@ collections:
           - { label: 'Įrankiai: rinkiniai', value: rinkiniai }
           - { label: 'Įrankiai: pirštinės, magnetai ir priedai', value: priedai }
           - { label: 'Įrankiai: valymas ir paviršiaus paruošimas', value: valymas }
-          - { label: 'Įrankiai: žibintų šlifavimas', value: zibintu-slifavimas }
+          - { label: 'Įrankiai: žibintų šlifavimas ir poliravimas', value: zibintu-slifavimas }
+          - { label: 'Įrankiai: stiklų keitimas', value: stiklu-keitimas }
+          - { label: 'Įrankiai: kėbulo apsauga', value: kebulo-apsauga }
       - label: 'Kaina, €'
         name: price
         widget: number
