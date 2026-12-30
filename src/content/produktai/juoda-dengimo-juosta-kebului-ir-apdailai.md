@@ -1,7 +1,7 @@
 ---
 title: "Juoda dengimo juosta kėbului ir apdailai"
 category: irankiai
-group: ""
+group: zibintu-klijavimas
 description: "Popierinė lipni juosta. Uždengia gumas, apdailą ir kėbulo kraštus poliruojant ar šlifuojant."
 price: 17.99
 unit: vnt.
@@ -41,8 +41,8 @@ specs:
   - label: "Plėšimas"
     value: "Ranka"
 featured: false
-order: 79
-draft: true
+order: 32
+draft: false
 source: "https://www.aliexpress.com/item/1005009960362139.html"
 sourcePrice: 8.49
 sourceCurrency: EUR

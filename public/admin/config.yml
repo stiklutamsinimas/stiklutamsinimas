@@ -141,12 +141,11 @@ collections:
           - { label: 'Plėvelės: skaidrios žibintams', value: zibintu-skaidrios }
           - { label: 'Plėvelės: automobilio stiklams', value: automobilio-stiklams }
           - { label: 'Plėvelės: langams', value: langams }
-          - { label: 'Įrankiai: mentelės ir brauktukai', value: menteles }
-          - { label: 'Įrankiai: peiliai ir grandikliai', value: peiliai }
-          - { label: 'Įrankiai: rinkiniai', value: rinkiniai }
-          - { label: 'Įrankiai: pirštinės, magnetai ir priedai', value: priedai }
-          - { label: 'Įrankiai: valymas ir paviršiaus paruošimas', value: valymas }
-          - { label: 'Įrankiai: žibintų šlifavimas', value: zibintu-slifavimas }
+          - { label: 'Įrankiai: stiklų tamsinimui', value: stiklu-tamsinimas }
+          - { label: 'Įrankiai: žibintų klijavimui', value: zibintu-klijavimas }
+          - { label: 'Įrankiai: kėbulo aptraukimui plėvele', value: kebulo-aptraukimas }
+          - { label: 'Įrankiai: lipdukams', value: lipdukai }
+          - { label: 'Įrankiai: peiliai ir rinkiniai visiems darbams', value: visiems-darbams }
       - label: 'Kaina, €'
         name: price
         widget: number

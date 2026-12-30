@@ -101,12 +101,11 @@ const produktai = defineCollection({
           'zibintu-skaidrios',
           'automobilio-stiklams',
           'langams',
-          'menteles',
-          'peiliai',
-          'rinkiniai',
-          'priedai',
-          'valymas',
-          'zibintu-slifavimas',
+          'stiklu-tamsinimas',
+          'zibintu-klijavimas',
+          'kebulo-aptraukimas',
+          'lipdukai',
+          'visiems-darbams',
         ])
         .or(z.literal('').transform(() => null))
         .nullish(),

@@ -1,7 +1,7 @@
 ---
 title: "Dėžutė atšipusioms geležtėms"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Kišeninė dėžutė laužomo peilio galiukams. Nulaužkite atšipusį galiuką plyšyje, ir jis liks viduje."
 price: 10.99
 unit: vnt.
@@ -49,7 +49,7 @@ specs:
   - label: "Viduje"
     value: "Magnetas geležtėms prilaikyti"
 featured: false
-order: 46
+order: 66
 draft: false
 source: "https://www.aliexpress.com/item/1005011822783746.html"
 sourcePrice: 2.62

@@ -1,7 +1,7 @@
 ---
 title: "Poliravimo kempinių rinkinys gręžtuvui, 8 dalys"
 category: irankiai
-group: ""
+group: zibintu-klijavimas
 description: "Kempinės, vilnos padas ir laikiklis gręžtuvui. Tinka žibintams ir kėbului poliruoti."
 price: 22.99
 unit: vnt.
@@ -49,8 +49,8 @@ specs:
   - label: "Tvirtinimas"
     value: "Lipukas (Velcro)"
 featured: false
-order: 74
-draft: true
+order: 31
+draft: false
 source: "https://www.aliexpress.com/item/1005008077703063.html"
 sourcePrice: 12.09
 sourceCurrency: EUR

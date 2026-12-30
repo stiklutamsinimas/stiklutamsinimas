@@ -1,7 +1,7 @@
 ---
 title: "Tikslus peilis plėvelei su atsarginėmis geležtėmis"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Tikslus peiliukas plėvelei apipjauti aplink žibintą ir smulkioms detalėms. Komplekte yra atsarginės geležtės ir dangtelis."
 price: 13.99
 unit: vnt.
@@ -46,7 +46,7 @@ specs:
     value: "Nerūdijantis plienas"
 brand: "NeoWrap"
 featured: false
-order: 40
+order: 62
 draft: false
 source: "https://www.aliexpress.com/item/1005009277895527.html"
 sourcePrice: 4.79

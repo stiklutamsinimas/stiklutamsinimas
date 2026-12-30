@@ -1,7 +1,7 @@
 ---
 title: "Mažos mentelės kampams ir tarpams"
 category: irankiai
-group: menteles
+group: kebulo-aptraukimas
 description: "Siauros mentelės plėvelės kraštams užkišti ir išlyginti. Patogios aplink žibintus, kampuose ir po tarpikliais."
 price: 14.99
 unit: vnt.
@@ -41,7 +41,7 @@ specs:
     value: "apie 13 cm (žalios)"
 brand: "NeoWrap"
 featured: false
-order: 20
+order: 43
 draft: false
 source: "https://www.aliexpress.com/item/1005008077647303.html"
 sourcePrice: 5.39

@@ -1,7 +1,7 @@
 ---
 title: "Valymo molis automobilio dažams, 100 g"
 category: irankiai
-group: valymas
+group: kebulo-aptraukimas
 description: "Minkštas molis, kuris nuo dažų surenka dervą, dulkes ir įsisenėjusias apnašas. Paruošia paviršių plėvelei."
 price: 12.99
 unit: vnt.
@@ -19,7 +19,7 @@ specs:
     value: "Mėlyna"
 sourceSku: "14:200004889#100g;200007763:201336100"
 featured: false
-order: 71
+order: 47
 draft: false
 source: "https://www.aliexpress.com/item/1005010439227923.html"
 sourcePrice: 4.3
