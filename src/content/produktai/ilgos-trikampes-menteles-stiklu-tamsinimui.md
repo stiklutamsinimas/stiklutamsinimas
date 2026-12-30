@@ -1,20 +1,28 @@
 ---
-title: "Ilgos trikampės mentelės stiklų tamsinimui"
+title: "Ilgos trikampės mentelės stiklų tamsinimui, 4 vnt."
 category: irankiai
-description: "Ilgos trikampės mentelės, skirtos stiklo tamsinimo filmų džiovinimui ir oro pašalinimui, tinka automobilių, laivų ir namų langų tamsinimui."
+group: stiklu-tamsinimas
+description: "Ilgos mentelės plėvelei prispausti stiklo kampuose ir apačioje, kur ranka netelpa."
 price: 23.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/ilgos-trikampes-menteles-stiklu-tamsinimui-1.avif
-  - ../../assets/produktai/ilgos-trikampes-menteles-stiklu-tamsinimui-2.avif
+  - ../../assets/produktai/ilgos-trikampes-menteles-stiklu-tamsinimui-2.webp
   - ../../assets/produktai/ilgos-trikampes-menteles-stiklu-tamsinimui-3.avif
-imageAlt: "Ilgos trikampės mentelės stiklų tamsinimui"
-sku: "1005009833466376"
+imageAlt: "Ilgos trikampės mentelės stiklų tamsinimui, 4 vnt."
+specs:
+  - label: "Ilgis"
+    value: "29 cm"
+  - label: "Plotis"
+    value: "12 cm"
+  - label: "Kiekis"
+    value: "4 vnt., skirtingų spalvų"
+sourceSku: "14:350686#4pcs"
 featured: false
-order: 100
-draft: true
+order: 18
+draft: false
 source: "https://www.aliexpress.com/item/1005009833466376.html"
 sourcePrice: 13.09
 sourceCurrency: EUR
@@ -28,4 +36,6 @@ priceRound: true
 dropship: true
 ---
 
-Ilgos trikampės mentelės yra specialiai sukurtos stiklo tamsinimo darbams. Jų trikampė forma leidžia patogiai pasiekti kampus ir kampuotoje vietoje esančius plotus, o ilgas rankenos ilgis užtikrina patogų ir stabilų valdymą be nuovargio. Idealiai tinka automobilių, laivų, namų ir biurų langų tamsinimo filmų džiovinimui bei oro pašalinimui.
+Smailiu galu pasieksite galinio stiklo kampus ir vietą už gumos. Plačiu kraštu išstumkite vandenį.
+
+Mentelė kieta, todėl plėvelę prieš braukdami sudrėkinkite. Atsipusį kraštą nulyginkite drožtuku plastikinėms mentelėms.
