@@ -22,7 +22,7 @@ export const shopCategories = [
     slug: 'irankiai',
     name: 'Įrankiai',
     title: 'Įrankiai plėvelėms, kėbului ir lipdukams',
-    description: 'Įrankiai stiklų tamsinimui, žibintų klijavimui, kėbulo aptraukimui plėvele, įlenkimų traukimui ir lipdukams. Suskirstyti pagal darbą.',
+    description: 'Įrankiai stiklų tamsinimui, žibintų klijavimui, kėbulo aptraukimui plėvele ir lipdukams. Suskirstyti pagal darbą.',
   },
 ] as const;
 

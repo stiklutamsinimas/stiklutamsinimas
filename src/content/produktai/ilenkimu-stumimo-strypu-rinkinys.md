@@ -40,7 +40,7 @@ specs:
     value: "4–6 mm"
 featured: false
 order: 78
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010376329790.html"
 sourcePrice: 59.39
 sourceCurrency: EUR

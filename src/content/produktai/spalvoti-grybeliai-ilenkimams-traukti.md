@@ -56,7 +56,7 @@ specs:
     value: "Trauktuvo ir klijų"
 featured: false
 order: 74
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005009769879624.html"
 sourcePrice: 13.29
 sourceCurrency: EUR
