@@ -44,6 +44,6 @@ priceRound: true
 dropship: true
 ---
 
-Siaura juosta pažymėkite plėvelės kraštą ant žibinto arba kėbulo. Plačia uždenkite dažus, kai šlifuojate žibintą.
+Siaura juosta pažymėkite plėvelės kraštą ant žibinto arba kėbulo. Plačia uždenkite dažus, kai dirbate prie žibinto.
 
 Klijuokite ant švaraus ir sauso paviršiaus. Baigę juostą nuimkite iš karto.

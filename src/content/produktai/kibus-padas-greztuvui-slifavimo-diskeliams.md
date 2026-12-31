@@ -42,7 +42,7 @@ specs:
     value: "Šlifavimo diskelių ir gręžtuvo"
 featured: false
 order: 38
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010306214598.html"
 sourcePrice: 13.29
 sourceCurrency: EUR

@@ -53,7 +53,7 @@ specs:
     value: "Šlapias arba sausas"
 featured: false
 order: 34
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010376512173.html"
 sourcePrice: 3.38
 sourceCurrency: EUR

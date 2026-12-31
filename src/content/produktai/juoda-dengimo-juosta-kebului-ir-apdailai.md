@@ -2,7 +2,7 @@
 title: "Juoda dengimo juosta kėbului ir apdailai"
 category: irankiai
 group: zibintu-klijavimas
-description: "Popierinė lipni juosta. Uždengia gumas, apdailą ir kėbulo kraštus poliruojant ar šlifuojant."
+description: "Popierinė lipni juosta. Uždengia gumas, apdailą ir kėbulo kraštus prieš klijuojant plėvelę ar dažant."
 price: 17.99
 unit: vnt.
 minQty: 1
@@ -56,7 +56,7 @@ priceRound: true
 dropship: true
 ---
 
-Prieš šlifuodami žibintą apklijuokite kėbulą aplink jį. Taip apsaugosite dažus nuo įbrėžimų.
+Prieš dirbdami su žibintu apklijuokite kėbulą aplink jį. Taip apsaugosite dažus nuo įbrėžimų.
 
 - **10–15 mm** – gumoms ir siauriems kraštams.
 - **30–50 mm** – kėbului aplink žibintą.
