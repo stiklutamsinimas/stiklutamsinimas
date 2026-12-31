@@ -20,13 +20,13 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:350850#Kit 11pcs silver;200007763:201336100"
-    sourceCost: 8.99
+    sourceCost: 9
   - name: "Juodas peilis ir 10 geležčių"
     image: 2
     price: 11.99
     inStock: true
     sourceSku: "14:350852#Kit 11pcs black;200007763:201336100"
-    sourceCost: 9.06
+    sourceCost: 9.08
   - name: "2 peiliai ir 20 geležčių"
     image: 3
     price: 13.99
@@ -38,7 +38,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:193#30 pcs blades;200007763:201336100"
-    sourceCost: 9.61
+    sourceCost: 9.62
 specs:
   - label: "Kotas"
     value: "Aliuminio lydinys"

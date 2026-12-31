@@ -30,13 +30,13 @@ variants:
     inStock: true
     image: 3
     sourceSku: "14:173#5pcs 30-30cm"
-    sourceCost: 12.88
+    sourceCost: 12.9
   - name: "30 × 30 cm, 10 vnt."
     price: 21.99
     inStock: true
     image: 4
     sourceSku: "14:193#10pcs 30-30cm"
-    sourceCost: 17.28
+    sourceCost: 17.38
   - name: "60 × 160 cm, 1 vnt."
     price: 22.99
     inStock: true

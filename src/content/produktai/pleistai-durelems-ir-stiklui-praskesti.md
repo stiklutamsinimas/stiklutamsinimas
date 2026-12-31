@@ -21,7 +21,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:193#2PCS"
-    sourceCost: 10.5
+    sourceCost: 10.51
   - name: "4 vnt."
     price: 18.99
     inStock: true

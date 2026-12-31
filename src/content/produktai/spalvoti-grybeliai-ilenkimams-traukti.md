@@ -28,13 +28,13 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:200025551#Blue 10PCS;200007763:201441035#CN"
-    sourceCost: 10.41
+    sourceCost: 10.43
   - name: "10 vnt., rožiniai"
     price: 13.99
     inStock: true
     image: 3
     sourceSku: "14:496#pink 10PCS;200007763:201441035#CN"
-    sourceCost: 10.88
+    sourceCost: 10.89
   - name: "10 vnt., raudoni"
     price: 13.99
     inStock: true
@@ -46,7 +46,7 @@ variants:
     inStock: true
     image: 5
     sourceSku: "14:365462#green 10PCS;200007763:201441035#CN"
-    sourceCost: 11.03
+    sourceCost: 11.08
 specs:
   - label: "Medžiaga"
     value: "Plastikas"

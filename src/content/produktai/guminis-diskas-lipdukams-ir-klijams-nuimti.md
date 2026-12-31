@@ -16,11 +16,11 @@ imageAlt: "Guminis diskas lipdukams ir klijams nuimti"
 variantLabel: "Diskas"
 variants:
   - name: "Lygus, 90 mm"
-    price: 14.99
+    price: 15.99
     inStock: true
     image: 2
     sourceSku: "14:350686#90mm"
-    sourceCost: 12.09
+    sourceCost: 12.11
   - name: "Dantytas, 100 mm"
     price: 18.99
     inStock: true

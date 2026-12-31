@@ -19,7 +19,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:350853#Kit 11pcs-chlan"
-    sourceCost: 8.73
+    sourceCost: 8.74
   - name: "100 geležčių be grandiklio"
     price: 12.99
     inStock: true

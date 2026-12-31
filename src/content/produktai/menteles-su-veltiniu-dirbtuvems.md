@@ -31,7 +31,7 @@ variants:
     inStock: true
     image: 3
     sourceSku: "14:350852#20pcs"
-    sourceCost: 28.78
+    sourceCost: 28.88
 specs:
   - label: "Medžiaga"
     value: "Plastikas, veltinio kraštas"
@@ -41,9 +41,9 @@ featured: false
 order: 41
 draft: false
 source: "https://www.aliexpress.com/item/1005007706412860.html"
-sourcePrice: 22.79
+sourcePrice: 22.89
 sourceCurrency: EUR
-sourceCost: 28.78
+sourceCost: 28.88
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

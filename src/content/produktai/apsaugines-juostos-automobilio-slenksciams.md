@@ -22,13 +22,13 @@ variants:
     inStock: true
     image: 5
     sourceSku: "14:200004889#Black 4pcs"
-    sourceCost: 8.2
+    sourceCost: 8.21
   - name: "5 vnt., slenksčiams ir bagažinei"
     price: 11.99
     inStock: true
     image: 6
     sourceSku: "14:200004890#Black 5pcs"
-    sourceCost: 8.94
+    sourceCost: 8.98
 specs:
   - label: "Ilgesnės juostos"
     value: "2 vnt., 60 × 7 cm"
@@ -42,9 +42,9 @@ featured: false
 order: 81
 draft: true
 source: "https://www.aliexpress.com/item/1005007306675515.html"
-sourcePrice: 2.95
+sourcePrice: 2.99
 sourceCurrency: EUR
-sourceCost: 8.94
+sourceCost: 8.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
