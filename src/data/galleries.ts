@@ -5,7 +5,8 @@
  *  1. Įkelkite .jpg į atitinkamą aplanką, pvz. src/assets/darbai/audi-a4-tamsinti-stiklai.jpg
  *  2. (Rekomenduojama) įrašykite aprašymą žemiau ALT sąraše.
  *     Jei aprašymo nėra – jis sudaromas iš galerijos pavadinimo.
- * Rikiavimas: pirmiausia rodomos nuotraukos tokia tvarka, kokia surašyta ALT sąraše.
+ * Rikiavimas: NAUJAUSIOS VIRŠUJE – naują įrašą dėkite savo grupės PRADŽIOJE.
+ *   Nuotraukos be aprašymo (pvz. įkeltos per admin) rodomos pirmos.
  */
 import type { ImageMetadata } from 'astro';
 import { galleryTitles, type GalleryFolder } from './gallery-folders';
@@ -21,6 +22,7 @@ export interface GalleryImage {
 
 export const ALT: Record<string, string> = {
   // ---- Automobilių stiklų tamsinimas – atlikti darbai
+  'darbai/toyota-corolla-cross-tamsinti-stiklai': 'Baltas Toyota Corolla Cross su tamsintais galiniais stiklais',
   'darbai/audi-q7-tamsinti-galiniai-stiklai': 'Baltas Audi Q7 su tamsintais galiniais stiklais',
   'darbai/range-rover-sport-pilkas': 'Pilkas Range Rover Sport su tamsintais galiniais langais',
   'darbai/jaguar-f-pace-raudonas': 'Raudonas Jaguar F-Pace su tamsintais stiklais',
@@ -64,7 +66,6 @@ export const ALT: Record<string, string> = {
   'darbai/vw-caddy-baltas': 'Baltas VW Caddy su tamsintais langais',
   'darbai/peugeot-rifter-tamsinti-langai': 'Peugeot Rifter su tamsintais galiniais langais',
   'darbai/renault-trafic-tamsinti-langai': 'Renault Trafic su tamsintais salono langais',
-  'darbai/toyota-corolla-cross-tamsinti-stiklai': 'Baltas Toyota Corolla Cross su tamsintais galiniais stiklais',
 
   // ---- Plėvelių pavyzdžiai
   'pleveles/onyx-15/onyx-15-chrysler-300': 'Chrysler 300 su ONYX 15 plėvele galiniuose languose',
@@ -136,6 +137,8 @@ export const ALT: Record<string, string> = {
   'poliravimas/nupoliruoti-zibintai': 'Nupoliruoti Honda Civic žibintai',
 
   // ---- Matinės plėvelės
+  'matines/biuro-pertvaros-serksnas-matine-plevele': 'Biuro stiklinė pertvara su durimis, užklijuota matine (šerkšno) plėvele',
+  'matines/biuro-pertvaros-serksnas-matine-plevele-2': 'Matinė šerkšno plėvelė ant biuro stiklinės pertvaros ir durų, vaizdas iš arčiau',
   'matines/laukiamojo-pertvaru-matinimas': 'Laukiamojo stiklinių pertvarų ir durų matinimas',
   'matines/biuro-pertvaros-matine-plevele': 'Biuro stiklinė pertvara su matine plėvele',
   'matines/biuro-duru-ir-sienos-matinimas': 'Biuro stiklo sienos ir durų matinimas',
@@ -152,8 +155,6 @@ export const ALT: Record<string, string> = {
   'matines/lango-matinimas': 'Lango matinimas matine plėvele',
   'matines/stiklo-matinimas-matine-plevele': 'Stiklas, padengtas matine plėvele',
   'matines/matine-juosta-ant-stiklo': 'Matinė juosta ant stiklo',
-  'matines/biuro-pertvaros-serksnas-matine-plevele': 'Biuro stiklinė pertvara su durimis, užklijuota matine (šerkšno) plėvele',
-  'matines/biuro-pertvaros-serksnas-matine-plevele-2': 'Matinė šerkšno plėvelė ant biuro stiklinės pertvaros ir durų, vaizdas iš arčiau',
 
   // ---- Veidrodinės plėvelės
   'veidrodines/fasado-stiklu-klijavimas-keltuvu': 'Komercinio pastato stiklinio fasado klijavimas plėvele naudojant keltuvą',
@@ -169,6 +170,7 @@ export const ALT: Record<string, string> = {
   'veidrodines/stiklo-paketai-veidrodine-plevele': 'Stiklo paketų klijavimas veidrodine plėvele dirbtuvėse',
 
   // ---- Stiklų dekoravimas
+  'dekoravimas/matinis-stiklas-lauko-durims': 'Lauko durų stiklas, dekoruotas matine plėvele su permatoma juosta',
   'dekoravimas/biuro-stiklo-dekoravimas': 'Biuro stiklinės sienos dekoravimas plėvele',
   'dekoravimas/spalvota-plevele-biuro-pertvarai': 'Oranžinė spalvota plėvelė ant biuro pertvaros',
   'dekoravimas/veidrodzio-dekoravimas': 'Veidrodinės sienos dekoravimas plėvele',
@@ -178,7 +180,6 @@ export const ALT: Record<string, string> = {
   'dekoravimas/biuro-duru-dekoravimas-linijos': 'Biuro durų dekoravimas linijų raštu',
   'dekoravimas/matines-juostos-stiklo-durims': 'Matinės juostos ant biuro stiklo durų',
   'dekoravimas/duru-stiklo-dekoravimas-juostos': 'Durų stiklas su dekoratyvinėmis juostomis',
-  'dekoravimas/matinis-stiklas-lauko-durims': 'Lauko durų stiklas, dekoruotas matine plėvele su permatoma juosta',
 
   // ---- Reklama
   'reklama/lipdukai/mercedes-vito-lipdukai': 'Mercedes-Benz Vito su dizaino lipdukais',
@@ -188,6 +189,7 @@ export const ALT: Record<string, string> = {
   'reklama/lipdukai/logotipas-ant-cisternos': 'Įmonės logotipas ant cisternos',
   'reklama/lipdukai/ploteriuotas-lipdukas-logotipas': 'Ploteriuotas įmonės logotipo lipdukas',
   'reklama/lipdukai/automobiliu-plovyklos-lipdukai': 'Automobilių plovyklos reklaminiai lipdukai',
+  'reklama/spauda/renault-trafic-perforuota-plevele-galinis-langas': 'Renault Trafic galinis langas su spausdinta perforuota plėvele – santechnikos darbų reklama',
   'reklama/spauda/pastato-reklaminis-baneris': 'Reklaminis baneris ant pastato fasado',
   'reklama/spauda/reklamine-iskaba': 'Kavinės reklaminė iškaba',
   'reklama/spauda/valties-dizaino-lipdukai': 'Valtis su spausdintais dizaino lipdukais',
@@ -195,7 +197,6 @@ export const ALT: Record<string, string> = {
   'reklama/spauda/spausdintas-plakatas': 'Spausdintas reklaminis plakatas',
   'reklama/spauda/stalo-apklijavimas': 'Stalo apklijavimas spausdinta plėvele',
   'reklama/spauda/spausdinta-plevele-durims': 'Stiklinės durys su spausdinta krioklio plėvele',
-  'reklama/spauda/renault-trafic-perforuota-plevele-galinis-langas': 'Renault Trafic galinis langas su spausdinta perforuota plėvele – santechnikos darbų reklama',
   'reklama/pries-po/degalu-kolonele-pries': 'Degalų kolonėlė prieš apklijavimą – nusidėvėjusi plėvelė',
   'reklama/pries-po/degalu-kolonele-po': 'Degalų kolonėlė po apklijavimo nauja spausdinta plėvele',
 };
@@ -212,7 +213,7 @@ const all: GalleryImage[] = Object.entries(files)
   .sort((a, b) => {
     const ia = order.indexOf(a.key);
     const ib = order.indexOf(b.key);
-    return (ia === -1 ? 1e6 : ia) - (ib === -1 ? 1e6 : ib) || a.key.localeCompare(b.key);
+    return ia - ib || a.key.localeCompare(b.key);
   });
 
 /** Visos nuotraukos iš vieno aplanko (be poaplankių) */
