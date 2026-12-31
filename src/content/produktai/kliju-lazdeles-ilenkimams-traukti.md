@@ -22,17 +22,17 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "5:200007159#10Pcs;14:200025551#7x190MM"
-    sourceCost: 9.52
+    sourceCost: 9.53
   - name: "7 × 190 mm, 20 vnt."
     price: 14.99
     inStock: true
     sourceSku: "5:200661872#20Pcs;14:200025551#7x190MM"
-    sourceCost: 11.69
+    sourceCost: 11.71
   - name: "11 × 190 mm, 15 vnt."
     price: 19.99
     inStock: true
     sourceSku: "5:200661877#15Pcs;14:175#11x190MM"
-    sourceCost: 15.58
+    sourceCost: 15.68
 specs:
   - label: "Spalva"
     value: "Juoda"
@@ -44,9 +44,9 @@ featured: false
 order: 80
 draft: false
 source: "https://www.aliexpress.com/item/1005007010339424.html"
-sourcePrice: 9.59
+sourcePrice: 9.69
 sourceCurrency: EUR
-sourceCost: 15.58
+sourceCost: 15.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

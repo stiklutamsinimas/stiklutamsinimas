@@ -20,13 +20,13 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "5:361386;200000182:173#2Pcs Blue"
-    sourceCost: 10.52
+    sourceCost: 10.58
   - name: "Oranžiniai, 2 vnt."
     image: 3
     price: 13.99
     inStock: true
     sourceSku: "5:361386;200000182:350852#2Pcs Orange"
-    sourceCost: 10.52
+    sourceCost: 10.58
 specs:
   - label: "Komplekte"
     value: "2 pjovikliai"
@@ -38,9 +38,9 @@ featured: false
 order: 64
 draft: false
 source: "https://www.aliexpress.com/item/1005005677761197.html"
-sourcePrice: 4.53
+sourcePrice: 4.59
 sourceCurrency: EUR
-sourceCost: 10.52
+sourceCost: 10.58
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

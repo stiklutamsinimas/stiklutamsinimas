@@ -20,13 +20,13 @@ variants:
     price: 10.99
     inStock: true
     sourceSku: "5:4182#40cmx60cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 8.73
+    sourceCost: 8.74
   - name: "Šviesiai juoda, 40 × 120 cm"
     image: 1
     price: 12.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282807#Light black;200007763:201336100"
-    sourceCost: 10.08
+    sourceCost: 10.09
   - name: "Šviesiai juoda, 40 × 200 cm"
     image: 1
     price: 19.99
@@ -62,13 +62,13 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "5:872#40cmx120cm;355:203282809#Matte black;200007763:201336100"
-    sourceCost: 9.88
+    sourceCost: 9.89
   - name: "Matinė juoda, 40 × 200 cm"
     image: 3
     price: 18.99
     inStock: true
     sourceSku: "5:361386#40cmx200cm;355:203282809#Matte black;200007763:201336100"
-    sourceCost: 15.18
+    sourceCost: 15.28
 specs:
   - label: "Medžiaga"
     value: "PVC"

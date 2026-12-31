@@ -25,10 +25,10 @@ variants:
     sourceSku: "200000182:350852#2pcs knife"
     sourceCost: 10.48
   - name: "Peilis ir 10 geležčių"
-    price: 12.99
+    price: 13.99
     inStock: true
     sourceSku: "200000182:10#knife with 10 blades"
-    sourceCost: 10.44
+    sourceCost: 10.48
   - name: "Tik geležtės, 10 vnt."
     price: 11.99
     inStock: true

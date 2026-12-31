@@ -27,7 +27,7 @@ variants:
     price: 17.99
     inStock: true
     sourceSku: "14:193;328:200000528;380:200136360;200007763:201336100"
-    sourceCost: 14.48
+    sourceCost: 14.51
   - name: "50 mm × 10 m"
     price: 12.99
     inStock: true
@@ -44,9 +44,9 @@ featured: false
 order: 32
 draft: false
 source: "https://www.aliexpress.com/item/1005009960362139.html"
-sourcePrice: 8.49
+sourcePrice: 8.52
 sourceCurrency: EUR
-sourceCost: 14.48
+sourceCost: 14.51
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -28,12 +28,12 @@ variants:
     price: 53.99
     inStock: true
     sourceSku: "5:115781#30x200CM-11.8x78IN;355:203282807#Clear to black gray"
-    sourceCost: 43.98
+    sourceCost: 44.08
   - name: "40 × 100 cm"
     price: 46.99
     inStock: true
     sourceSku: "5:361386#40x100CM-15.8x39IN;355:203282807#Clear to black gray"
-    sourceCost: 37.58
+    sourceCost: 37.68
 specs:
   - label: "Medžiaga"
     value: "TPU"
@@ -44,9 +44,9 @@ featured: false
 order: 20
 draft: false
 source: "https://www.aliexpress.com/item/1005012218215738.html"
-sourcePrice: 37.99
+sourcePrice: 38.09
 sourceCurrency: EUR
-sourceCost: 43.98
+sourceCost: 44.08
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

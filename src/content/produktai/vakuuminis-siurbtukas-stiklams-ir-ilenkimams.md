@@ -32,7 +32,7 @@ variants:
     inStock: true
     image: 3
     sourceSku: "14:365462#RED;200007763:201336100"
-    sourceCost: 11.2
+    sourceCost: 11.21
 specs:
   - label: "Mažas"
     value: "Skersmuo 5,5 cm, aukštis 6,5 cm"
@@ -42,9 +42,9 @@ featured: false
 order: 75
 draft: true
 source: "https://www.aliexpress.com/item/1005010089177361.html"
-sourcePrice: 5.21
+sourcePrice: 5.22
 sourceCurrency: EUR
-sourceCost: 11.2
+sourceCost: 11.21
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

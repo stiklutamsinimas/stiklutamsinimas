@@ -20,7 +20,7 @@ variants:
     price: 15.99
     inStock: true
     sourceSku: "14:10#50pcs"
-    sourceCost: 12.68
+    sourceCost: 12.69
   - name: "100 vnt."
     price: 20.99
     inStock: true

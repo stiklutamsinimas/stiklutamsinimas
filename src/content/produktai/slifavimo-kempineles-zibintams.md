@@ -19,7 +19,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:173#800-1000 Grit;100007833:695#5pcs;200007763:201336100"
-    sourceCost: 9.1
+    sourceCost: 9.12
   - name: "P1200–1500"
     price: 11.99
     inStock: true
@@ -37,13 +37,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:193#2500 Grit;100007833:695#5pcs;200007763:201336100"
-    sourceCost: 9.36
+    sourceCost: 9.37
   - name: "P3000"
     price: 11.99
     inStock: true
     image: 2
     sourceSku: "14:366#3000 Grit;100007833:695#5pcs;200007763:201336100"
-    sourceCost: 9.15
+    sourceCost: 9.16
 specs:
   - label: "Dydis"
     value: "75 × 100 × 5 mm"
@@ -55,9 +55,9 @@ featured: false
 order: 34
 draft: false
 source: "https://www.aliexpress.com/item/1005010376512173.html"
-sourcePrice: 3.37
+sourcePrice: 3.38
 sourceCurrency: EUR
-sourceCost: 9.36
+sourceCost: 9.37
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

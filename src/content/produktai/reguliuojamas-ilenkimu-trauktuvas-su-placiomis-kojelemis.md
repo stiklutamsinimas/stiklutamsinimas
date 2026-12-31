@@ -21,7 +21,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:193#Puller with 18 Tabs"
-    sourceCost: 17.18
+    sourceCost: 17.28
   - name: "Trauktuvas ir 10 grybelių"
     price: 25.99
     inStock: true
@@ -33,7 +33,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:496#Puller with 22 Tabs"
-    sourceCost: 23.18
+    sourceCost: 23.28
 specs:
   - label: "Trauktuvo ilgis"
     value: "Apie 18 cm"
@@ -45,9 +45,9 @@ featured: false
 order: 71
 draft: false
 source: "https://www.aliexpress.com/item/1005006904590441.html"
-sourcePrice: 17.19
+sourcePrice: 17.29
 sourceCurrency: EUR
-sourceCost: 23.18
+sourceCost: 23.28
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

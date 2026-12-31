@@ -16,23 +16,23 @@ imageAlt: "Įlenkimų stūmimo strypų rinkinys"
 variantLabel: "Komplektas"
 variants:
   - name: "6 strypai"
-    price: 59.99
+    price: 60.99
     inStock: true
     image: 1
     sourceSku: "14:496#6Pcs;200007763:201336100"
-    sourceCost: 48.98
+    sourceCost: 49.08
   - name: "16 dalių, su plaktuku ir muštuku"
-    price: 70.99
+    price: 71.99
     inStock: true
     image: 2
     sourceSku: "14:193#16Pcs;200007763:201336100"
-    sourceCost: 57.98
+    sourceCost: 58.38
   - name: "19 dalių, su oro pagalve ir pleištu"
     price: 79.99
     inStock: true
     image: 3
     sourceSku: "14:365462#19Pcs;200007763:201336100"
-    sourceCost: 64.98
+    sourceCost: 65.38
 specs:
   - label: "Strypų ilgis"
     value: "26, 29, 33,5, 40, 51 ir 57 cm"
@@ -42,9 +42,9 @@ featured: false
 order: 78
 draft: false
 source: "https://www.aliexpress.com/item/1005010376329790.html"
-sourcePrice: 58.99
+sourcePrice: 59.39
 sourceCurrency: EUR
-sourceCost: 64.98
+sourceCost: 65.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

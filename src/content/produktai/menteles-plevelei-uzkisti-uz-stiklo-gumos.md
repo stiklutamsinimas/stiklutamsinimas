@@ -20,13 +20,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:350852#3pcs"
-    sourceCost: 9.03
+    sourceCost: 9.04
   - name: "5 vnt."
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:350850#5pcs"
-    sourceCost: 10.02
+    sourceCost: 10.03
 specs:
   - label: "Ilgis"
     value: "17,5 cm"
@@ -36,9 +36,9 @@ featured: false
 order: 15
 draft: false
 source: "https://www.aliexpress.com/item/1005009410156130.html"
-sourcePrice: 4.03
+sourcePrice: 4.04
 sourceCurrency: EUR
-sourceCost: 10.02
+sourceCost: 10.03
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

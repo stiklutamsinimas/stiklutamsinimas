@@ -23,7 +23,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:200025551#as picture shows;200007763:201336100"
-    sourceCost: 18.68
+    sourceCost: 18.78
   - name: "Trauktuvas ir 18 mėlynų grybelių"
     price: 24.99
     inStock: true

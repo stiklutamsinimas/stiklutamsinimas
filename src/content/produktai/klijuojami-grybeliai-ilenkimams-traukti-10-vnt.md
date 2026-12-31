@@ -27,7 +27,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:365462#10Pcs 2.5x1.2CM"
-    sourceCost: 9.6
+    sourceCost: 9.61
   - name: "2 × 1 cm"
     price: 11.99
     inStock: true
@@ -45,9 +45,9 @@ featured: false
 order: 73
 draft: false
 source: "https://www.aliexpress.com/item/1005012011197115.html"
-sourcePrice: 3.61
+sourcePrice: 3.62
 sourceCurrency: EUR
-sourceCost: 9.6
+sourceCost: 9.61
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

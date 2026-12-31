@@ -19,13 +19,13 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:193#A black"
-    sourceCost: 10.53
+    sourceCost: 10.58
   - name: "2 vnt., mėlyni"
     image: 2
     price: 14.99
     inStock: true
     sourceSku: "14:350850#2pcs blue"
-    sourceCost: 12
+    sourceCost: 12.02
 specs:
   - label: "Aukštis"
     value: "6,9 cm"
@@ -37,9 +37,9 @@ featured: false
 order: 44
 draft: false
 source: "https://www.aliexpress.com/item/1005007476490867.html"
-sourcePrice: 6.01
+sourcePrice: 6.03
 sourceCurrency: EUR
-sourceCost: 12
+sourceCost: 12.02
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

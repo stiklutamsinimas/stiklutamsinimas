@@ -19,7 +19,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:29#Kit 21Pcs"
-    sourceCost: 14.34
+    sourceCost: 14.38
   - name: "39 dalys"
     price: 34.99
     inStock: true

@@ -21,13 +21,13 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:200013902#30Pcs 1500-5000;200007763:201336100"
-    sourceCost: 10.9
+    sourceCost: 10.91
   - name: "60 diskų (P800–P5000)"
     image: 2
-    price: 15.99
+    price: 16.99
     inStock: true
     sourceSku: "14:201800840#60Pcs 800-5000;200007763:201336100"
-    sourceCost: 12.9
+    sourceCost: 12.92
   - name: "65 dalys: 60 diskų ir priedai gręžtuvui"
     image: 3
     price: 21.99

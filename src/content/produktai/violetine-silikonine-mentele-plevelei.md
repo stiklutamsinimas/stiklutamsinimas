@@ -26,7 +26,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:350686#PC-2"
-    sourceCost: 9.05
+    sourceCost: 9.06
 specs:
   - label: "Dydis"
     value: "10 × 7 cm"

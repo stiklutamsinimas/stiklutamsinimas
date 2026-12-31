@@ -19,7 +19,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:29#A 3cm"
-    sourceCost: 9.14
+    sourceCost: 9.15
   - name: "6 cm, įstriža"
     price: 12.99
     inStock: true
@@ -29,12 +29,12 @@ variants:
     price: 13.99
     inStock: true
     sourceSku: "14:350852#A 10cm"
-    sourceCost: 11.14
+    sourceCost: 11.18
   - name: "10 cm, įstriža"
     price: 13.99
     inStock: true
     sourceSku: "14:350686#A T-10cm"
-    sourceCost: 11.13
+    sourceCost: 11.14
   - name: "3 vnt.: 3, 6 ir 10 cm"
     price: 20.99
     inStock: true

@@ -20,13 +20,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:350850#3Inch 4Pcs"
-    sourceCost: 14.52
+    sourceCost: 14.53
   - name: "50 mm, 2 padai ir 2 tarpikliai"
     price: 15.99
     inStock: true
     image: 2
     sourceSku: "14:350686#2Inch 4Pcs"
-    sourceCost: 12.48
+    sourceCost: 12.49
   - name: "50 ir 75 mm, po 2 padus ir tarpiklius"
     price: 23.99
     inStock: true

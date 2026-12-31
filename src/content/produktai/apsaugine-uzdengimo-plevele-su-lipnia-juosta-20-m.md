@@ -19,22 +19,22 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "14:350852;328:100016939#55cm;380:201860256"
-    sourceCost: 10.41
+    sourceCost: 10.42
   - name: "110 cm"
     price: 15.99
     inStock: true
     sourceSku: "14:350852;328:201336455#110cm;380:201860256"
-    sourceCost: 12.49
+    sourceCost: 12.5
   - name: "150 cm"
     price: 17.99
     inStock: true
     sourceSku: "14:350852;328:200000527#150cm;380:201860256"
-    sourceCost: 13.79
+    sourceCost: 13.81
   - name: "180 cm"
     price: 17.99
     inStock: true
     sourceSku: "14:350852;328:201336456#180cm;380:201860256"
-    sourceCost: 14.14
+    sourceCost: 14.18
   - name: "300 cm"
     price: 21.99
     inStock: true

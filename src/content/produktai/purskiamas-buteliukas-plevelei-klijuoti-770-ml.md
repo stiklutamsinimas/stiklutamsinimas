@@ -19,7 +19,7 @@ variants:
     price: 16.99
     inStock: true
     sourceSku: "14:200002984#1PC Black;200007763:201336100"
-    sourceCost: 13.18
+    sourceCost: 13.2
   - name: "Raudonas"
     image: 2
     price: 16.99
@@ -35,9 +35,9 @@ featured: false
 order: 17
 draft: false
 source: "https://www.aliexpress.com/item/1005010089223172.html"
-sourcePrice: 7.19
+sourcePrice: 7.21
 sourceCurrency: EUR
-sourceCost: 13.18
+sourceCost: 13.2
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -19,25 +19,25 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:173#Blue 100cm"
-    sourceCost: 9.6
+    sourceCost: 9.62
   - name: "Raudonas tinklelis, 1 m"
     price: 11.99
     inStock: true
     image: 2
     sourceSku: "14:10#Red 100cm"
-    sourceCost: 9.59
+    sourceCost: 9.6
   - name: "Mėlynas tinklelis, 2 m"
     price: 13.99
     inStock: true
     image: 1
     sourceSku: "14:29#Blue 200cm"
-    sourceCost: 11.2
+    sourceCost: 11.21
   - name: "Raudonas tinklelis, 2 m"
     price: 13.99
     inStock: true
     image: 2
     sourceSku: "14:175#Red 200cm"
-    sourceCost: 11.1
+    sourceCost: 11.12
 specs:
   - label: "Plotis"
     value: "30,5 cm"
@@ -47,9 +47,9 @@ featured: false
 order: 50
 draft: false
 source: "https://www.aliexpress.com/item/1005010530213973.html"
-sourcePrice: 5.21
+sourcePrice: 5.22
 sourceCurrency: EUR
-sourceCost: 11.2
+sourceCost: 11.21
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -27,7 +27,7 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:366#Black"
-    sourceCost: 11.68
+    sourceCost: 11.7
   - name: "Mėlynas"
     price: 14.99
     inStock: true
@@ -39,7 +39,7 @@ variants:
     inStock: true
     image: 4
     sourceSku: "14:201447326#Pink"
-    sourceCost: 11.89
+    sourceCost: 11.91
 specs:
   - label: "Dydis"
     value: "45 × 30 cm (A3)"
@@ -53,9 +53,9 @@ featured: false
 order: 54
 draft: false
 source: "https://www.aliexpress.com/item/1005007857075865.html"
-sourcePrice: 5.9
+sourcePrice: 5.92
 sourceCurrency: EUR
-sourceCost: 11.89
+sourceCost: 11.91
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

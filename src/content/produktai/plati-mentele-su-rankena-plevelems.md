@@ -28,13 +28,13 @@ variants:
     inStock: true
     image: 5
     sourceSku: "14:173#Only 1 M 21cm"
-    sourceCost: 9.53
+    sourceCost: 9.54
   - name: "Didelė, 28 cm, 1 vnt."
     price: 12.99
     inStock: true
     image: 4
     sourceSku: "14:29#Only 1 L 28cm"
-    sourceCost: 10.12
+    sourceCost: 10.13
   - name: "Vidutinė, 21 cm, 2 vnt."
     price: 14.99
     inStock: true

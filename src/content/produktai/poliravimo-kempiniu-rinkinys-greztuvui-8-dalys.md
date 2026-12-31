@@ -30,7 +30,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:350686#5 inches"
-    sourceCost: 13.5
+    sourceCost: 13.52
   - name: "150 mm"
     price: 19.99
     inStock: true

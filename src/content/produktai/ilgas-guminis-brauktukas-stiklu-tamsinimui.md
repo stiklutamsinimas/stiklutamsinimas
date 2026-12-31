@@ -22,13 +22,13 @@ variants:
     inStock: true
     image: 3
     sourceSku: "14:29#2pcs Small;200007763:201336100"
-    sourceCost: 8.98
+    sourceCost: 8.99
   - name: "Didelis, 38 cm, su rankena"
     price: 14.99
     inStock: true
     image: 2
     sourceSku: "14:173#A Large;200007763:201336100"
-    sourceCost: 11.34
+    sourceCost: 11.38
   - name: "Didelis ir mažas"
     price: 15.99
     inStock: true

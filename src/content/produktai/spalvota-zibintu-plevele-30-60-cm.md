@@ -24,17 +24,17 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "200000182:173#Fluorescence 30X60CM"
-    sourceCost: 9.53
+    sourceCost: 9.54
   - name: "Oranžinė"
     price: 12.99
     inStock: true
     sourceSku: "200000182:193#Orange 30X60CM"
-    sourceCost: 9.79
+    sourceCost: 9.8
   - name: "Raudona"
     price: 11.99
     inStock: true
     sourceSku: "200000182:691#Red 30X60CM"
-    sourceCost: 9.49
+    sourceCost: 9.5
   - name: "Rožinė"
     price: 12.99
     inStock: true
@@ -44,7 +44,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "200000182:200013901#Purple  30X60CM"
-    sourceCost: 9.43
+    sourceCost: 9.44
   - name: "Šviesiai mėlyna"
     price: 11.99
     inStock: true
@@ -54,12 +54,12 @@ variants:
     price: 12.99
     inStock: true
     sourceSku: "200000182:94#Dark blue 30X60CM"
-    sourceCost: 9.78
+    sourceCost: 9.79
   - name: "Žalia"
     price: 11.99
     inStock: true
     sourceSku: "200000182:350853#Green  30X60CM"
-    sourceCost: 9.52
+    sourceCost: 9.53
   - name: "Šviesiai juoda"
     price: 11.99
     inStock: true
@@ -74,9 +74,9 @@ featured: false
 order: 30
 draft: false
 source: "https://www.aliexpress.com/item/1005007792356624.html"
-sourcePrice: 3.8
+sourcePrice: 3.81
 sourceCurrency: EUR
-sourceCost: 9.79
+sourceCost: 9.8
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
