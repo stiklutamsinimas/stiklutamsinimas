@@ -26,7 +26,7 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:350850#QP10-4PCS"
-    sourceCost: 9.46
+    sourceCost: 9.47
 specs:
   - label: "Medžiaga"
     value: "Plastikas, veltinis"
@@ -36,9 +36,9 @@ featured: true
 order: 40
 draft: false
 source: "https://www.aliexpress.com/item/1005007857094569.html"
-sourcePrice: 3.47
+sourcePrice: 3.48
 sourceCurrency: EUR
-sourceCost: 9.46
+sourceCost: 9.47
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
