@@ -22,6 +22,7 @@ export interface GalleryImage {
 
 export const ALT: Record<string, string> = {
   // ---- Automobilių stiklų tamsinimas – atlikti darbai
+  'darbai/dacia-duster-tamsinti-stiklai': 'Pilkas Dacia Duster su tamsintais galiniais stiklais',
   'darbai/toyota-corolla-cross-tamsinti-stiklai': 'Baltas Toyota Corolla Cross su tamsintais galiniais stiklais',
   'darbai/audi-q7-tamsinti-galiniai-stiklai': 'Baltas Audi Q7 su tamsintais galiniais stiklais',
   'darbai/range-rover-sport-pilkas': 'Pilkas Range Rover Sport su tamsintais galiniais langais',
