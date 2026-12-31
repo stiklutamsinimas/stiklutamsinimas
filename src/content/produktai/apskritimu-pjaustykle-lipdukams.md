@@ -1,8 +1,9 @@
 ---
 title: "Apskritimų pjaustyklė lipdukams"
 category: irankiai
-description: "Apskritimų pjaustyklė lipdukams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 12.99
+group: lipdukai
+description: "Reguliuojama pjaustyklė apvaliems lipdukams iš plėvelės ir popieriaus išpjauti."
+price: 11.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -12,13 +13,32 @@ images:
   - ../../assets/produktai/apskritimu-pjaustykle-lipdukams-3.avif
   - ../../assets/produktai/apskritimu-pjaustykle-lipdukams-4.avif
 imageAlt: "Apskritimų pjaustyklė lipdukams"
+variantLabel: "Spalva"
+variants:
+  - name: "Mėlyna"
+    price: 11.99
+    inStock: true
+    image: 1
+    sourceSku: "14:173"
+    sourceCost: 9.62
+  - name: "Raudona"
+    price: 11.99
+    inStock: true
+    image: 2
+    sourceSku: "14:10"
+    sourceCost: 9.62
+specs:
+  - label: "Įrankio dydis"
+    value: "12 × 10 cm"
+  - label: "Dydžio keitimas"
+    value: "Slankiojanti galvutė su varžtu"
 featured: false
-order: 100
-draft: true
+order: 62
+draft: false
 source: "https://www.aliexpress.com/item/1005006997572366.html"
-sourcePrice: 3.74
+sourcePrice: 3.63
 sourceCurrency: EUR
-sourceCost: 9.73
+sourceCost: 9.62
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
@@ -28,4 +48,6 @@ priceRound: true
 dropship: true
 ---
 
-Apskritimų pjaustyklė lipdukams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
+Nustatykite spindulį ir priveržkite varžtą. Smaigalį įremkite į centrą ir sukite pjaustyklę ratu.
+
+Geriau pjauti kelis kartus lengvai nei vieną kartą stipriai. Naudokite pjaustymo kilimėlį. Po darbo uždėkite geležtės dangtelį.

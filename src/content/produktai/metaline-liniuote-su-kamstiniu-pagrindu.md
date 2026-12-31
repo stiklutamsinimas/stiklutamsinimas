@@ -1,27 +1,61 @@
 ---
 title: "Metalinė liniuotė su kamštiniu pagrindu"
 category: irankiai
-description: "Metalinė liniuotė su kamštiniu pagrindu. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 5.99
+group: lipdukai
+description: "Nerūdijančio plieno liniuotė lipdukams ir plėvelei tiesiai nupjauti. Kamštis neleidžia jai slysti."
+price: 16.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
   - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-1.avif
-  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-2.avif
-  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-3.avif
-  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-4.avif
+  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-2.webp
+  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-3.webp
+  - ../../assets/produktai/metaline-liniuote-su-kamstiniu-pagrindu-4.webp
 imageAlt: "Metalinė liniuotė su kamštiniu pagrindu"
+variantLabel: "Ilgis"
+variants:
+  - name: "15 cm"
+    price: 12.99
+    inStock: true
+    image: 2
+    sourceSku: "14:201739810#6inch 15cm;200007763:201336100"
+    sourceCost: 10.39
+  - name: "30 cm"
+    price: 14.99
+    inStock: true
+    image: 3
+    sourceSku: "14:350686#12inch 30cm;200007763:201336100"
+    sourceCost: 11.62
+  - name: "45 cm"
+    price: 16.99
+    inStock: true
+    image: 4
+    sourceSku: "14:350850#18inch 45cm;200007763:201336100"
+    sourceCost: 12.98
+specs:
+  - label: "Medžiaga"
+    value: "Nerūdijantis plienas ir kamštis"
+  - label: "Plotis"
+    value: "33 mm"
+  - label: "Skalė"
+    value: "Centimetrai ir coliai"
 featured: false
-order: 100
-draft: true
+order: 61
+draft: false
 source: "https://www.aliexpress.com/item/1005007216417673.html"
-sourcePrice: 5
+sourcePrice: 6.99
 sourceCurrency: EUR
+sourceCost: 12.98
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
 ---
 
-Metalinė liniuotė su kamštiniu pagrindu. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
+Prispauskite liniuotę ir peilį veskite palei metalinį kraštą. Pirštus laikykite toliau nuo krašto.
+
+Po apačia pasidėkite pjaustymo kilimėlį, kad nesugadintumėte stalo.
