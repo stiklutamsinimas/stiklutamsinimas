@@ -21,19 +21,19 @@ variants:
     price: 9.99
     inStock: true
     sourceSku: "14:175#3pcs"
-    sourceCost: 7.92
+    sourceCost: 7.93
   - name: "1 vnt. (juoda, su magnetu)"
     image: 5
     price: 11.99
     inStock: true
     sourceSku: "14:193#one Black"
-    sourceCost: 9.49
+    sourceCost: 9.5
   - name: "4 vnt. (3 žalios ir juoda)"
     image: 2
     price: 14.99
     inStock: true
     sourceSku: "14:173#4Pcs"
-    sourceCost: 11.38
+    sourceCost: 11.39
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
@@ -44,9 +44,9 @@ featured: false
 order: 43
 draft: false
 source: "https://www.aliexpress.com/item/1005008077647303.html"
-sourcePrice: 5.39
+sourcePrice: 5.4
 sourceCurrency: EUR
-sourceCost: 11.38
+sourceCost: 11.39
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
