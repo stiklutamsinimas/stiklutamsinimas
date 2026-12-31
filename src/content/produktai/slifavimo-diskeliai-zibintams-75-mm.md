@@ -63,7 +63,7 @@ specs:
     value: "Pado ir gręžtuvo"
 featured: false
 order: 35
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005008408197536.html"
 sourcePrice: 4.21
 sourceCurrency: EUR

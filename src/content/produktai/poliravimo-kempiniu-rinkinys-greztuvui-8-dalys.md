@@ -50,7 +50,7 @@ specs:
     value: "Lipukas (Velcro)"
 featured: false
 order: 31
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005008077703063.html"
 sourcePrice: 12.09
 sourceCurrency: EUR

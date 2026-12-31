@@ -41,7 +41,7 @@ specs:
     value: "Kibus"
 featured: false
 order: 30
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010439332521.html"
 sourcePrice: 11.19
 sourceCurrency: EUR
