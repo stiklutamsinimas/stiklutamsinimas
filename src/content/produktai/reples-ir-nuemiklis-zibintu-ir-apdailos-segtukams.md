@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Replės ir nuėmiklis žibintų ir apdailos segtukams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

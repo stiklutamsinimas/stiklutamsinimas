@@ -2,7 +2,7 @@
 title: "Siauros dengimo juostos, 3, 6 ir 12 mm"
 category: irankiai
 description: "Siauros dengimo juostos, 3, 6 ir 12 mm. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 5.99
+price: 13.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -15,12 +15,17 @@ featured: false
 order: 100
 draft: true
 source: "https://www.aliexpress.com/item/1005011867724445.html"
-sourcePrice: 5
+sourcePrice: 4.69
 sourceCurrency: EUR
 markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
+sourceCost: 10.68
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 ---
 
 Siauros dengimo juostos, 3, 6 ir 12 mm. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

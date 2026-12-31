@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Įrankis automobilio ženkliukams ir užrašams nuimti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
