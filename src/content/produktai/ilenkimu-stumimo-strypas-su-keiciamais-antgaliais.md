@@ -3,7 +3,7 @@ title: "Įlenkimų stūmimo strypas su keičiamais antgaliais"
 category: irankiai
 group: ilenkimu-traukimas
 description: "Lenktas strypas įlenkimui išstumti iš vidinės pusės. Antgalį parinksite pagal įlenkimo formą."
-price: 37.99
+price: 38.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -24,9 +24,9 @@ featured: false
 order: 77
 draft: true
 source: "https://www.aliexpress.com/item/1005009949353842.html"
-sourcePrice: 24.89
+sourcePrice: 25.39
 sourceCurrency: EUR
-sourceCost: 30.88
+sourceCost: 31.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

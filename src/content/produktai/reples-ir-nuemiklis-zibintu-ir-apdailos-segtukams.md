@@ -21,25 +21,25 @@ variants:
     inStock: true
     image: 1
     sourceSku: "200000182:350852#2Pcs"
-    sourceCost: 17.18
+    sourceCost: 17.48
   - name: "Tik replės"
     price: 18.99
     inStock: true
     image: 2
     sourceSku: "200000182:350853#HeadLight Plier"
-    sourceCost: 14.78
+    sourceCost: 14.91
   - name: "Replės ir nuėmiklis, mėlyni"
     price: 21.99
     inStock: true
     image: 3
     sourceSku: "200000182:350850#Blue 2Pcs"
-    sourceCost: 17.28
+    sourceCost: 17.38
   - name: "Tik nuėmiklis"
     price: 12.99
     inStock: true
     image: 4
     sourceSku: "200000182:10#Screwdriver"
-    sourceCost: 10.13
+    sourceCost: 10.14
 specs:
   - label: "Nuėmiklio ilgis"
     value: "22,5 cm"
@@ -49,9 +49,9 @@ featured: false
 order: 41
 draft: false
 source: "https://www.aliexpress.com/item/1005006918161167.html"
-sourcePrice: 11.29
+sourcePrice: 11.49
 sourceCurrency: EUR
-sourceCost: 17.28
+sourceCost: 17.48
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

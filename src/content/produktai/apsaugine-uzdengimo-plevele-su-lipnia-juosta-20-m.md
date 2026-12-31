@@ -16,30 +16,30 @@ imageAlt: "Apsauginė uždengimo plėvelė su lipnia juosta, 20 m"
 variantLabel: "Plotis"
 variants:
   - name: "55 cm"
-    price: 12.99
+    price: 13.99
     inStock: true
     sourceSku: "14:350852;328:100016939#55cm;380:201860256"
-    sourceCost: 10.42
+    sourceCost: 10.5
   - name: "110 cm"
     price: 15.99
     inStock: true
     sourceSku: "14:350852;328:201336455#110cm;380:201860256"
-    sourceCost: 12.5
+    sourceCost: 12.68
   - name: "150 cm"
     price: 17.99
     inStock: true
     sourceSku: "14:350852;328:200000527#150cm;380:201860256"
-    sourceCost: 13.81
+    sourceCost: 14
   - name: "180 cm"
     price: 17.99
     inStock: true
     sourceSku: "14:350852;328:201336456#180cm;380:201860256"
-    sourceCost: 14.18
+    sourceCost: 14.38
   - name: "300 cm"
     price: 21.99
     inStock: true
     sourceSku: "14:350852;328:201299346#300cm;380:201860256"
-    sourceCost: 17.28
+    sourceCost: 17.58
 specs:
   - label: "Ilgis"
     value: "20 m"
@@ -49,9 +49,9 @@ featured: false
 order: 23
 draft: false
 source: "https://www.aliexpress.com/item/1005007864138727.html"
-sourcePrice: 11.29
+sourcePrice: 11.59
 sourceCurrency: EUR
-sourceCost: 17.28
+sourceCost: 17.58
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

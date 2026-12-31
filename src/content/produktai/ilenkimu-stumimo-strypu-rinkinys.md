@@ -3,7 +3,7 @@ title: "Įlenkimų stūmimo strypų rinkinys"
 category: irankiai
 group: ilenkimu-traukimas
 description: "Šeši skirtingo ilgio strypai įlenkimams išstumti iš vidaus. Pilnesniuose komplektuose yra plaktukas ir muštukas."
-price: 79.99
+price: 82.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -16,23 +16,23 @@ imageAlt: "Įlenkimų stūmimo strypų rinkinys"
 variantLabel: "Komplektas"
 variants:
   - name: "6 strypai"
-    price: 60.99
+    price: 62.99
     inStock: true
     image: 1
     sourceSku: "14:496#6Pcs;200007763:201336100"
-    sourceCost: 49.08
+    sourceCost: 50.88
   - name: "16 dalių, su plaktuku ir muštuku"
-    price: 71.99
+    price: 73.99
     inStock: true
     image: 2
     sourceSku: "14:193#16Pcs;200007763:201336100"
-    sourceCost: 58.38
+    sourceCost: 60.38
   - name: "19 dalių, su oro pagalve ir pleištu"
-    price: 79.99
+    price: 82.99
     inStock: true
     image: 3
     sourceSku: "14:365462#19Pcs;200007763:201336100"
-    sourceCost: 65.38
+    sourceCost: 67.68
 specs:
   - label: "Strypų ilgis"
     value: "26, 29, 33,5, 40, 51 ir 57 cm"
@@ -42,9 +42,9 @@ featured: false
 order: 78
 draft: true
 source: "https://www.aliexpress.com/item/1005010376329790.html"
-sourcePrice: 59.39
+sourcePrice: 61.69
 sourceCurrency: EUR
-sourceCost: 65.38
+sourceCost: 67.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

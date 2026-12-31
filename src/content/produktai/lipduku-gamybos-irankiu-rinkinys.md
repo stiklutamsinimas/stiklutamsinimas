@@ -3,7 +3,7 @@ title: "Lipdukų gamybos įrankių rinkinys, 6 vnt."
 category: irankiai
 group: lipdukai
 description: "Kabliukas, yla, pincetas, žirklės, mentelė ir grandiklis. Viskas, ko reikia lipdukui išvalyti ir perkelti."
-price: 18.99
+price: 19.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -28,9 +28,9 @@ featured: false
 order: 55
 draft: false
 source: "https://www.aliexpress.com/item/1005007308235558.html"
-sourcePrice: 9.09
+sourcePrice: 9.39
 sourceCurrency: EUR
-sourceCost: 15.08
+sourceCost: 15.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

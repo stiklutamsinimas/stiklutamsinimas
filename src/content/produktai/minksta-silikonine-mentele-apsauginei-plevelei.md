@@ -3,7 +3,7 @@ title: "Minkšta silikoninė mentelė apsauginei plėvelei"
 category: irankiai
 group: zibintu-klijavimas
 description: "Lanksti silikoninė mentelė be aštrių kraštų. Išstumia vandenį iš po apsauginės plėvelės ir jos nebraižo."
-price: 20.99
+price: 21.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -19,27 +19,27 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "14:29#A 3cm"
-    sourceCost: 9.15
+    sourceCost: 9.29
   - name: "6 cm, įstriža"
     price: 12.99
     inStock: true
     sourceSku: "14:173#A T-6.5cm"
-    sourceCost: 10.08
+    sourceCost: 10.28
   - name: "10 cm, stačiakampė"
-    price: 13.99
+    price: 14.99
     inStock: true
     sourceSku: "14:350852#A 10cm"
-    sourceCost: 11.18
+    sourceCost: 11.38
   - name: "10 cm, įstriža"
-    price: 13.99
+    price: 14.99
     inStock: true
     sourceSku: "14:350686#A T-10cm"
-    sourceCost: 11.14
+    sourceCost: 11.38
   - name: "3 vnt.: 3, 6 ir 10 cm"
-    price: 20.99
+    price: 21.99
     inStock: true
     sourceSku: "14:175#3 Sizes"
-    sourceCost: 16.68
+    sourceCost: 17.18
 specs:
   - label: "Medžiaga"
     value: "Silikoninė guma"
@@ -49,9 +49,9 @@ featured: false
 order: 33
 draft: false
 source: "https://www.aliexpress.com/item/1005006982350592.html"
-sourcePrice: 10.69
+sourcePrice: 11.19
 sourceCurrency: EUR
-sourceCost: 16.68
+sourceCost: 17.18
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

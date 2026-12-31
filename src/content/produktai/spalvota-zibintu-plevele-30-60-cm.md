@@ -16,55 +16,55 @@ imageAlt: "Spalvota žibintų plėvelė, 30 × 60 cm"
 variantLabel: "Spalva"
 variants:
   - name: "Geltona (auksinė)"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:200211869#Gold 30X60CM"
-    sourceCost: 9.58
+    sourceCost: 9.71
   - name: "Geltona (fluorescencinė)"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:173#Fluorescence 30X60CM"
-    sourceCost: 9.54
+    sourceCost: 9.68
   - name: "Oranžinė"
     price: 12.99
     inStock: true
     sourceSku: "200000182:193#Orange 30X60CM"
-    sourceCost: 9.8
+    sourceCost: 9.98
   - name: "Raudona"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:691#Red 30X60CM"
-    sourceCost: 9.5
+    sourceCost: 9.64
   - name: "Rožinė"
     price: 12.99
     inStock: true
     sourceSku: "200000182:200000914#Pink 30X60CM"
-    sourceCost: 9.68
+    sourceCost: 9.83
   - name: "Violetinė"
     price: 11.99
     inStock: true
     sourceSku: "200000182:200013901#Purple  30X60CM"
-    sourceCost: 9.44
+    sourceCost: 9.59
   - name: "Šviesiai mėlyna"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:29#Light Blue 30X60CM"
-    sourceCost: 9.58
+    sourceCost: 9.72
   - name: "Tamsiai mėlyna"
     price: 12.99
     inStock: true
     sourceSku: "200000182:94#Dark blue 30X60CM"
-    sourceCost: 9.79
+    sourceCost: 9.98
   - name: "Žalia"
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "200000182:350853#Green  30X60CM"
-    sourceCost: 9.53
+    sourceCost: 9.68
   - name: "Šviesiai juoda"
     price: 11.99
     inStock: true
     sourceSku: "200000182:350850#Light Black 30X60CM"
-    sourceCost: 8.98
+    sourceCost: 9.07
 specs:
   - label: "Medžiaga"
     value: "PVC"
@@ -74,9 +74,9 @@ featured: false
 order: 30
 draft: false
 source: "https://www.aliexpress.com/item/1005007792356624.html"
-sourcePrice: 3.81
+sourcePrice: 3.99
 sourceCurrency: EUR
-sourceCost: 9.8
+sourceCost: 9.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

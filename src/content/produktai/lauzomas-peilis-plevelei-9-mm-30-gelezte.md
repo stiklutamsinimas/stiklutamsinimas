@@ -18,22 +18,22 @@ variants:
     price: 11.99
     inStock: true
     sourceSku: "200000182:350850#1pc knife"
-    sourceCost: 9.29
+    sourceCost: 9.35
   - name: "2 peiliai"
     price: 13.99
     inStock: true
     sourceSku: "200000182:350852#2pcs knife"
-    sourceCost: 10.48
+    sourceCost: 10.68
   - name: "Peilis ir 10 geležčių"
     price: 13.99
     inStock: true
     sourceSku: "200000182:10#knife with 10 blades"
-    sourceCost: 10.48
+    sourceCost: 10.68
   - name: "Tik geležtės, 10 vnt."
     price: 11.99
     inStock: true
     sourceSku: "200000182:350853#10pcs blades"
-    sourceCost: 8.98
+    sourceCost: 9.02
 specs:
   - label: "Geležtės plotis"
     value: "9 mm"
@@ -45,9 +45,9 @@ featured: false
 order: 63
 draft: false
 source: "https://www.aliexpress.com/item/1005008492387069.html"
-sourcePrice: 4.49
+sourcePrice: 4.69
 sourceCurrency: EUR
-sourceCost: 10.48
+sourceCost: 10.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

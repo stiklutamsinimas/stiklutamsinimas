@@ -21,13 +21,13 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:193#black"
-    sourceCost: 8.32
+    sourceCost: 8.42
   - name: "Skaidrios"
     price: 10.99
     inStock: true
     image: 3
     sourceSku: "14:200004889#Transparent"
-    sourceCost: 8.28
+    sourceCost: 8.38
 specs:
   - label: "Rinkinyje"
     value: "2 ilgesnės ir 2 trumpesnės"
@@ -41,9 +41,9 @@ featured: false
 order: 80
 draft: true
 source: "https://www.aliexpress.com/item/1005006863921057.html"
-sourcePrice: 2.33
+sourcePrice: 2.43
 sourceCurrency: EUR
-sourceCost: 8.32
+sourceCost: 8.42
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -3,7 +3,7 @@ title: "Mentelės su veltiniu, 5, 10 arba 20 vnt."
 category: irankiai
 group: kebulo-aptraukimas
 description: "Mėlynos plastikinės mentelės su veltinio kraštu. Didesnė pakuotė tiems, kas plėveles klijuoja dažnai."
-price: 35.99
+price: 36.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -19,19 +19,19 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:350686#5pcs"
-    sourceCost: 11.78
+    sourceCost: 11.9
   - name: "10 vnt."
-    price: 20.99
+    price: 21.99
     inStock: true
     image: 2
     sourceSku: "14:350850#10pcs"
-    sourceCost: 16.98
+    sourceCost: 17.18
   - name: "20 vnt."
-    price: 35.99
+    price: 36.99
     inStock: true
     image: 3
     sourceSku: "14:350852#20pcs"
-    sourceCost: 28.88
+    sourceCost: 29.38
 specs:
   - label: "Medžiaga"
     value: "Plastikas, veltinio kraštas"
@@ -41,9 +41,9 @@ featured: false
 order: 41
 draft: false
 source: "https://www.aliexpress.com/item/1005007706412860.html"
-sourcePrice: 22.89
+sourcePrice: 23.39
 sourceCurrency: EUR
-sourceCost: 28.88
+sourceCost: 29.38
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

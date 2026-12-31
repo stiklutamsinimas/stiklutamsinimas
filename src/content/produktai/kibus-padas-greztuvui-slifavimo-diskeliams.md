@@ -3,7 +3,7 @@ title: "Kibus padas gręžtuvui šlifavimo diskeliams"
 category: irankiai
 group: zibintu-klijavimas
 description: "Padas su kibiu paviršiumi ir minkštu tarpikliu. Tvirtinamas į gręžtuvą, ant jo lipinami šlifavimo diskeliai."
-price: 23.99
+price: 24.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -16,23 +16,23 @@ imageAlt: "Kibus padas gręžtuvui šlifavimo diskeliams"
 variantLabel: "Dydis"
 variants:
   - name: "75 mm, 2 padai ir 2 tarpikliai"
-    price: 17.99
+    price: 18.99
     inStock: true
     image: 1
     sourceSku: "14:350850#3Inch 4Pcs"
-    sourceCost: 14.53
+    sourceCost: 14.89
   - name: "50 mm, 2 padai ir 2 tarpikliai"
     price: 15.99
     inStock: true
     image: 2
     sourceSku: "14:350686#2Inch 4Pcs"
-    sourceCost: 12.49
+    sourceCost: 12.78
   - name: "50 ir 75 mm, po 2 padus ir tarpiklius"
-    price: 23.99
+    price: 24.99
     inStock: true
     image: 3
     sourceSku: "14:350852#2In 3In 8Pcs"
-    sourceCost: 19.28
+    sourceCost: 19.88
 specs:
   - label: "Kotas"
     value: "6 mm"
@@ -44,9 +44,9 @@ featured: false
 order: 38
 draft: true
 source: "https://www.aliexpress.com/item/1005010306214598.html"
-sourcePrice: 13.29
+sourcePrice: 13.89
 sourceCurrency: EUR
-sourceCost: 19.28
+sourceCost: 19.88
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -25,9 +25,9 @@ featured: false
 order: 24
 draft: false
 source: "https://www.aliexpress.com/item/1005010285561263.html"
-sourcePrice: 5.41
+sourcePrice: 5.69
 sourceCurrency: EUR
-sourceCost: 11.4
+sourceCost: 11.68
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

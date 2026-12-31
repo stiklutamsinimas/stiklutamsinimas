@@ -3,7 +3,7 @@ title: "Guminis diskas lipdukams ir klijams nuimti"
 category: irankiai
 group: lipdukai
 description: "Guminis diskas gręžtuvui. Nuima lipdukus, juostas ir klijų likučius nuo dažyto kėbulo."
-price: 18.99
+price: 19.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -20,13 +20,13 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:350686#90mm"
-    sourceCost: 12.11
+    sourceCost: 12.38
   - name: "Dantytas, 100 mm"
-    price: 18.99
+    price: 19.99
     inStock: true
     image: 3
     sourceSku: "14:350850#100mm"
-    sourceCost: 15.08
+    sourceCost: 15.48
 specs:
   - label: "Lygus"
     value: "90 mm, storis 15 mm"
@@ -38,9 +38,9 @@ featured: false
 order: 52
 draft: false
 source: "https://www.aliexpress.com/item/1005008500633561.html"
-sourcePrice: 9.09
+sourcePrice: 9.49
 sourceCurrency: EUR
-sourceCost: 15.08
+sourceCost: 15.48
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

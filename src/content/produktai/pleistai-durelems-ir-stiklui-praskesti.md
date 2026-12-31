@@ -21,13 +21,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:193#2PCS"
-    sourceCost: 10.51
+    sourceCost: 10.54
   - name: "4 vnt."
     price: 18.99
     inStock: true
     image: 2
     sourceSku: "14:496#4PCS"
-    sourceCost: 14.68
+    sourceCost: 14.78
 specs:
   - label: "Ilgis"
     value: "Apie 21,7 cm"
@@ -39,9 +39,9 @@ featured: false
 order: 81
 draft: true
 source: "https://www.aliexpress.com/item/1005007315982990.html"
-sourcePrice: 8.69
+sourcePrice: 8.79
 sourceCurrency: EUR
-sourceCost: 14.68
+sourceCost: 14.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -18,22 +18,22 @@ variantLabel: "Komplektas"
 variants:
   - name: "3 vnt. (žalios)"
     image: 1
-    price: 9.99
+    price: 10.99
     inStock: true
     sourceSku: "14:175#3pcs"
-    sourceCost: 7.93
+    sourceCost: 8.01
   - name: "1 vnt. (juoda, su magnetu)"
     image: 5
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "14:193#one Black"
-    sourceCost: 9.5
+    sourceCost: 9.68
   - name: "4 vnt. (3 žalios ir juoda)"
     image: 2
     price: 14.99
     inStock: true
     sourceSku: "14:173#4Pcs"
-    sourceCost: 11.39
+    sourceCost: 11.61
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
@@ -44,9 +44,9 @@ featured: false
 order: 43
 draft: false
 source: "https://www.aliexpress.com/item/1005008077647303.html"
-sourcePrice: 5.4
+sourcePrice: 5.62
 sourceCurrency: EUR
-sourceCost: 11.39
+sourceCost: 11.61
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

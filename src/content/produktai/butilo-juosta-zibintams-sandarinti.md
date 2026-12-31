@@ -3,7 +3,7 @@ title: "Butilo juosta žibintams sandarinti, 4 m"
 category: irankiai
 group: zibintu-klijavimas
 description: "Lipni butilo juosta žibinto stiklui atgal įklijuoti ir sandarinti po remonto."
-price: 24.99
+price: 25.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -26,9 +26,9 @@ featured: false
 order: 37
 draft: false
 source: "https://www.aliexpress.com/item/1005010155234756.html"
-sourcePrice: 14.19
+sourcePrice: 14.79
 sourceCurrency: EUR
-sourceCost: 20.18
+sourceCost: 20.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

@@ -19,13 +19,13 @@ variants:
     price: 16.99
     inStock: true
     sourceSku: "14:200002984#1PC Black;200007763:201336100"
-    sourceCost: 13.2
+    sourceCost: 13.5
   - name: "Raudonas"
     image: 2
     price: 16.99
     inStock: true
     sourceSku: "14:175#1PC Red;200007763:201336100"
-    sourceCost: 13.18
+    sourceCost: 13.48
 specs:
   - label: "Talpa"
     value: "apie 770 ml"
@@ -35,9 +35,9 @@ featured: false
 order: 17
 draft: false
 source: "https://www.aliexpress.com/item/1005010089223172.html"
-sourcePrice: 7.21
+sourcePrice: 7.51
 sourceCurrency: EUR
-sourceCost: 13.2
+sourceCost: 13.5
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

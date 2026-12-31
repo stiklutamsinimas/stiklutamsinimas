@@ -20,12 +20,12 @@ variants:
     price: 15.99
     inStock: true
     sourceSku: "14:10#50pcs"
-    sourceCost: 12.69
+    sourceCost: 12.78
   - name: "100 vnt."
     price: 20.99
     inStock: true
     sourceSku: "14:29#100pcs"
-    sourceCost: 16.38
+    sourceCost: 16.48
 specs:
   - label: "Dydis"
     value: "39 × 19 mm"
@@ -35,9 +35,9 @@ featured: false
 order: 20
 draft: false
 source: "https://www.aliexpress.com/item/1005007706583808.html"
-sourcePrice: 10.39
+sourcePrice: 10.49
 sourceCurrency: EUR
-sourceCost: 16.38
+sourceCost: 16.48
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

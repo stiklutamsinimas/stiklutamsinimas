@@ -20,29 +20,29 @@ imageAlt: "Poliravimo kempinių rinkinys gręžtuvui, 8 dalys"
 variantLabel: "Skersmuo"
 variants:
   - name: "75 mm"
-    price: 13.99
+    price: 14.99
     inStock: true
     image: 2
     sourceSku: "14:202642826#3 inches"
-    sourceCost: 11.18
+    sourceCost: 11.38
   - name: "125 mm"
-    price: 16.99
+    price: 17.99
     inStock: true
     image: 1
     sourceSku: "14:350686#5 inches"
-    sourceCost: 13.52
+    sourceCost: 13.88
   - name: "150 mm"
     price: 19.99
     inStock: true
     image: 3
     sourceSku: "14:350850#6 inches"
-    sourceCost: 15.58
+    sourceCost: 15.98
   - name: "180 mm"
     price: 22.99
     inStock: true
     image: 4
     sourceSku: "14:350852#7 inches"
-    sourceCost: 18.08
+    sourceCost: 18.58
 specs:
   - label: "Rinkinyje"
     value: "5 kempinės, vilnos padas, laikiklis, strypas gręžtuvui"
@@ -52,9 +52,9 @@ featured: false
 order: 31
 draft: true
 source: "https://www.aliexpress.com/item/1005008077703063.html"
-sourcePrice: 12.09
+sourcePrice: 12.59
 sourceCurrency: EUR
-sourceCost: 18.08
+sourceCost: 18.58
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

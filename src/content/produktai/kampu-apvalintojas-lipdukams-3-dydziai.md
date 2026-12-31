@@ -3,7 +3,7 @@ title: "Kampų apvalintojas lipdukams, 3 dydžiai"
 category: irankiai
 group: lipdukai
 description: "Nukerta aštrius lipduko kampus. Vienas įrankis tinka 4, 7 ir 10 mm spinduliui."
-price: 14.99
+price: 15.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -23,9 +23,9 @@ featured: false
 order: 64
 draft: false
 source: "https://www.aliexpress.com/item/1005007246725067.html"
-sourcePrice: 5.99
+sourcePrice: 6.21
 sourceCurrency: EUR
-sourceCost: 11.98
+sourceCost: 12.2
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

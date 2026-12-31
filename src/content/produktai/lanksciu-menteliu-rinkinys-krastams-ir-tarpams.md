@@ -20,25 +20,25 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:175#Kit 5pcs"
-    sourceCost: 9.88
+    sourceCost: 10.04
   - name: "6 vnt., su mažomis mentelėmis"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:29#Kit 6pcs"
-    sourceCost: 9.93
+    sourceCost: 10.09
   - name: "8 vnt., su magnetinėmis"
     price: 20.99
     inStock: true
     image: 3
     sourceSku: "14:173#Kit 8pcs"
-    sourceCost: 16.28
+    sourceCost: 16.78
   - name: "9 vnt., su magnetinėmis ir mažomis"
     price: 20.99
     inStock: true
     image: 4
     sourceSku: "14:496#Kit 9pcs"
-    sourceCost: 16.58
+    sourceCost: 16.98
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
@@ -48,9 +48,9 @@ featured: false
 order: 53
 draft: false
 source: "https://www.aliexpress.com/item/1005008500617647.html"
-sourcePrice: 10.59
+sourcePrice: 10.99
 sourceCurrency: EUR
-sourceCost: 16.58
+sourceCost: 16.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
