@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Plati mentelė su ilga rankena priekiniam stiklui. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

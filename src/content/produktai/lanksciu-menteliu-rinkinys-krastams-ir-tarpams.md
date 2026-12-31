@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Lanksčių mentelių rinkinys kraštams ir tarpams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Metaliniai įrankiai plėvelei užkišti į tarpus. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

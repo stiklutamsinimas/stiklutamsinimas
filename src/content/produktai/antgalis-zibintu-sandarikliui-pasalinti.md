@@ -2,7 +2,7 @@
 title: "Antgalis žibintų sandarikliui pašalinti"
 category: irankiai
 description: "Antgalis žibintų sandarikliui pašalinti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 4.99
+price: 12.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -16,12 +16,17 @@ featured: false
 order: 100
 draft: true
 source: "https://www.aliexpress.com/item/1005011822941448.html"
-sourcePrice: 4.03
+sourcePrice: 4.09
 sourceCurrency: EUR
 markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
+sourceCost: 10.08
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 ---
 
 Antgalis žibintų sandarikliui pašalinti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
