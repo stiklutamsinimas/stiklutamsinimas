@@ -42,7 +42,7 @@ specs:
     value: "Klijų pistoleto"
 featured: false
 order: 80
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005007010339424.html"
 sourcePrice: 9.69
 sourceCurrency: EUR

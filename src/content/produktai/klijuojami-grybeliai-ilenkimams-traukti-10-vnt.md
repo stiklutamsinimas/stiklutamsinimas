@@ -43,7 +43,7 @@ specs:
     value: "Matinis, kad geriau laikytų klijai"
 featured: false
 order: 73
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005012011197115.html"
 sourcePrice: 3.62
 sourceCurrency: EUR

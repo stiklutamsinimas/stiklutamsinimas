@@ -11,3 +11,19 @@
 /stiklo-pertvaros            /stiklo-dekoravimas                      301
 /automobiliu-                    /automobilio-stiklu-tamsinimas  301
 /lipduku-                        /lipduku-spausdinimas           301
+
+# Išimti įlenkimų traukimo įrankiai (2026-12-31). Grąžinant prekę, jos eilutę ištrinti.
+/parduotuve/irankiai/aliuminiai-grybeliai-ilenkimams-traukti-4-vnt /parduotuve/irankiai 302
+/parduotuve/irankiai/ilenkimu-stumimo-strypas-su-keiciamais-antgaliais /parduotuve/irankiai 302
+/parduotuve/irankiai/ilenkimu-stumimo-strypu-rinkinys /parduotuve/irankiai 302
+/parduotuve/irankiai/ilenkimu-trauktuvas-su-klijuojamais-grybeliais /parduotuve/irankiai 302
+/parduotuve/irankiai/ilenkimu-trauktuvas-su-slankiojanciu-plaktuku /parduotuve/irankiai 302
+/parduotuve/irankiai/kliju-lazdeles-ilenkimams-traukti /parduotuve/irankiai 302
+/parduotuve/irankiai/klijuojami-grybeliai-ilenkimams-traukti-10-vnt /parduotuve/irankiai 302
+/parduotuve/irankiai/mazas-siurbtukas-ilenkimams-traukti /parduotuve/irankiai 302
+/parduotuve/irankiai/nailoniniai-mustukai-ilenkimams-lyginti-3-vnt /parduotuve/irankiai 302
+/parduotuve/irankiai/plaktukas-ir-mustukas-ilenkimams-lyginti-su-antgaliais /parduotuve/irankiai 302
+/parduotuve/irankiai/pleistai-durelems-ir-stiklui-praskesti /parduotuve/irankiai 302
+/parduotuve/irankiai/reguliuojamas-ilenkimu-trauktuvas-su-placiomis-kojelemis /parduotuve/irankiai 302
+/parduotuve/irankiai/spalvoti-grybeliai-ilenkimams-traukti /parduotuve/irankiai 302
+/parduotuve/irankiai/t-formos-ilenkimu-trauktuvas-su-18-grybeliu /parduotuve/irankiai 302

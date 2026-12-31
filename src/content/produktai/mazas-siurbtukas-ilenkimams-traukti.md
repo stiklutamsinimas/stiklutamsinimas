@@ -34,7 +34,7 @@ specs:
     value: "Lygiems, negiliems įlenkimams"
 featured: false
 order: 79
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005013393396206.html"
 sourcePrice: 4.09
 sourceCurrency: EUR

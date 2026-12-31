@@ -21,7 +21,7 @@ specs:
 sourceSku: "14:496#White"
 featured: false
 order: 76
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010019297332.html"
 sourcePrice: 7.33
 sourceCurrency: EUR

@@ -37,7 +37,7 @@ specs:
     value: "Įlenkimų stūmimo strypams"
 featured: false
 order: 81
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005007315982990.html"
 sourcePrice: 8.69
 sourceCurrency: EUR

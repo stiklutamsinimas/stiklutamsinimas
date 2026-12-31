@@ -45,7 +45,7 @@ specs:
     value: "Klijų pistoleto ir klijų lazdelių"
 featured: false
 order: 70
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010043970995.html"
 sourcePrice: 15.39
 sourceCurrency: EUR
