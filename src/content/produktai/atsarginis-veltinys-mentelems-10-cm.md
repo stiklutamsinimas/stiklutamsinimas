@@ -15,15 +15,15 @@ imageAlt: "Atsarginis veltinys mentelėms, 10 cm"
 variantLabel: "Kiekis"
 variants:
   - name: "20 vnt."
-    price: 13.99
+    price: 12.99
     inStock: true
     sourceSku: "14:173#20Pcs"
-    sourceCost: 10.51
+    sourceCost: 10.28
   - name: "40 vnt."
     price: 16.99
     inStock: true
     sourceSku: "14:193#40Pcs"
-    sourceCost: 13.58
+    sourceCost: 13.18
 specs:
   - label: "Dydis"
     value: "10 × 5 cm"
@@ -33,9 +33,9 @@ featured: false
 order: 41
 draft: false
 source: "https://www.aliexpress.com/item/1005007849297586.html"
-sourcePrice: 7.59
+sourcePrice: 7.19
 sourceCurrency: EUR
-sourceCost: 13.58
+sourceCost: 13.18
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

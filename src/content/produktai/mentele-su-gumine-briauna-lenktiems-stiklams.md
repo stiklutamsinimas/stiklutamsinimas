@@ -20,13 +20,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:193#2pcs"
-    sourceCost: 9.5
+    sourceCost: 9.36
   - name: "5 vnt."
     price: 15.99
     inStock: true
     image: 4
     sourceSku: "14:29#5pcs"
-    sourceCost: 12.48
+    sourceCost: 12.19
 specs:
   - label: "Briaunos ilgis"
     value: "16 cm"
@@ -38,9 +38,9 @@ featured: false
 order: 24
 draft: false
 source: "https://www.aliexpress.com/item/1005009408005887.html"
-sourcePrice: 6.49
+sourcePrice: 6.2
 sourceCurrency: EUR
-sourceCost: 12.48
+sourceCost: 12.19
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

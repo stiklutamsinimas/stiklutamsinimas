@@ -20,19 +20,19 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:100006057#Green 1pcs"
-    sourceCost: 11.71
+    sourceCost: 11.68
   - name: "Rožinis"
     price: 14.99
     inStock: true
     image: 2
     sourceSku: "14:100006055#Pink 1pcs"
-    sourceCost: 11.58
+    sourceCost: 11.51
   - name: "Rožinis ir žalias, 2 vnt."
     price: 17.99
     inStock: true
     image: 3
     sourceSku: "14:100006059#Pink Green"
-    sourceCost: 14.54
+    sourceCost: 14.49
 specs:
   - label: "Dydis"
     value: "6,3 × 5,2 cm"
@@ -44,9 +44,9 @@ featured: false
 order: 65
 draft: false
 source: "https://www.aliexpress.com/item/1005006836648509.html"
-sourcePrice: 8.55
+sourcePrice: 8.5
 sourceCurrency: EUR
-sourceCost: 14.54
+sourceCost: 14.49
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

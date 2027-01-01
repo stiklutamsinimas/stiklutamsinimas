@@ -22,11 +22,11 @@ variants:
     sourceSku: "14:173"
     sourceCost: 9.78
   - name: "Raudona"
-    price: 11.99
+    price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:10"
-    sourceCost: 9
+    sourceCost: 9.89
 specs:
   - label: "Įrankio dydis"
     value: "12 × 10 cm"
@@ -36,9 +36,9 @@ featured: false
 order: 62
 draft: false
 source: "https://www.aliexpress.com/item/1005006997572366.html"
-sourcePrice: 3.79
+sourcePrice: 3.9
 sourceCurrency: EUR
-sourceCost: 9.78
+sourceCost: 9.89
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

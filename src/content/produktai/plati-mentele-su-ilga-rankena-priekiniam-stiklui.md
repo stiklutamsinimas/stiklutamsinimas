@@ -3,7 +3,7 @@ title: "Plati mentelė su ilga rankena priekiniam stiklui"
 category: irankiai
 group: stiklu-tamsinimas
 description: "Pasiekia priekinio ir galinio stiklo apačią, kur ranka netelpa. Tinka vandeniui išstumti ir stiklui nuvalyti."
-price: 22.99
+price: 20.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -16,17 +16,17 @@ imageAlt: "Plati mentelė su ilga rankena priekiniam stiklui"
 variantLabel: "Tipas"
 variants:
   - name: "Pilka, siaura, su nuimama šluoste"
-    price: 19.99
+    price: 18.99
     inStock: true
     image: 2
     sourceSku: "14:691"
-    sourceCost: 15.88
+    sourceCost: 14.88
   - name: "Balta, plati"
-    price: 22.99
+    price: 20.99
     inStock: true
     image: 1
     sourceSku: "14:29"
-    sourceCost: 18.18
+    sourceCost: 16.98
 specs:
   - label: "Pilkos dydis"
     value: "38 × 7,7 cm"
@@ -36,9 +36,9 @@ featured: false
 order: 23
 draft: false
 source: "https://www.aliexpress.com/item/1005009022897148.html"
-sourcePrice: 12.19
+sourcePrice: 10.99
 sourceCurrency: EUR
-sourceCost: 18.18
+sourceCost: 16.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

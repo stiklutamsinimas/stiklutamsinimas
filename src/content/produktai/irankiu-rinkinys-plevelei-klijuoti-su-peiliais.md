@@ -19,19 +19,19 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:29#Kit 21Pcs"
-    sourceCost: 14.52
+    sourceCost: 14.38
   - name: "39 dalys"
     price: 34.99
     inStock: true
     image: 2
     sourceSku: "14:350852#Kit 39Pcs"
-    sourceCost: 28.48
+    sourceCost: 27.98
   - name: "7 dalys"
     price: 13.99
     inStock: true
     image: 3
     sourceSku: "14:173#Kit 7Pcs"
-    sourceCost: 10.69
+    sourceCost: 10.59
 specs:
   - label: "7 dalys"
     value: "Mentelė su veltiniu, peilis, 5 geležtės"
@@ -44,9 +44,9 @@ featured: false
 order: 67
 draft: false
 source: "https://www.aliexpress.com/item/1005010119886563.html"
-sourcePrice: 22.49
+sourcePrice: 21.99
 sourceCurrency: EUR
-sourceCost: 28.48
+sourceCost: 27.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

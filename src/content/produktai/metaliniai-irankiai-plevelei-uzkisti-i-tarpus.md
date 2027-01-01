@@ -21,19 +21,19 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:350852#1Set;200007763:201336100"
-    sourceCost: 16.98
+    sourceCost: 16.48
   - name: "Plokščias, su mentelėmis"
     price: 16.99
     inStock: true
     image: 2
     sourceSku: "14:350850#B;200007763:201336100"
-    sourceCost: 13.42
+    sourceCost: 13.24
   - name: "Lenktas, plonais galais"
     price: 17.99
     inStock: true
     image: 3
     sourceSku: "14:350686#A;200007763:201336100"
-    sourceCost: 14.5
+    sourceCost: 14.23
 specs:
   - label: "Medžiaga"
     value: "Nerūdijantis plienas"
@@ -43,9 +43,9 @@ featured: false
 order: 52
 draft: false
 source: "https://www.aliexpress.com/item/1005012138552357.html"
-sourcePrice: 10.99
+sourcePrice: 10.49
 sourceCurrency: EUR
-sourceCost: 16.98
+sourceCost: 16.48
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
