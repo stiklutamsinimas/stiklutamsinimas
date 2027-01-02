@@ -1,27 +1,41 @@
 ---
 title: "Guma brauktukui, 13 cm"
 category: irankiai
-description: "Guma brauktukui, 13 cm. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 7.99
+group: stiklu-tamsinimas
+description: "Vidutinio kietumo guma vandeniui iš po plėvelės išstumti. Dedama į brauktuko laikiklį."
+price: 15.99
 unit: vnt.
 minQty: 1
 inStock: true
 images:
-  - ../../assets/produktai/guma-brauktukui-13-cm-1.avif
-  - ../../assets/produktai/guma-brauktukui-13-cm-2.avif
   - ../../assets/produktai/guma-brauktukui-13-cm-3.avif
-  - ../../assets/produktai/guma-brauktukui-13-cm-4.avif
 imageAlt: "Guma brauktukui, 13 cm"
+specs:
+  - label: "Dydis"
+    value: "13 × 5 cm"
+  - label: "Storis"
+    value: "7 mm"
+  - label: "Kietumas"
+    value: "80A, vidutinis"
+  - label: "Komplekte nėra"
+    value: "Rankenos ir laikiklio"
+sourceSku: "14:193#80A"
 featured: false
-order: 100
-draft: true
+order: 27
+draft: false
 source: "https://www.aliexpress.com/item/1005008353352628.html"
 sourcePrice: 6.19
 sourceCurrency: EUR
+sourceCost: 12.18
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
 ---
 
-Guma brauktukui, 13 cm. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
+Įdėkite gumą į laikiklį ir priveržkite varžtus. Prieš pirkdami patikrinkite, ar laikiklis tinka 13 cm pločio ir 7 mm storio gumai.
+
+Braukite nuožulnia briauna per sudrėkintą plėvelę. Kai briauna nudyla arba įtrūksta, gumą apverskite arba pakeiskite.
