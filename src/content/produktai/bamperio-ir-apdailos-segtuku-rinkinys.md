@@ -1,7 +1,7 @@
 ---
 title: "Bamperio ir apdailos segtukų rinkinys"
 category: irankiai
-group: kebulo-aptraukimas
+group: ardymo-irankiai
 description: "Įvairių segtukų mišinys. Pakeiskite sulūžusius, kai nuimate bamperį ar apdailą plėvelei klijuoti."
 price: 33.99
 unit: vnt.

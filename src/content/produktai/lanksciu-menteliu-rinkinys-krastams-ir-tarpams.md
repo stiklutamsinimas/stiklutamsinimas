@@ -1,7 +1,7 @@
 ---
 title: "Lanksčių mentelių rinkinys kraštams ir tarpams"
 category: irankiai
-group: kebulo-aptraukimas
+group: uzkisimo-irankiai
 description: "Plonos lanksčios mentelės plėvelei užkišti prie gumų, rankenėlių ir žibintų."
 price: 20.99
 unit: vnt.

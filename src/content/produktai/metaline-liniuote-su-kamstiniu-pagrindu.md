@@ -1,7 +1,7 @@
 ---
 title: "Metalinė liniuotė su kamštiniu pagrindu"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Nerūdijančio plieno liniuotė lipdukams ir plėvelei tiesiai nupjauti. Kamštis neleidžia jai slysti."
 price: 15.99
 unit: vnt.

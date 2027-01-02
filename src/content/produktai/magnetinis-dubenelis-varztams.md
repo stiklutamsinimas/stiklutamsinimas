@@ -1,7 +1,6 @@
 ---
 title: "Magnetinis dubenėlis varžtams"
 category: irankiai
-group: zibintu-klijavimas
 description: "Laiko varžtus vienoje vietoje, kol nuimate žibintą ar bamperį."
 price: 20.99
 unit: vnt.

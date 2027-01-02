@@ -1,7 +1,7 @@
 ---
 title: "Plati mentelė su rankena plėvelėms"
 category: irankiai
-group: stiklu-tamsinimas
+group: braukles
 description: "Plati plastikinė mentelė su ilga rankena. Išstumia vandenį ir lengvai pasiekia stiklo kampus bei apačią."
 price: 15.99
 unit: vnt.

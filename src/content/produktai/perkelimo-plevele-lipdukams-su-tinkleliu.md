@@ -1,7 +1,7 @@
 ---
 title: "Perkėlimo plėvelė lipdukams, su tinkleliu"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Skaidri lipni plėvelė iškirptam lipdukui perkelti ant automobilio ar stiklo. Tinklelis padeda sulygiuoti."
 price: 13.99
 unit: vnt.

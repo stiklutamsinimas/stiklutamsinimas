@@ -1,7 +1,7 @@
 ---
 title: "Liniuotė su ritinėliu"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Rieda per plėvelę ir padeda greitai nubrėžti lygiagrečias linijas."
 price: 14.99
 unit: vnt.

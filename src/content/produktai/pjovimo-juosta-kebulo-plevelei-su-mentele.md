@@ -1,7 +1,7 @@
 ---
 title: "Pjovimo juosta kėbulo plėvelei, su mentele"
 category: irankiai
-group: kebulo-aptraukimas
+group: peiliai
 description: "Juosta su siūlu plėvelei nupjauti be peilio. Dažų peilis neliečia, todėl jų neįpjausite."
 price: 37.99
 unit: vnt.

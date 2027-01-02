@@ -1,7 +1,7 @@
 ---
 title: "Plėvelių klijavimo įrankių rinkinys, 15 dalių"
 category: irankiai
-group: visiems-darbams
+group: rinkiniai
 description: "Rinkinys pradžiai: mentelė su veltiniu, atsarginis veltinys, mentelė kampams ir tikslus peilis su geležtėmis."
 price: 13.99
 unit: vnt.

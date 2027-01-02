@@ -1,7 +1,7 @@
 ---
 title: "Šablonas plėvelės kraštui nupjauti"
 category: irankiai
-group: kebulo-aptraukimas
+group: peiliai
 description: "Padeda nupjauti plėvelės kraštą tiesiai ir vienodu pločiu, kad liktų užlenkimui."
 price: 15.99
 unit: vnt.

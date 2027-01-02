@@ -1,7 +1,7 @@
 ---
 title: "Ilgų Torx antgalių rinkinys"
 category: irankiai
-group: zibintu-klijavimas
+group: ardymo-irankiai
 description: "Ilgi Torx antgaliai suktuvui. Tinka žibintų, bamperio ir apdailos varžtams."
 price: 20.99
 unit: vnt.

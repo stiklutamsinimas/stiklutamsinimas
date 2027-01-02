@@ -1,7 +1,7 @@
 ---
 title: "Siauros dengimo juostos, 3, 6 ir 12 mm"
 category: irankiai
-group: zibintu-klijavimas
+group: dengimas
 description: "Mėlynos juostos tiksliai linijai pažymėti ir kraštams apsaugoti. Gerai linksta aplink žibintą."
 price: 13.99
 unit: vnt.

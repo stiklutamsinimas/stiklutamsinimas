@@ -1,7 +1,7 @@
 ---
 title: "Laužomas peilis plėvelei, 9 mm, 30° geležtė"
 category: irankiai
-group: visiems-darbams
+group: peiliai
 description: "Plonas peilis su smailia 30° geležte plėvelei apipjauti. Geležtė užsifiksuoja pati. Atšipusį galiuką tiesiog nulaužkite."
 price: 13.99
 unit: vnt.

@@ -1,7 +1,6 @@
 ---
 title: "Įlenkimų trauktuvas su slankiojančiu plaktuku"
 category: irankiai
-group: ilenkimu-traukimas
 description: "Metalinis trauktuvas su slankiojančiu svoriu ir 18 klijuojamų grybelių. Skirtas didesniems įlenkimams."
 price: 45.99
 unit: vnt.

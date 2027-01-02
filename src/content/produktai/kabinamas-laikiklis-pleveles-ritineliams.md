@@ -1,7 +1,7 @@
 ---
 title: "Kabinamas laikiklis plėvelės ritinėliams"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Audinio laikiklis su 48 kilpomis. Lipdukų plėvelės ritinėliai kabo tvarkingai ir nesilanksto."
 price: 26.99
 unit: vnt.

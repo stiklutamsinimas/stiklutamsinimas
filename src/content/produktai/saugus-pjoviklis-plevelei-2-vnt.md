@@ -1,7 +1,7 @@
 ---
 title: "Saugus pjoviklis plėvelei, 2 vnt."
 category: irankiai
-group: visiems-darbams
+group: peiliai
 description: "Pjoviklis su paslėpta geležte plėvelei ir jos popieriui pjauti. Geležtė nesiliečia su paviršiumi. Komplekte 2 pjovikliai."
 price: 13.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Mentelė su gumine briauna lenktiems stiklams"
 category: irankiai
-group: stiklu-tamsinimas
+group: braukles
 description: "Smailas galas pasiekia kampus, o guminė briauna išstumia vandenį ir prisitaiko prie lenkto stiklo."
 price: 15.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Skirtingo kietumo mentelės kraštams užkišti"
 category: irankiai
-group: kebulo-aptraukimas
+group: uzkisimo-irankiai
 description: "Plonos mentelės plėvelės kraštui užkišti už gumų, apdailos ir į siaurus tarpus. Trys kietumai skirtingoms vietoms."
 price: 11.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Indelis lipdukų plėvelės atraižoms"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Silikoninis indelis su siurbtuku. Nuvalo kabliuką nuo atraižų, kai valote lipduko plėvelę."
 price: 17.99
 unit: vnt.

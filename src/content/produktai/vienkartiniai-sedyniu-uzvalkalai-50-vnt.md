@@ -1,7 +1,6 @@
 ---
 title: "Vienkartiniai sėdynių užvalkalai, 50 vnt."
 category: irankiai
-group: stiklu-tamsinimas
 description: "Plėvelės užvalkalai saugo sėdynes nuo vandens ir klijų, kol tamsinate stiklus."
 price: 22.99
 unit: vnt.

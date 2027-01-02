@@ -1,7 +1,7 @@
 ---
 title: "Grandiklis klijams ir senai plėvelei nuimti"
 category: irankiai
-group: stiklu-tamsinimas
+group: grandikliai
 description: "Dvipusis grandiklis su atsarginėmis metalinėmis ir plastikinėmis geležtėmis. Nuima klijus, lipdukus ir senos plėvelės likučius."
 price: 13.99
 unit: vnt.

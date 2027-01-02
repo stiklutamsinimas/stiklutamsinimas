@@ -1,7 +1,7 @@
 ---
 title: "Mikropluošto šluostės automobiliui"
 category: irankiai
-group: stiklu-tamsinimas
+group: purkstuvai-ir-valymas
 description: "Storos dvipusės mikropluošto šluostės. Sugeria vandenį ir švelniai valo dažus, stiklą bei saloną."
 price: 22.99
 unit: vnt.

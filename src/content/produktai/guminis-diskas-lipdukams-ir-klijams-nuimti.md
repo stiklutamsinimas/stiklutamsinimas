@@ -1,7 +1,7 @@
 ---
 title: "Guminis diskas lipdukams ir klijams nuimti"
 category: irankiai
-group: lipdukai
+group: grandikliai
 description: "Guminis diskas gręžtuvui. Nuima lipdukus, juostas ir klijų likučius nuo dažyto kėbulo."
 price: 19.99
 unit: vnt.
