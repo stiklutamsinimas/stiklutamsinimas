@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Suvyniojamas įrankių krepšys, pagamintas iš tvirto medžiagos, leidžia patogiai laikyti, organizuoti ir nešioti įvairius įrankius. Lengvai susukamas ir uždarytas, taupo vietą ir apsaugo įrankius nuo pažeidimų.
