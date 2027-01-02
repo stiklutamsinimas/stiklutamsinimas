@@ -2,7 +2,7 @@
 title: "Šablonas plėvelės kraštui nupjauti"
 category: irankiai
 description: "Šablonas plėvelės kraštui nupjauti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 7.99
+price: 15.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -23,6 +23,11 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
+sourceCost: 12.38
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 ---
 
 Šablonas plėvelės kraštui nupjauti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Antgaliai karšto oro pistoletui, 5 vnt.. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

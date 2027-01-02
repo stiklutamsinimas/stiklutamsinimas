@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Vienkartiniai sėdynių užvalkalai, 50 vnt.. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
