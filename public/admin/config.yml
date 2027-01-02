@@ -130,26 +130,23 @@ collections:
         options:
           - { label: 'Plėvelės', value: pleveles }
           - { label: 'Įrankiai', value: irankiai }
-      - label: 'Subkategorija'
+      - label: 'Grupė'
         name: group
         widget: select
         required: false
-        hint: 'Pagal ją prekė rodoma parduotuvėje. Rinkitės tos pačios kategorijos subkategoriją. Tuščia – „Kitos prekės“.'
+        hint: 'Pagal ją prekės suskirstomos parduotuvės puslapyje. Rinkitės tos pačios kategorijos grupę. Tuščia – „Kitos prekės“.'
         options:
-          - { label: 'Plėvelės: Žibintų plėvelės', value: zibintu-pleveles }
-          - { label: 'Plėvelės: Automobilio stiklų plėvelės', value: automobilio-stiklams }
-          - { label: 'Plėvelės: Langų plėvelės', value: langams }
-          - { label: 'Įrankiai: Brauklės ir mentelės', value: braukles }
-          - { label: 'Įrankiai: Plėvelės užkišimo įrankiai', value: uzkisimo-irankiai }
-          - { label: 'Įrankiai: Vandens brauktukai', value: vandens-brauktukai }
-          - { label: 'Įrankiai: Peiliai ir pjovimas', value: peiliai }
-          - { label: 'Įrankiai: Grandikliai ir klijų nuėmimas', value: grandikliai }
-          - { label: 'Įrankiai: Ardymo įrankiai', value: ardymo-irankiai }
-          - { label: 'Įrankiai: Purkštuvai ir valymas', value: purkstuvai-ir-valymas }
-          - { label: 'Įrankiai: Dengimo juostos ir plėvelės', value: dengimas }
-          - { label: 'Įrankiai: Lipdukų gamybos įrankiai', value: lipduku-irankiai }
-          - { label: 'Įrankiai: Įrankių rinkiniai', value: rinkiniai }
-          - { label: 'Įrankiai: Pirštinės, magnetai ir priedai', value: priedai }
+          - { label: 'Plėvelės: žibintų tamsinimo', value: zibintu-tamsinimas }
+          - { label: 'Plėvelės: spalvotos žibintams', value: zibintu-spalvotos }
+          - { label: 'Plėvelės: skaidrios žibintams', value: zibintu-skaidrios }
+          - { label: 'Plėvelės: automobilio stiklams', value: automobilio-stiklams }
+          - { label: 'Plėvelės: langams', value: langams }
+          - { label: 'Įrankiai: stiklų tamsinimui', value: stiklu-tamsinimas }
+          - { label: 'Įrankiai: žibintų klijavimui', value: zibintu-klijavimas }
+          - { label: 'Įrankiai: kėbulo aptraukimui plėvele', value: kebulo-aptraukimas }
+          - { label: 'Įrankiai: įlenkimų traukimui', value: ilenkimu-traukimas }
+          - { label: 'Įrankiai: lipdukams', value: lipdukai }
+          - { label: 'Įrankiai: peiliai ir rinkiniai visiems darbams', value: visiems-darbams }
       - label: 'Kaina, €'
         name: price
         widget: number

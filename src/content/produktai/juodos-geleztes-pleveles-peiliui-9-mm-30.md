@@ -1,7 +1,7 @@
 ---
 title: "Juodos geležtės plėvelės peiliui, 9 mm, 30°"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Aštrios laužomos geležtės 9 mm peiliui. Smailas 30° galas tinka tiksliems pjūviams."
 price: 13.99
 unit: vnt.

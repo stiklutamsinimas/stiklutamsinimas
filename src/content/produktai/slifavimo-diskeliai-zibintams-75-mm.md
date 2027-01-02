@@ -1,6 +1,7 @@
 ---
 title: "Šlifavimo diskeliai žibintams, 75 mm, 20 vnt."
 category: irankiai
+group: zibintu-klijavimas
 description: "Kibūs 75 mm diskeliai žibintams šlifuoti gręžtuvu arba poliruokliu. Tinka šlapiam ir sausam šlifavimui."
 price: 12.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Plati mentelė su ilga rankena priekiniam stiklui"
 category: irankiai
-group: braukles
+group: stiklu-tamsinimas
 description: "Pasiekia priekinio ir galinio stiklo apačią, kur ranka netelpa. Tinka vandeniui išstumti ir stiklui nuvalyti."
 price: 20.99
 unit: vnt.

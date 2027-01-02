@@ -1,7 +1,7 @@
 ---
 title: "Violetinė silikoninė mentelė plėvelei"
 category: irankiai
-group: braukles
+group: kebulo-aptraukimas
 description: "Lanksti silikoninė mentelė plėvelei prispausti ir vandeniui išstumti. Prisitaiko prie lenktų paviršių."
 price: 14.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Antgaliai karšto oro pistoletui, 5 vnt."
 category: irankiai
-group: priedai
+group: visiems-darbams
 description: "Platus, siauri ir atspindintis antgaliai. Karštį nukreipsite tik ten, kur reikia."
 price: 14.99
 unit: vnt.

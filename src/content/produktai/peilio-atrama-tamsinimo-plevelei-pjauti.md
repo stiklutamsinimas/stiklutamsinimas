@@ -1,7 +1,7 @@
 ---
 title: "Peilio atrama tamsinimo plėvelei pjauti"
 category: irankiai
-group: peiliai
+group: stiklu-tamsinimas
 description: "Maža magnetinė atrama peiliui. Laiko geležtę virš stiklo ir padeda lygiai nupjauti plėvelės kraštą."
 price: 13.99
 unit: vnt.

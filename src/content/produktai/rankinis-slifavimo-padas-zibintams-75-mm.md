@@ -1,6 +1,7 @@
 ---
 title: "Rankinis šlifavimo padas žibintams, 75 mm"
 category: irankiai
+group: zibintu-klijavimas
 description: "Padas su patogia rankena 75 mm šlifavimo diskeliams. Žibintą šlifuojate ranka, be gręžtuvo."
 price: 14.99
 unit: vnt.

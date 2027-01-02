@@ -1,6 +1,7 @@
 ---
 title: "Durelių krašto apsaugos, 4 vnt."
 category: irankiai
+group: ""
 description: "Minkštos apsaugos durelių kraštams. Saugo dažus, kai durelės atsitrenkia į sieną ar kitą automobilį."
 price: 10.99
 unit: vnt.

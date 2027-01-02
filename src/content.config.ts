@@ -96,20 +96,17 @@ const produktai = defineCollection({
       /** Grupė kategorijos viduje – src/lib/shop.ts (shopGroups) */
       group: z
         .enum([
-          'zibintu-pleveles',
+          'zibintu-tamsinimas',
+          'zibintu-spalvotos',
+          'zibintu-skaidrios',
           'automobilio-stiklams',
           'langams',
-          'braukles',
-          'uzkisimo-irankiai',
-          'vandens-brauktukai',
-          'peiliai',
-          'grandikliai',
-          'ardymo-irankiai',
-          'purkstuvai-ir-valymas',
-          'dengimas',
-          'lipduku-irankiai',
-          'rinkiniai',
-          'priedai',
+          'stiklu-tamsinimas',
+          'zibintu-klijavimas',
+          'kebulo-aptraukimas',
+          'ilenkimu-traukimas',
+          'lipdukai',
+          'visiems-darbams',
         ])
         .or(z.literal('').transform(() => null))
         .nullish(),

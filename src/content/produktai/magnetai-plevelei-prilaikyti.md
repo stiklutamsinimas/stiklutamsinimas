@@ -1,7 +1,7 @@
 ---
 title: "Magnetai plėvelei prilaikyti"
 category: irankiai
-group: priedai
+group: kebulo-aptraukimas
 description: "Stiprus magnetas su rankenėle ir guminiu padu. Prilaiko plėvelę ant kėbulo, kol ją išlyginate. Rankos lieka laisvos."
 price: 15.99
 unit: vnt.

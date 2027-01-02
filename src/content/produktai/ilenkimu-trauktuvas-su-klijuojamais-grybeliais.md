@@ -1,6 +1,7 @@
 ---
 title: "Įlenkimų trauktuvas su klijuojamais grybeliais"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Svertinis trauktuvas nedideliems kėbulo įlenkimams. Įlenkimą ištraukia iš išorės, durelių apdailos ardyti nereikia."
 price: 26.99
 unit: vnt.

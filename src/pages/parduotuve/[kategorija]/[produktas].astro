@@ -1,15 +1,21 @@
 ---
+import type { GetStaticPaths } from 'astro';
 import { render } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import { Check, Minus, Phone, Plus, RotateCcw, ShoppingCart, Store, Truck } from '@lucide/astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
-import ProductCard from './ProductCard.astro';
-import CartLink from './CartLink.astro';
-import { categoryBySlug, categoryUrl, groupsOf, isDropship, priceRange, productUrl, shopUrl, supplierDeliveryOption, type Product } from '@/lib/shop';
+import ProductCard from '@/components/shop/ProductCard.astro';
+import CartLink from '@/components/shop/CartLink.astro';
+import { categoryBySlug, categoryUrl, getProducts, isDropship, priceRange, productUrl, shopUrl, supplierDeliveryOption, type Product } from '@/lib/shop';
 import { money, toCents } from '@/lib/shop-core';
 import { breadcrumbSchema, ORG_ID } from '@/lib/schema';
 import { site, telHref } from '@/config/site';
+
+export const getStaticPaths = (async () => {
+  const products = await getProducts();
+  return products.map((p) => ({ params: { kategorija: p.data.category, produktas: p.id }, props: { product: p, all: products } }));
+}) satisfies GetStaticPaths;
 
 interface Props {
   product: Product;
@@ -20,13 +26,11 @@ const d = p.data;
 const category = categoryBySlug(d.category)!;
 const url = productUrl(p);
 const { Content } = await render(p);
-const group = groupsOf(d.category, all).find((g) => g.products.some((x) => x.id === p.id))!;
 
 const crumbs = [
   { name: 'Pradžia', url: '/' },
   { name: 'Parduotuvė', url: shopUrl },
   { name: category.name, url: categoryUrl(category.slug) },
-  { name: group.name, url: group.url },
   { name: d.title, url },
 ];
 

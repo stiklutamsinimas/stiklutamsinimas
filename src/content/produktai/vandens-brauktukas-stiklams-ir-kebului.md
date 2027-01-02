@@ -1,7 +1,7 @@
 ---
 title: "Vandens brauktukas stiklams ir kėbului"
 category: irankiai
-group: vandens-brauktukai
+group: stiklu-tamsinimas
 description: "Platus brauktukas su minkštu silikoniniu kraštu ir patogia rankena. Greitai nubraukia vandenį nuo stiklo ir kėbulo."
 price: 13.99
 unit: vnt.

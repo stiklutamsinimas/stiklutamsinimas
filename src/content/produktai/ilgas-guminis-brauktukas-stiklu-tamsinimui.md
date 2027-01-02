@@ -1,7 +1,7 @@
 ---
 title: "Ilgas guminis brauktukas stiklų tamsinimui"
 category: irankiai
-group: vandens-brauktukai
+group: stiklu-tamsinimas
 description: "Guminis brauktukas ilgu smaigaliu. Pasiekia stiklo apačią ir kampus, išstumia vandenį iš po plėvelės."
 price: 16.99
 unit: vnt.

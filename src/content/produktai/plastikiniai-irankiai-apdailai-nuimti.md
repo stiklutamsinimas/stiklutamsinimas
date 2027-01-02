@@ -1,7 +1,7 @@
 ---
 title: "Plastikiniai įrankiai apdailai nuimti"
 category: irankiai
-group: ardymo-irankiai
+group: stiklu-tamsinimas
 description: "Plastikiniai įrankiai durų apdailai, juostelėms ir spaustukams nuimti prieš klijuojant plėvelę."
 price: 11.99
 unit: vnt.

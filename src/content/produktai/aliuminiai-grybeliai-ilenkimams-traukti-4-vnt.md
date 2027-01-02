@@ -1,6 +1,7 @@
 ---
 title: "Aliuminiai grybeliai įlenkimams traukti, 4 vnt."
 category: irankiai
+group: ilenkimu-traukimas
 description: "Tvirti daugkartiniai grybeliai trauktuvui. Keturi skirtingi skersmenys, aukštis reguliuojamas."
 price: 23.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Brauktukas su rankena stiklams ir plėvelei"
 category: irankiai
-group: vandens-brauktukai
+group: stiklu-tamsinimas
 description: "Brauktukas su patogia rankena ir minkštu kraštu. Išstumia vandenį iš po plėvelės ir nebraižo. Tinka automobilio stiklams."
 price: 15.99
 unit: vnt.

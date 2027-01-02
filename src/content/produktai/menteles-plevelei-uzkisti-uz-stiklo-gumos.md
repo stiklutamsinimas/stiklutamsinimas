@@ -1,7 +1,7 @@
 ---
 title: "Mentelės plėvelei užkišti už stiklo gumos"
 category: irankiai
-group: uzkisimo-irankiai
+group: stiklu-tamsinimas
 description: "Plonos lenktos mentelės. Atitraukia stiklo gumą ir padeda užkišti po ja plėvelės kraštą."
 price: 12.99
 unit: vnt.

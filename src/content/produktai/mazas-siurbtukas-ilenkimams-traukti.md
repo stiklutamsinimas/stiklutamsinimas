@@ -1,6 +1,7 @@
 ---
 title: "Mažas siurbtukas įlenkimams traukti"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Rankinis siurbtukas negiliems įlenkimams ištraukti. Klijų nereikia."
 price: 12.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Ilgas Torx atsuktuvas žibintams"
 category: irankiai
-group: ardymo-irankiai
+group: zibintu-klijavimas
 description: "30 cm strypas pasiekia giliai esančius žibintų varžtus, kur trumpas atsuktuvas netelpa."
 price: 16.99
 unit: vnt.

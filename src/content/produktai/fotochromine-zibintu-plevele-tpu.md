@@ -1,7 +1,7 @@
 ---
 title: "Fotochrominė žibintų plėvelė (TPU)"
 category: pleveles
-group: zibintu-pleveles
+group: zibintu-tamsinimas
 description: "Plėvelė saulėje patamsėja, o be saulės vėl tampa skaidri. Pagaminta iš TPU. Dieną žibintai tamsūs, naktį – šviesūs."
 price: 53.99
 unit: vnt.

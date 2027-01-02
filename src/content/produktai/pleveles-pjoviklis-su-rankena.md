@@ -1,7 +1,7 @@
 ---
 title: "Plėvelės pjoviklis su rankena"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Pjoviklis su paslėpta geležte. Plėvelę pjaunate stumdami, o geležtė neliečia paviršiaus."
 price: 34.99
 unit: vnt.

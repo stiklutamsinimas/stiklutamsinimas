@@ -1,6 +1,7 @@
 ---
 title: "Vienkartiniai vairo užvalkalai, 100 vnt."
 category: irankiai
+group: stiklu-tamsinimas
 description: "Skaidrūs užvalkalai su guma. Saugo vairą nuo vandens, klijų ir šlapių rankų."
 price: 15.99
 unit: vnt.

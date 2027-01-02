@@ -1,6 +1,7 @@
 ---
 title: "Spalvoti grybeliai įlenkimams traukti"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Maži apvalūs grybeliai krušos ir durelių žymėms traukti. Klijuojami karštais klijais."
 price: 23.99
 unit: vnt.

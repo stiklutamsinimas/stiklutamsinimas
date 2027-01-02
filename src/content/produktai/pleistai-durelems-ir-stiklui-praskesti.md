@@ -1,6 +1,7 @@
 ---
 title: "Pleištai durelėms ir stiklui praskėsti"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Plastikiniai pleištai tarpui tarp stiklo ir durelių praplėsti. Per tarpą įkišamas įlenkimų stūmimo strypas."
 price: 18.99
 unit: vnt.

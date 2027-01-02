@@ -1,7 +1,7 @@
 ---
 title: "Įrankis automobilio ženkliukams ir užrašams nuimti"
 category: irankiai
-group: ardymo-irankiai
+group: kebulo-aptraukimas
 description: "Valas su rankenomis klijuotiems ženkliukams nupjauti prieš klijuojant plėvelę."
 price: 30.99
 unit: vnt.

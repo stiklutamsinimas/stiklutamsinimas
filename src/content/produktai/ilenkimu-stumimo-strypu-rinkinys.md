@@ -1,6 +1,7 @@
 ---
 title: "Įlenkimų stūmimo strypų rinkinys"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Šeši skirtingo ilgio strypai įlenkimams išstumti iš vidaus. Pilnesniuose komplektuose yra plaktukas ir muštukas."
 price: 82.99
 unit: vnt.

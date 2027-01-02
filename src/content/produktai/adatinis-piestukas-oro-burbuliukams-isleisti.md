@@ -1,7 +1,7 @@
 ---
 title: "Adatinis pieštukas oro burbuliukams išleisti"
 category: irankiai
-group: priedai
+group: kebulo-aptraukimas
 description: "Pieštukas su plona adata. Praduria mažą burbuliuką lipnioje plėvelėje, kad išeitų oras."
 price: 12.99
 unit: vnt.

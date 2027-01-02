@@ -1,7 +1,7 @@
 ---
 title: "Įrankių dėklas ant diržo"
 category: irankiai
-group: priedai
+group: visiems-darbams
 description: "Dėklas mentelėms, peiliui ir brauktukui. Kabinamas ant diržo, kad įrankiai būtų po ranka."
 price: 12.99
 unit: vnt.

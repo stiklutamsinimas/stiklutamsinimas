@@ -1,7 +1,7 @@
 ---
 title: "Skaidri apsauginė žibintų plėvelė"
 category: pleveles
-group: zibintu-pleveles
+group: zibintu-skaidrios
 description: "Skaidri blizgi PVC plėvelė žibintams. Saugo nuo smulkių įbrėžimų ir nekeičia žibinto spalvos. Plotis – 30 cm."
 price: 17.99
 unit: vnt.
