@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Dengimo juostos laikiklis su pjovikliu. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

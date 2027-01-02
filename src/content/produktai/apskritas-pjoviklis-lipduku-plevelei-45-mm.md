@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Apskritas pjoviklis lipdukų plėvelei, 45 mm. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
