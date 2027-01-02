@@ -1,7 +1,8 @@
 ---
 title: "Vienkartiniai vairo užvalkalai, 100 vnt."
 category: irankiai
-description: "Vienkartiniai vairo užvalkalai, 100 vnt.. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
+group: stiklu-tamsinimas
+description: "Skaidrūs užvalkalai su guma. Saugo vairą nuo vandens, klijų ir šlapių rankų."
 price: 15.99
 unit: vnt.
 minQty: 1
@@ -9,12 +10,19 @@ inStock: true
 images:
   - ../../assets/produktai/vienkartiniai-vairo-uzvalkalai-100-vnt-1.avif
   - ../../assets/produktai/vienkartiniai-vairo-uzvalkalai-100-vnt-2.avif
-  - ../../assets/produktai/vienkartiniai-vairo-uzvalkalai-100-vnt-3.avif
+  - ../../assets/produktai/vienkartiniai-vairo-uzvalkalai-100-vnt-3.webp
   - ../../assets/produktai/vienkartiniai-vairo-uzvalkalai-100-vnt-4.avif
 imageAlt: "Vienkartiniai vairo užvalkalai, 100 vnt."
+specs:
+  - label: "Kiekis"
+    value: "100 vnt."
+  - label: "Medžiaga"
+    value: "Skaidri plėvelė"
+  - label: "Kraštas"
+    value: "Su guma"
 featured: false
-order: 100
-draft: true
+order: 26
+draft: false
 source: "https://www.aliexpress.com/item/1005011718000921.html"
 sourcePrice: 6.69
 sourceCurrency: EUR
@@ -28,4 +36,6 @@ priceRound: true
 dropship: true
 ---
 
-Vienkartiniai vairo užvalkalai, 100 vnt.. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
+Ištempkite guminį kraštą ir užmaukite ant vairo. Užvalkalas laikosi pats.
+
+Uždėkite prieš darbą ir nuimkite, kai atiduodate automobilį klientui. Su užvalkalu nevažiuokite, nes rankos gali slysti.
