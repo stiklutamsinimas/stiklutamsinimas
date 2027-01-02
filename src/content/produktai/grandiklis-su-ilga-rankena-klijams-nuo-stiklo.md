@@ -20,13 +20,13 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:10#A Long Scraper"
-    sourceCost: 12.68
+    sourceCost: 12.52
   - name: "Grandiklis, 10 metalinių ir 10 plastikinių geležčių"
     price: 18.99
     inStock: true
     image: 2
     sourceSku: "14:350850#kit 21pcs"
-    sourceCost: 14.98
+    sourceCost: 14.78
 specs:
   - label: "Ilgis"
     value: "24,5 cm"
@@ -38,9 +38,9 @@ featured: false
 order: 22
 draft: false
 source: "https://www.aliexpress.com/item/1005009103288289.html"
-sourcePrice: 8.99
+sourcePrice: 8.79
 sourceCurrency: EUR
-sourceCost: 14.98
+sourceCost: 14.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
