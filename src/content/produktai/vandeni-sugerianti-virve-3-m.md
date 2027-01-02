@@ -1,7 +1,7 @@
 ---
 title: "Vandenį sugerianti virvė, 3 m"
 category: irankiai
-group: purkstuvai-ir-valymas
+group: stiklu-tamsinimas
 description: "Minkšta pinta virvė prie stiklo krašto. Sugeria vandenį, kad jis nebėgtų ant prietaisų skydelio."
 price: 14.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Mentelė su veltiniu plėvelėms klijuoti"
 category: irankiai
-group: braukles
+group: kebulo-aptraukimas
 description: "Plastikinė 10 cm mentelė su minkštu veltinio kraštu. Išlygina plėvelę, išstumia orą ir vandenį, nebraižo paviršiaus."
 price: 11.99
 unit: vnt.

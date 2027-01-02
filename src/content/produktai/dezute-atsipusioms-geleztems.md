@@ -1,7 +1,7 @@
 ---
 title: "Dėžutė atšipusioms geležtėms"
 category: irankiai
-group: peiliai
+group: visiems-darbams
 description: "Kišeninė dėžutė laužomo peilio galiukams. Nulaužkite atšipusį galiuką plyšyje, ir jis liks viduje."
 price: 10.99
 unit: vnt.

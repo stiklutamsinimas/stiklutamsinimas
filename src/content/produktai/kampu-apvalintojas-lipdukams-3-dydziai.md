@@ -1,7 +1,7 @@
 ---
 title: "Kampų apvalintojas lipdukams, 3 dydžiai"
 category: irankiai
-group: lipduku-irankiai
+group: lipdukai
 description: "Nukerta aštrius lipduko kampus. Vienas įrankis tinka 4, 7 ir 10 mm spinduliui."
 price: 14.99
 unit: vnt.

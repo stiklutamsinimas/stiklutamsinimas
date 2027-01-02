@@ -1,7 +1,7 @@
 ---
 title: "Replės ir nuėmiklis žibintų ir apdailos segtukams"
 category: irankiai
-group: ardymo-irankiai
+group: zibintu-klijavimas
 description: "Įrankiai plastikiniams segtukams ištraukti, kai nuimate žibintą, buferį ar durelių apdailą."
 price: 21.99
 unit: vnt.

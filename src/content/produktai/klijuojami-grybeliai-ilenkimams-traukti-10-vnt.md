@@ -1,6 +1,7 @@
 ---
 title: "Klijuojami grybeliai įlenkimams traukti, 10 vnt."
 category: irankiai
+group: ilenkimu-traukimas
 description: "Pailgi grybeliai įlenkimų trauktuvui. Tinka siauriems įlenkimams ir kėbulo linijoms."
 price: 11.99
 unit: vnt.

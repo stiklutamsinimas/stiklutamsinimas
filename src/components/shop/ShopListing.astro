@@ -1,10 +1,9 @@
 ---
-import { Image } from 'astro:assets';
-import { ArrowRight, MessageCircle, PackageOpen, Store, Truck } from '@lucide/astro';
+import { MessageCircle, PackageOpen, Store, Truck } from '@lucide/astro';
 import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
 import ProductCard from './ProductCard.astro';
 import CartLink from './CartLink.astro';
-import { isDropship, productCount, supplierDeliveryOption, type Product } from '@/lib/shop';
+import { categoryUrl, groupProducts, isDropship, shopCategories, shopUrl, supplierDeliveryOption, type Product } from '@/lib/shop';
 import { money } from '@/lib/shop-core';
 import { site, telHref } from '@/config/site';
 
@@ -12,14 +11,14 @@ interface Props {
   title: string;
   lead: string;
   products: Product[];
-  /** Kategorijų arba subkategorijų kortelės. Kai yra – rodomos vietoj prekių */
-  cards?: { href: string; name: string; text: string; products: Product[] }[];
-  /** To paties lygio puslapiai (perjungimui) */
-  tabs?: { href: string; label: string; active: boolean }[];
+  /** Aktyvi kategorija (slug) arba undefined – visos */
+  current?: string;
   crumbs: { name: string; url: string }[];
 }
-const { title, lead, products, cards, tabs = [], crumbs } = Astro.props;
+const { title, lead, products, current, crumbs } = Astro.props;
 
+const tabs = [{ href: shopUrl, label: 'Visos prekės', active: !current }, ...shopCategories.map((c) => ({ href: categoryUrl(c.slug), label: c.name, active: current === c.slug }))];
+const sections = groupProducts(products);
 // Pristatymo tekstas turi atitikti prekes: tiekėjo prekės siunčiamos tik į namus, atsiimti jų negalima
 const supplier = supplierDeliveryOption && products.some(isDropship) ? supplierDeliveryOption : null;
 const allSupplier = Boolean(supplier) && products.every(isDropship);
@@ -37,57 +36,42 @@ const allSupplier = Boolean(supplier) && products.every(isDropship);
     <p class="mt-5 text-lg leading-relaxed text-muted">{lead}</p>
   </header>
 
-  {
-    tabs.length > 1 && (
-      <nav class="mt-8 flex flex-wrap gap-2" aria-label="Kategorijos">
-        {tabs.map((t) => (
-          <a href={t.href} class="chip" aria-current={t.active ? 'page' : undefined} aria-pressed={t.active ? 'true' : undefined}>
-            {t.label}
-          </a>
-        ))}
-      </nav>
-    )
-  }
+  <nav class="mt-8 flex flex-wrap gap-2" aria-label="Kategorijos">
+    {
+      tabs.map((t) => (
+        <a href={t.href} class="chip" aria-current={t.active ? 'page' : undefined} aria-pressed={t.active ? 'true' : undefined}>
+          {t.label}
+        </a>
+      ))
+    }
+  </nav>
 
   {
-    products.length && cards ? (
-      <ul class:list={['mt-10 grid gap-3 sm:gap-5', cards.length > 2 ? 'grid-cols-2 lg:grid-cols-4' : 'max-w-4xl grid-cols-2']}>
-        {cards.map((c, i) => (
-          <li>
-            <a href={c.href} class="card card-hover group flex h-full flex-col overflow-hidden">
-              <div class="aspect-[4/3] overflow-hidden bg-soft">
-                <Image
-                  src={c.products[0]!.data.images[0]!}
-                  alt=""
-                  widths={[320, 480, 640]}
-                  sizes="(min-width:1024px) 25vw, 50vw"
-                  class="size-full object-cover transition duration-500 group-hover:scale-105"
-                  loading={i < 4 ? 'eager' : 'lazy'}
-                  layout="none"
-                />
-              </div>
-              <div class="flex flex-1 flex-col p-3.5 sm:p-5">
-                <h2 class="text-base leading-snug font-bold text-text sm:text-lg group-hover:text-link">{c.name}</h2>
-                <p class="mt-1.5 hidden text-sm text-muted sm:block">{c.text}</p>
-                <p class="mt-auto flex items-center gap-1.5 pt-3 text-sm font-semibold text-link">
-                  {productCount(c.products.length)}
-                  <ArrowRight size={16} aria-hidden="true" class="transition group-hover:translate-x-1" />
-                </p>
-              </div>
-            </a>
-          </li>
-        ))}
-      </ul>
-    ) : products.length ? (
+    products.length ? (
       <>
-      <h2 class="sr-only">Prekės</h2>
-      <ul class="mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-        {products.map((p, i) => (
-          <li>
-            <ProductCard product={p} eager={i < 4} />
-          </li>
+        {sections.length > 1 && (
+          <nav class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="Prekių grupės">
+            {sections.map((s) => (
+              <a href={`#${s.id}`} class="py-1 font-semibold text-link underline underline-offset-4">
+                {s.name} ({s.products.length})
+              </a>
+            ))}
+          </nav>
+        )}
+        {sections.map((s, n) => (
+          <section id={s.id} class="mt-12 scroll-mt-28" aria-labelledby={`${s.id}-h`}>
+            <h2 id={`${s.id}-h`} class="text-2xl sm:text-3xl">
+              {s.name}
+            </h2>
+            <ul class="mt-6 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+              {s.products.map((p, i) => (
+                <li>
+                  <ProductCard product={p} eager={n === 0 && i < 4} />
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </ul>
       </>
     ) : (
       <div class="card mt-10 flex flex-col items-center px-6 py-16 text-center">

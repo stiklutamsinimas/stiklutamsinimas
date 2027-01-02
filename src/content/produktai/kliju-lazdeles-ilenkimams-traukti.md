@@ -1,6 +1,7 @@
 ---
 title: "Klijų lazdelės įlenkimams traukti"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Juodos karštų klijų lazdelės grybeliams priklijuoti prie kėbulo. Reikalingos kiekvienam trauktuvui su grybeliais."
 price: 19.99
 unit: vnt.

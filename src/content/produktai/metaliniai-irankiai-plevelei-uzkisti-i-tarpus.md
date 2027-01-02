@@ -1,7 +1,7 @@
 ---
 title: "Metaliniai įrankiai plėvelei užkišti į tarpus"
 category: irankiai
-group: uzkisimo-irankiai
+group: kebulo-aptraukimas
 description: "Ploni nerūdijančio plieno įrankiai plėvelės kraštui užkišti prie grotelių, žibintų ir apdailos."
 price: 20.99
 unit: vnt.

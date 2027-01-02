@@ -1,6 +1,7 @@
 ---
 title: "T formos įlenkimų trauktuvas su 18 grybelių"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Paprastas rankinis trauktuvas ir 18 klijuojamų grybelių. Tinka mažiems įlenkimams namuose ir dirbtuvėse."
 price: 13.99
 unit: vnt.

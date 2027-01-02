@@ -1,7 +1,7 @@
 ---
 title: "Didelis plėvelių klijavimo įrankių rinkinys"
 category: irankiai
-group: rinkiniai
+group: visiems-darbams
 description: "Mentelės, įrankiai kampams, peilis ir atsarginis veltinys viename rinkinyje. Pasirinkite 15, 17 arba 45 dalis."
 price: 47.99
 unit: vnt.

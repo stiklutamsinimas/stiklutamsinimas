@@ -1,7 +1,7 @@
 ---
 title: "Apskritimų pjaustyklė lipdukams"
 category: irankiai
-group: lipduku-irankiai
+group: lipdukai
 description: "Reguliuojama pjaustyklė apvaliems lipdukams iš plėvelės ir popieriaus išpjauti."
 price: 12.99
 unit: vnt.

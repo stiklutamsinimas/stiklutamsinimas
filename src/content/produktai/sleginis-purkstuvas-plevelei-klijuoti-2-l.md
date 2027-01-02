@@ -1,7 +1,7 @@
 ---
 title: "Slėginis purkštuvas plėvelei klijuoti, 2 l"
 category: irankiai
-group: purkstuvai-ir-valymas
+group: stiklu-tamsinimas
 description: "Rankinis 2 l purkštuvas su pompa. Drėkina stiklą ir plėvelę be nuolatinio spaudymo."
 price: 27.99
 unit: vnt.

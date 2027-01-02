@@ -1,7 +1,7 @@
 ---
 title: "Mažos mentelės kampams ir tarpams"
 category: irankiai
-group: uzkisimo-irankiai
+group: kebulo-aptraukimas
 description: "Siauros mentelės plėvelės kraštams užkišti ir išlyginti. Patogios aplink žibintus, kampuose ir po tarpikliais."
 price: 14.99
 unit: vnt.

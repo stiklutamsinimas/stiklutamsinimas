@@ -1,7 +1,7 @@
 ---
 title: "Purškiamas buteliukas plėvelei klijuoti, 770 ml"
 category: irankiai
-group: purkstuvai-ir-valymas
+group: stiklu-tamsinimas
 description: "Tuščias daugkartinis buteliukas su reguliuojamu purkštuku. Skirtas vandeniui, kai plėvelę klijuojate šlapiuoju būdu."
 price: 16.99
 unit: vnt.

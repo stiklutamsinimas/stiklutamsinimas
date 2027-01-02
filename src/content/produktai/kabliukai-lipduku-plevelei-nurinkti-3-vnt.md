@@ -1,7 +1,7 @@
 ---
 title: "Kabliukai lipdukų plėvelei nurinkti, 3 vnt."
 category: irankiai
-group: lipduku-irankiai
+group: lipdukai
 description: "Trys įrankiai plonais galiukais. Jais iš iškirpto lipduko išimsite nereikalingas dalis ir raidžių vidurius."
 price: 13.99
 unit: vnt.

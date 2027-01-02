@@ -1,7 +1,7 @@
 ---
 title: "Mentelės su veltiniu, 5, 10 arba 20 vnt."
 category: irankiai
-group: braukles
+group: kebulo-aptraukimas
 description: "Mėlynos plastikinės mentelės su veltinio kraštu. Didesnė pakuotė tiems, kas plėveles klijuoja dažnai."
 price: 35.99
 unit: vnt.

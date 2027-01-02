@@ -1,6 +1,7 @@
 ---
 title: "Plaktukas ir muštukas įlenkimams lyginti, su antgaliais"
 category: irankiai
+group: ilenkimu-traukimas
 description: "Minkštas plaktukas ir muštukas su 9 keičiamais antgaliais. Nuleidžia iškilimus, likusius po traukimo."
 price: 20.99
 unit: vnt.

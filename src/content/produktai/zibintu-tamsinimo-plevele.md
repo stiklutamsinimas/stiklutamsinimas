@@ -1,7 +1,7 @@
 ---
 title: "Žibintų tamsinimo plėvelė"
 category: pleveles
-group: zibintu-pleveles
+group: zibintu-tamsinimas
 description: "Lipni PVC plėvelė galiniams ir priekiniams žibintams tamsinti. Pasirinkite atspalvį ir ilgį. Plotis – 40 cm."
 price: 20.99
 unit: vnt.

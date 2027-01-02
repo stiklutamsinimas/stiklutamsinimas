@@ -1,7 +1,7 @@
 ---
 title: "Plastikinės geležtės klijams nuo stiklo nuimti"
 category: irankiai
-group: grandikliai
+group: stiklu-tamsinimas
 description: "Plastikinės geležtės senos plėvelės klijams nuvalyti. Stiklą braižo mažiau nei metalinės."
 price: 12.99
 unit: vnt.

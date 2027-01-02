@@ -1,7 +1,7 @@
 ---
 title: "Peiliukai pjaustyklei, Roland ir GCC tipo"
 category: irankiai
-group: lipduku-irankiai
+group: lipdukai
 description: "Peiliukai lipdukų pjaustyklei (ploteriui). Galite rinktis kampą arba rinkinį su laikikliu."
 price: 33.99
 unit: vnt.

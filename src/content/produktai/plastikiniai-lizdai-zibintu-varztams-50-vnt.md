@@ -1,6 +1,7 @@
 ---
 title: "Plastikiniai lizdai žibintų varžtams, 50 vnt."
 category: irankiai
+group: zibintu-klijavimas
 description: "Nauji lizdai vietoj sulūžusių. Į juos įsukami žibintų, sparnų ir apdailos varžtai."
 price: 13.99
 unit: vnt.

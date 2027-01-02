@@ -1,7 +1,7 @@
 ---
 title: "Ilgos trikampės mentelės stiklų tamsinimui, 4 vnt."
 category: irankiai
-group: braukles
+group: stiklu-tamsinimas
 description: "Ilgos mentelės plėvelei prispausti stiklo kampuose ir apačioje, kur ranka netelpa."
 price: 23.99
 unit: vnt.

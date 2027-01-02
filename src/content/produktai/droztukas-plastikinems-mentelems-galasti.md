@@ -1,7 +1,7 @@
 ---
 title: "Drožtukas plastikinėms mentelėms galąsti"
 category: irankiai
-group: braukles
+group: stiklu-tamsinimas
 description: "Nudrožia atšipusį arba įbrėžtą mentelės kraštą. Mentelė vėl braukia lygiai, naujos pirkti nereikia."
 price: 10.99
 unit: vnt.
