@@ -55,7 +55,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Mažos tinka smulkiems lipdukams, didelės – plėvelei ir perkėlimo juostai.
