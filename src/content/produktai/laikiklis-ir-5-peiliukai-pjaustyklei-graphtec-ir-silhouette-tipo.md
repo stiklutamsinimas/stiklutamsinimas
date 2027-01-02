@@ -3,7 +3,7 @@ title: "Laikiklis ir 5 peiliukai pjaustyklei, Graphtec ir Silhouette tipo"
 category: irankiai
 group: lipdukai
 description: "Metalinis laikiklis su gylio skale ir 5 peiliukai lipdukų pjaustyklei (ploteriui)."
-price: 26.99
+price: 22.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -25,8 +25,8 @@ draft: false
 source: "https://www.aliexpress.com/item/1005009457131139.html"
 sourcePrice: 15.59
 sourceCurrency: EUR
-sourceCost: 21.58
-sourceShipping: 2.99
+sourceCost: 18.59
+sourceShipping: 0
 sourceDuty: 3
 sourceFrom: CN
 markup: 15
