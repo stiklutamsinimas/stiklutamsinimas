@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Lanksti magnetinė liniuotė – patogi priemonė tiek profesionalams, tiek mėgėjams. Ji pagaminta iš minkštos, bet patvarios medžiagos, kurios lankstumas leidžia ją lengvai formuoti pagal norimą kreivę, o integruotas magnetas užtikrina tvirtą prisitvirtinimą prie bet kurio metalinio paviršiaus. Ideali piešimui, matavimui, ženklinimui ir laikinam žymėjimui. Naudojant ją, galite greitai ir tiksliai išdėstyti tiesias linijas be papildomų įrankių. Lengvai valoma ir ilgaamžė.

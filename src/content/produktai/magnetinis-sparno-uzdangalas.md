@@ -25,6 +25,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Magnetinis sparno uždangalas – patogus sprendimas apsaugoti automobilio sparną nuo įbrėžimų, dulkių ir smulkių smūgių. Uždangalas tvirtinamas stipriais magnetais, todėl jį galima greitai pritvirtinti ir nuimti be įrankių. Medžiaga atspariai oro sąlygoms, lengvai valoma. Idealiai tinka tiek kasdieniam naudojimui, tiek sportinių automobilių apsaugai.
