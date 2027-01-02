@@ -21,7 +21,7 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:201446403#Green"
-    sourceCost: 11.68
+    sourceCost: 11.98
   - name: "Juodas"
     price: 14.99
     inStock: true
@@ -53,9 +53,9 @@ featured: false
 order: 54
 draft: false
 source: "https://www.aliexpress.com/item/1005007857075865.html"
-sourcePrice: 5.92
+sourcePrice: 5.99
 sourceCurrency: EUR
-sourceCost: 11.91
+sourceCost: 11.98
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

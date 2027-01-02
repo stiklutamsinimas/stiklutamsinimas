@@ -5,7 +5,7 @@ description: "Šeši skirtingo ilgio strypai įlenkimams išstumti iš vidaus. P
 price: 82.99
 unit: vnt.
 minQty: 1
-inStock: false
+inStock: true
 images:
   - ../../assets/produktai/ilenkimu-stumimo-strypu-rinkinys-1.avif
   - ../../assets/produktai/ilenkimu-stumimo-strypu-rinkinys-2.avif
@@ -51,7 +51,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceOut: true
 ---
 
 Trumpais strypais dirbsite prie krašto, ilgais pasieksite durelių ar dangčio vidurį.

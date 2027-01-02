@@ -18,37 +18,37 @@ variants:
     inStock: true
     image: 2
     sourceSku: "14:350852#800 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.18
+    sourceCost: 10.04
   - name: "P1000"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:350853#1000 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.2
+    sourceCost: 10.08
   - name: "P1500"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:29#1500 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.18
+    sourceCost: 10.04
   - name: "P2000"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:173#2000 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.18
+    sourceCost: 10.04
   - name: "P3000"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:193#3000 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.1
+    sourceCost: 9.98
   - name: "P5000"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:496#5000 Grit;100007833:695#20 Piece;200007763:201336100"
-    sourceCost: 10.13
+    sourceCost: 9.99
 specs:
   - label: "Skersmuo"
     value: "75 mm"
@@ -64,9 +64,9 @@ featured: false
 order: 35
 draft: true
 source: "https://www.aliexpress.com/item/1005008408197536.html"
-sourcePrice: 4.21
+sourcePrice: 4.09
 sourceCurrency: EUR
-sourceCost: 10.2
+sourceCost: 10.08
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
