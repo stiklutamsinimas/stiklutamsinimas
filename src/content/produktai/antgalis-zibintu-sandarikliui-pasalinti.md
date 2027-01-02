@@ -34,7 +34,7 @@ specs:
     value: "1 antgalis, be įrankio"
 featured: false
 order: 43
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005011822941448.html"
 sourcePrice: 4.09
 sourceCurrency: EUR

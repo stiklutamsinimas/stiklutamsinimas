@@ -62,7 +62,7 @@ specs:
     value: "Varžtų"
 featured: false
 order: 47
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005003758240908.html"
 sourcePrice: 4.89
 sourceCurrency: EUR
