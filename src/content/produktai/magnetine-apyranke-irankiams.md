@@ -46,6 +46,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Užsekite ant riešo ir susidėkite tai, ko reikia dažniausiai. Metaliniai ir magnetiniai įrankiai prilimpa, kitus įkiškite į kišenėlę.

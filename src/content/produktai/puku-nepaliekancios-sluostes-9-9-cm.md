@@ -44,6 +44,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Nuvalykite stiklą, žibintą ar kitą detalę prieš pat klijavimą. Ypač gerai nuvalykite kraštus, nes ten kaupiasi dulkės.

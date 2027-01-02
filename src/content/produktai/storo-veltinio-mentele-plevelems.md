@@ -57,6 +57,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Spauskite plėvelę prie lenktų detalių, ypač kai ją šildote. Veltinis lenkiasi kartu su paviršiumi.
