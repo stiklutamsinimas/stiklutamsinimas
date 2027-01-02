@@ -3,7 +3,7 @@ title: "Rašiklio laikiklis pjaustyklei, Roland tipo"
 category: irankiai
 group: lipdukai
 description: "Įstatykite vietoj peiliuko, ir pjaustyklė (ploteris) pieš vietoj to, kad pjautų."
-price: 14.99
+price: 13.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -26,8 +26,8 @@ draft: false
 source: "https://www.aliexpress.com/item/1005008967475808.html"
 sourcePrice: 5.32
 sourceCurrency: EUR
-sourceCost: 11.31
-sourceShipping: 2.99
+sourceCost: 10.98
+sourceShipping: 2.66
 sourceDuty: 3
 sourceFrom: CN
 markup: 15
