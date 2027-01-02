@@ -1,7 +1,8 @@
 ---
 title: "Magnetinis sparno uždangalas"
 category: irankiai
-description: "Magnetinis sparno uždangalas, skirtas apsaugoti automobilio sparną nuo įbrėžimų ir purvo, lengvai tvirtinamas magnetais ir greitai nuimamas."
+group: zibintu-klijavimas
+description: "Saugo sparnus ir bamperį nuo įbrėžimų, kai nuimate žibintą arba dirbate prie atidaryto kapoto."
 price: 41.99
 unit: vnt.
 minQty: 1
@@ -11,9 +12,32 @@ images:
   - ../../assets/produktai/magnetinis-sparno-uzdangalas-2.avif
   - ../../assets/produktai/magnetinis-sparno-uzdangalas-3.avif
 imageAlt: "Magnetinis sparno uždangalas"
+variantLabel: "Kiekis"
+variants:
+  - name: "1 vnt."
+    price: 21.99
+    inStock: true
+    image: 1
+    sourceSku: "200000182:193#1pcs"
+    sourceCost: 17.78
+  - name: "3 vnt."
+    price: 41.99
+    inStock: true
+    image: 2
+    sourceSku: "200000182:691#3pcs"
+    sourceCost: 34.08
+specs:
+  - label: "Didysis uždangalas"
+    value: "136 × 65 cm"
+  - label: "Mažesni uždangalai (3 vnt. komplekte)"
+    value: "110 × 45 cm"
+  - label: "Tvirtinimas"
+    value: "Magnetai ir kabliukai"
+  - label: "Medžiaga"
+    value: "Dirbtinė oda"
 featured: false
-order: 100
-draft: true
+order: 52
+draft: false
 source: "https://www.aliexpress.com/item/1005007272352662.html"
 sourcePrice: 28.09
 sourceCurrency: EUR
@@ -27,4 +51,6 @@ priceRound: true
 dropship: true
 ---
 
-Magnetinis sparno uždangalas – patogus sprendimas apsaugoti automobilio sparną nuo įbrėžimų, dulkių ir smulkių smūgių. Uždangalas tvirtinamas stipriais magnetais, todėl jį galima greitai pritvirtinti ir nuimti be įrankių. Medžiaga atspariai oro sąlygoms, lengvai valoma. Idealiai tinka tiek kasdieniam naudojimui, tiek sportinių automobilių apsaugai.
+Uždėkite ant sparno ir užkabinkite kabliukus už kapoto krašto. Ant uždangalo galima padėti įrankius.
+
+Prieš dėdami nuvalykite kėbulą, kad po uždangalu neliktų smėlio. Prie aliuminio ir plastikinių sparnų magnetai nekimba, todėl ten naudokite kabliukus.
