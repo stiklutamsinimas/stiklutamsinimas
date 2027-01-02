@@ -22,7 +22,7 @@ specs:
     value: "Su guma"
 featured: false
 order: 26
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005011718000921.html"
 sourcePrice: 6.69
 sourceCurrency: EUR

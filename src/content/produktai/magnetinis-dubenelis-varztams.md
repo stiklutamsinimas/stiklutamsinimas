@@ -41,7 +41,7 @@ specs:
     value: "Magnetas su danga"
 featured: false
 order: 48
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005010165716242.html"
 sourcePrice: 10.79
 sourceCurrency: EUR

@@ -22,7 +22,7 @@ specs:
 sourceSku: "200000182:193#50pcs-Seat covers"
 featured: false
 order: 25
-draft: false
+draft: true
 source: "https://www.aliexpress.com/item/1005008077528655.html"
 sourcePrice: 12.29
 sourceCurrency: EUR
