@@ -25,6 +25,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Platus 21 cm brauktukas su veltiniu. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

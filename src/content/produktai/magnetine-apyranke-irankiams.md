@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Magnetinė apyrankė įrankiams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

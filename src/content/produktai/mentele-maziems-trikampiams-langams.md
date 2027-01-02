@@ -2,7 +2,7 @@
 title: "Mentelė mažiems trikampiams langams"
 category: irankiai
 description: "Mentelė mažiems trikampiams langams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui."
-price: 7.99
+price: 14.99
 unit: vnt.
 minQty: 1
 inStock: true
@@ -22,6 +22,10 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceCost: 12.08
+sourceShipping: 2.99
+sourceDuty: 3
+sourceFrom: CN
 ---
 
 Mentelė mažiems trikampiams langams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.

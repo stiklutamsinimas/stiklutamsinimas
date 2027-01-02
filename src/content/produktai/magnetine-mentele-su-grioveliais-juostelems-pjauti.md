@@ -27,6 +27,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Magnetinė mentelė su grioveliais juostelėms pjauti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
