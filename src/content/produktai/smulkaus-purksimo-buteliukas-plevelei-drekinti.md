@@ -20,6 +20,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Smulkaus purkšimo buteliukas plėvelei drėkinti. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
