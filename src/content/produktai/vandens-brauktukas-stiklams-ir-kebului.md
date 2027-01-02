@@ -6,7 +6,7 @@ description: "Platus brauktukas su minkštu silikoniniu kraštu ir patogia ranke
 price: 13.99
 unit: vnt.
 minQty: 1
-inStock: true
+inStock: false
 images:
   - ../../assets/produktai/vandens-brauktukas-stiklams-ir-kebului-1.avif
   - ../../assets/produktai/vandens-brauktukas-stiklams-ir-kebului-2.webp
@@ -36,6 +36,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceOut: true
 ---
 
 Nubraukite vandenį nuo stiklo prieš klijuodami plėvelę arba po automobilio plovimo.
