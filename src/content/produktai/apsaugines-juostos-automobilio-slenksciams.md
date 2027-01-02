@@ -28,7 +28,7 @@ variants:
     inStock: true
     image: 6
     sourceSku: "14:200004890#Black 5pcs"
-    sourceCost: 9.07
+    sourceCost: 9.18
 specs:
   - label: "Ilgesnės juostos"
     value: "2 vnt., 60 × 7 cm"
@@ -42,9 +42,9 @@ featured: false
 order: 81
 draft: true
 source: "https://www.aliexpress.com/item/1005007306675515.html"
-sourcePrice: 3.08
+sourcePrice: 3.19
 sourceCurrency: EUR
-sourceCost: 9.07
+sourceCost: 9.18
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN
