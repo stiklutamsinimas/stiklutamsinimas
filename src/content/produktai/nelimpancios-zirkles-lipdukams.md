@@ -25,6 +25,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Nelimpančios žirklės lipdukams. Įrankis plėvelėms ir lipdukams klijuoti, skirtas šiam darbui.
