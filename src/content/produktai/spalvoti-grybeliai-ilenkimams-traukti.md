@@ -22,31 +22,31 @@ variants:
     inStock: true
     image: 1
     sourceSku: "14:175#40PCS;200007763:201441035#CN"
-    sourceCost: 19.28
+    sourceCost: 18.78
   - name: "10 vnt., mėlyni"
     price: 12.99
     inStock: true
     image: 2
     sourceSku: "14:200025551#Blue 10PCS;200007763:201441035#CN"
-    sourceCost: 10.43
+    sourceCost: 10.28
   - name: "10 vnt., rožiniai"
     price: 13.99
     inStock: true
     image: 3
     sourceSku: "14:496#pink 10PCS;200007763:201441035#CN"
-    sourceCost: 10.89
+    sourceCost: 10.7
   - name: "10 vnt., raudoni"
     price: 13.99
     inStock: true
     image: 4
     sourceSku: "14:193#RED 10PCS;200007763:201441035#CN"
-    sourceCost: 10.88
+    sourceCost: 10.7
   - name: "10 vnt., žali"
     price: 13.99
     inStock: true
     image: 5
     sourceSku: "14:365462#green 10PCS;200007763:201441035#CN"
-    sourceCost: 11.08
+    sourceCost: 10.88
 specs:
   - label: "Medžiaga"
     value: "Plastikas"
@@ -58,9 +58,9 @@ featured: false
 order: 74
 draft: true
 source: "https://www.aliexpress.com/item/1005009769879624.html"
-sourcePrice: 13.29
+sourcePrice: 12.79
 sourceCurrency: EUR
-sourceCost: 19.28
+sourceCost: 18.78
 sourceShipping: 2.99
 sourceDuty: 3
 sourceFrom: CN

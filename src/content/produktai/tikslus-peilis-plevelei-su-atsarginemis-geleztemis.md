@@ -35,10 +35,10 @@ variants:
     sourceCost: 10.78
   - name: "Tik geležtės, 30 vnt."
     image: 4
-    price: 11.99
+    price: 12.99
     inStock: true
     sourceSku: "14:193#30 pcs blades;200007763:201336100"
-    sourceCost: 9.62
+    sourceCost: 9.79
 specs:
   - label: "Kotas"
     value: "Aliuminio lydinys"
