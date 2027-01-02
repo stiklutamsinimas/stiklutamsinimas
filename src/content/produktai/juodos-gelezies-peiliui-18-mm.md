@@ -26,6 +26,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Juodos spalvos geležies lakštas, skirtas peilių gamybai. Plotas – 18 mm. Idealiai tinka peilių rankenoms ir ašmenims gaminti.
