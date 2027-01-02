@@ -35,10 +35,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceCost: 12.08
-sourceShipping: 2.99
-sourceDuty: 3
-sourceFrom: CN
 ---
 
 Mažuose trikampiuose languose didelis brauktukas netelpa. Šio įrankio siaura briauna pasiekia smailius kampus.

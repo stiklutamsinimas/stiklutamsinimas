@@ -45,7 +45,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Vienu braukimu išlyginsite platesnę juostą nei įprasta 10 cm mentele. Patogu ant kapoto, stogo, durelių ir didelių lipdukų.

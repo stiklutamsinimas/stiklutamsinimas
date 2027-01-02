@@ -57,7 +57,6 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
-sourceWarned: true
 ---
 
 Plonu galu užkiškite plėvelę už gumų, rankenėlių ir apdailos. Kitame gale įstatykite peilio galiuką į griovelį ir traukite palei kraštą.
