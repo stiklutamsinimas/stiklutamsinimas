@@ -28,6 +28,7 @@ markup: 15
 markupFixed: 0
 priceRound: true
 dropship: true
+sourceWarned: true
 ---
 
 Lipnūs kilimėliai pjaustyklei yra patogūs ir praktiški apsauginiai kilimėliai, kurių viena pusė turi stiprią lipnią juostą, leidžiančią juos lengvai pritvirtinti prie bet kokio lygaus paviršiaus. 
