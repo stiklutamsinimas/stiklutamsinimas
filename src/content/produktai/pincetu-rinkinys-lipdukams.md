@@ -1,7 +1,7 @@
 ---
 title: "Pincetų rinkinys lipdukams, 6 vnt."
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Šeši smailūs pincetai mažoms lipduko detalėms paimti ir plėvelės likučiams nurinkti."
 price: 11.99
 unit: vnt.

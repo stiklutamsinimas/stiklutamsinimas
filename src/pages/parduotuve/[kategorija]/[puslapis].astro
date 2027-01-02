@@ -1,0 +1,49 @@
+---
+// Vienas maršrutas subkategorijoms (/parduotuve/irankiai/braukles) ir prekėms (/parduotuve/irankiai/<prekė>)
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductPage from '@/components/shop/ProductPage.astro';
+import ShopListing from '@/components/shop/ShopListing.astro';
+import { categoryUrl, getProducts, groupsOf, shopCategories, shopUrl } from '@/lib/shop';
+import { breadcrumbSchema } from '@/lib/schema';
+
+export const getStaticPaths = (async () => {
+  const all = await getProducts();
+  const groups = shopCategories.flatMap((category) => {
+    const siblings = groupsOf(category.slug, all);
+    return siblings.map((group) => {
+      if (all.some((p) => p.data.category === category.slug && p.id === group.slug)) throw new Error(`Prekės ir subkategorijos adresas sutampa: ${group.url}`);
+      return { params: { kategorija: category.slug as string, puslapis: group.slug }, props: { kind: 'group' as const, category, group, siblings } };
+    });
+  });
+  const products = all.map((product) => ({ params: { kategorija: product.data.category as string, puslapis: product.id }, props: { kind: 'product' as const, product, all } }));
+  return [...groups, ...products];
+}) satisfies GetStaticPaths;
+
+const props = Astro.props;
+const crumbs =
+  props.kind === 'group'
+    ? [
+        { name: 'Pradžia', url: '/' },
+        { name: 'Parduotuvė', url: shopUrl },
+        { name: props.category.name, url: categoryUrl(props.category.slug) },
+        { name: props.group.name, url: props.group.url },
+      ]
+    : [];
+---
+
+{
+  props.kind === 'product' ? (
+    <ProductPage product={props.product} all={props.all} />
+  ) : (
+    <BaseLayout title={`${props.group.name} | stiklutamsinimas.eu`} description={`${props.group.description} Pristatome visoje Lietuvoje.`} schema={[breadcrumbSchema(crumbs)]}>
+      <ShopListing
+        title={props.group.name}
+        lead={props.group.description}
+        products={props.group.products}
+        tabs={props.siblings.map((g) => ({ href: g.url, label: g.name, active: g.slug === props.group.slug }))}
+        crumbs={crumbs}
+      />
+    </BaseLayout>
+  )
+}

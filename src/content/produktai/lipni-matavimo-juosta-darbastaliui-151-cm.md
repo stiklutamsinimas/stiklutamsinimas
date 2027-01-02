@@ -1,7 +1,7 @@
 ---
 title: "Lipni matavimo juosta darbastaliui, 151 cm"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Priklijuokite prie stalo krašto ir matuokite lipdukus bei plėvelę be ruletės."
 price: 11.99
 unit: vnt.

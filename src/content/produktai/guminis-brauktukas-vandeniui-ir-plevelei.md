@@ -1,7 +1,7 @@
 ---
 title: "Mažas guminis brauktukas siauroms vietoms"
 category: irankiai
-group: stiklu-tamsinimas
+group: vandens-brauktukai
 description: "Siauras 6 cm guminis brauktukas ilgu kotu. Išstumia vandenį iš po plėvelės ten, kur didelis brauktukas netelpa."
 price: 13.99
 unit: vnt.

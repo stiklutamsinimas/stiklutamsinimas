@@ -1,7 +1,7 @@
 ---
 title: "Silikoninis brauktukas vandeniui nubraukti"
 category: irankiai
-group: stiklu-tamsinimas
+group: vandens-brauktukai
 description: "Minkštas silikoninis brauktukas stiklams, veidrodėliams ir kėbului. Nubraukia vandenį po plovimo."
 price: 17.99
 unit: vnt.

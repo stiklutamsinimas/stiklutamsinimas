@@ -1,7 +1,6 @@
 ---
 title: "Šlifavimo kempinėlės žibintams, 5 vnt."
 category: irankiai
-group: zibintu-klijavimas
 description: "Minkštos šlifavimo kempinėlės pageltusiems žibintams paruošti prieš klijuojant plėvelę. Šlifuojama ranka."
 price: 11.99
 unit: vnt.

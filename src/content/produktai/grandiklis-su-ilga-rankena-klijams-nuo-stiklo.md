@@ -1,7 +1,7 @@
 ---
 title: "Grandiklis su ilga rankena klijams nuo stiklo"
 category: irankiai
-group: stiklu-tamsinimas
+group: grandikliai
 description: "Ilgas grandiklis senos plėvelės klijams ir lipdukams nuo stiklo nuimti. Pasiekia stiklo apačią ir kampus."
 price: 18.99
 unit: vnt.

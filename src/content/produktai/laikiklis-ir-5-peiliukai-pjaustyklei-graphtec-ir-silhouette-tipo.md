@@ -1,7 +1,7 @@
 ---
 title: "Laikiklis ir 5 peiliukai pjaustyklei, Graphtec ir Silhouette tipo"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Metalinis laikiklis su gylio skale ir 5 peiliukai lipdukų pjaustyklei (ploteriui)."
 price: 22.99
 unit: vnt.

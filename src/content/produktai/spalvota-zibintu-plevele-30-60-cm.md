@@ -1,7 +1,7 @@
 ---
 title: "Spalvota žibintų plėvelė, 30 × 60 cm"
 category: pleveles
-group: zibintu-spalvotos
+group: zibintu-pleveles
 description: "Spalvota lipni PVC plėvelė žibintams ir rūko žibintams. 10 spalvų: nuo geltonos ir oranžinės iki mėlynos ir žalios."
 price: 12.99
 unit: vnt.

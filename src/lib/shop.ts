@@ -14,53 +14,149 @@ export const shopCategories = [
   {
     slug: 'pleveles',
     name: 'Plėvelės',
-    title: 'Plėvelės žibintams',
-    description:
-      'Tamsinimo, spalvotos ir skaidrios apsauginės plėvelės automobilio žibintams. Patarsime, kaip pasirinkti.',
+    title: 'Plėvelės',
+    description: 'Tamsinimo, spalvotos ir skaidrios apsauginės plėvelės automobilio žibintams. Patarsime, kaip pasirinkti.',
   },
   {
     slug: 'irankiai',
     name: 'Įrankiai',
-    title: 'Įrankiai plėvelėms, kėbului ir lipdukams',
-    description: 'Įrankiai stiklų tamsinimui, žibintų klijavimui, kėbulo aptraukimui plėvele ir lipdukams. Suskirstyti pagal darbą.',
+    title: 'Įrankiai plėvelėms ir lipdukams',
+    description: 'Brauklės, peiliai, ardymo ir kiti įrankiai plėvelėms klijuoti ir lipdukams gaminti. Pasirinkite, ko ieškote.',
   },
 ] as const;
 
 /**
- * Grupės kategorijos viduje (laukas `group`). Rodomos tik tos, kuriose yra prekių; prekės be grupės – „Kitos prekės“.
- * Nauja grupė: čia + src/content.config.ts (`group`) + public/admin/config.yml.
+ * Subkategorijos (laukas `group`), suskirstytos pagal įrankio rūšį. Kiekviena turi savo puslapį /parduotuve/<kategorija>/<slug>.
+ * Rodomos tik tos, kuriose yra prekių; prekės be grupės – „Kitos prekės“.
+ * Nauja subkategorija: čia + src/content.config.ts (`group`) + public/admin/config.yml.
  */
 export const shopGroups = [
-  { slug: 'zibintu-tamsinimas', category: 'pleveles', name: 'Žibintų tamsinimo plėvelės' },
-  { slug: 'zibintu-spalvotos', category: 'pleveles', name: 'Spalvotos žibintų plėvelės' },
-  { slug: 'zibintu-skaidrios', category: 'pleveles', name: 'Skaidrios žibintų plėvelės' },
-  { slug: 'automobilio-stiklams', category: 'pleveles', name: 'Plėvelės automobilio stiklams' },
-  { slug: 'langams', category: 'pleveles', name: 'Plėvelės langams' },
-  { slug: 'stiklu-tamsinimas', category: 'irankiai', name: 'Stiklų tamsinimui' },
-  { slug: 'zibintu-klijavimas', category: 'irankiai', name: 'Žibintų klijavimui' },
-  { slug: 'kebulo-aptraukimas', category: 'irankiai', name: 'Kėbulo aptraukimui plėvele' },
-  { slug: 'ilenkimu-traukimas', category: 'irankiai', name: 'Įlenkimų traukimui' },
-  { slug: 'lipdukai', category: 'irankiai', name: 'Lipdukams' },
-  { slug: 'visiems-darbams', category: 'irankiai', name: 'Peiliai ir rinkiniai visiems darbams' },
-] as const satisfies readonly { slug: string; category: (typeof shopCategories)[number]['slug']; name: string }[];
-
-export interface ProductSection {
-  id: string;
+  {
+    slug: 'zibintu-pleveles',
+    category: 'pleveles',
+    name: 'Žibintų plėvelės',
+    description: 'Tamsinimo, spalvotos ir skaidrios apsauginės plėvelės automobilio žibintams.',
+  },
+  {
+    slug: 'automobilio-stiklams',
+    category: 'pleveles',
+    name: 'Automobilio stiklų plėvelės',
+    description: 'Tamsinimo plėvelės automobilio stiklams.',
+  },
+  {
+    slug: 'langams',
+    category: 'pleveles',
+    name: 'Langų plėvelės',
+    description: 'Plėvelės namų ir biurų langams.',
+  },
+  {
+    slug: 'braukles',
+    category: 'irankiai',
+    name: 'Brauklės ir mentelės',
+    description: 'Plėvelei prispausti ir vandeniui iš po jos išstumti. Kietos, minkštos, su veltiniu ir gumine briauna.',
+  },
+  {
+    slug: 'uzkisimo-irankiai',
+    category: 'irankiai',
+    name: 'Plėvelės užkišimo įrankiai',
+    description: 'Plėvelės kraštui užkišti už gumų, į tarpus ir kampus.',
+  },
+  {
+    slug: 'vandens-brauktukai',
+    category: 'irankiai',
+    name: 'Vandens brauktukai',
+    description: 'Vandeniui nuo stiklo ir kėbulo nubraukti. Guminiai ir silikoniniai brauktukai, atsarginė guma.',
+  },
+  {
+    slug: 'peiliai',
+    category: 'irankiai',
+    name: 'Peiliai ir pjovimas',
+    description: 'Peiliai, geležtės, pjovikliai ir kreiptuvai plėvelei lygiai nupjauti.',
+  },
+  {
+    slug: 'grandikliai',
+    category: 'irankiai',
+    name: 'Grandikliai ir klijų nuėmimas',
+    description: 'Senai plėvelei, lipdukams ir klijų likučiams nuimti.',
+  },
+  {
+    slug: 'ardymo-irankiai',
+    category: 'irankiai',
+    name: 'Ardymo įrankiai',
+    description: 'Apdailai, segtukams, ženkliukams ir žibintams nuimti.',
+  },
+  {
+    slug: 'purkstuvai-ir-valymas',
+    category: 'irankiai',
+    name: 'Purkštuvai ir valymas',
+    description: 'Paviršiui sudrėkinti, nuvalyti ir nusausinti prieš klijuojant.',
+  },
+  {
+    slug: 'dengimas',
+    category: 'irankiai',
+    name: 'Dengimo juostos ir plėvelės',
+    description: 'Kėbului, apdailai ir salonui uždengti darbo metu.',
+  },
+  {
+    slug: 'lipduku-irankiai',
+    category: 'irankiai',
+    name: 'Lipdukų gamybos įrankiai',
+    description: 'Lipdukams pjauti, plėvelei nurinkti, matuoti ir perkelti.',
+  },
+  {
+    slug: 'rinkiniai',
+    category: 'irankiai',
+    name: 'Įrankių rinkiniai',
+    description: 'Viskas vienoje vietoje plėvelei klijuoti.',
+  },
+  {
+    slug: 'priedai',
+    category: 'irankiai',
+    name: 'Pirštinės, magnetai ir priedai',
+    description: 'Smulkūs pagalbininkai patogesniam darbui.',
+  },
+] as const satisfies readonly {
+  slug: string;
+  category: (typeof shopCategories)[number]['slug'];
   name: string;
+  description: string;
+}[];
+
+export interface ProductGroup {
+  slug: string;
+  name: string;
+  description: string;
+  url: string;
   products: Product[];
 }
 
-/** Prekės suskirstytos į grupes (grupių eilės tvarka); prekės be grupės arba su kitos kategorijos grupe – kategorijos gale */
-export function groupProducts(products: Product[]): ProductSection[] {
-  return shopCategories.flatMap((c) => {
-    const own = products.filter((p) => p.data.category === c.slug);
-    const groups = shopGroups.filter((g) => g.category === c.slug);
-    const rest = own.filter((p) => !groups.some((g) => g.slug === p.data.group));
-    return [
-      ...groups.map((g) => ({ id: g.slug, name: g.name, products: own.filter((p) => p.data.group === g.slug) })),
-      { id: `${c.slug}-kitos`, name: rest.length === own.length ? c.name : `Kitos prekės: ${c.name.toLowerCase()}`, products: rest },
-    ].filter((s) => s.products.length > 0);
-  });
+/** Kategorijos subkategorijos su prekėmis (sąrašo eilės tvarka); prekės be grupės – gale, „Kitos prekės“ */
+export function groupsOf(category: string, products: Product[]): ProductGroup[] {
+  const own = products.filter((p) => p.data.category === category);
+  const groups = shopGroups.filter((g) => g.category === category);
+  const rest = own.filter((p) => !groups.some((g) => g.slug === p.data.group));
+  return [
+    ...groups.map((g) => ({
+      slug: g.slug as string,
+      name: g.name as string,
+      description: g.description as string,
+      products: own.filter((p) => p.data.group === g.slug),
+    })),
+    {
+      slug: 'kitos',
+      name: 'Kitos prekės',
+      description: 'Kitos parduotuvės prekės.',
+      products: rest,
+    },
+  ]
+    .filter((g) => g.products.length > 0)
+    .map((g) => ({ ...g, url: `${categoryUrl(category)}/${g.slug}` }));
+}
+
+/** „1 prekė“, „4 prekės“, „15 prekių“ */
+export function productCount(n: number): string {
+  const teen = n % 100 > 10 && n % 100 < 20;
+  return `${n} ${teen || n % 10 === 0 ? 'prekių' : n % 10 === 1 ? 'prekė' : 'prekės'}`;
 }
 
 export type CategorySlug = (typeof shopCategories)[number]['slug'];
@@ -126,7 +222,13 @@ export async function buildCatalog(): Promise<Catalog> {
   const products = await getProducts();
   const items: CatalogItem[] = await Promise.all(
     products.map(async (p) => {
-      const thumb = await getImage({ src: p.data.images[0]!, width: 160, height: 160, fit: 'cover', format: 'webp' });
+      const thumb = await getImage({
+        src: p.data.images[0]!,
+        width: 160,
+        height: 160,
+        fit: 'cover',
+        format: 'webp',
+      });
       return {
         id: p.id,
         category: p.data.category,
@@ -137,7 +239,11 @@ export async function buildCatalog(): Promise<Catalog> {
         unit: p.data.unit,
         minQty: p.data.minQty,
         inStock: p.data.inStock,
-        variants: p.data.variants.map((v) => ({ name: v.name, price: toCents(v.price ?? p.data.price), inStock: v.inStock })),
+        variants: p.data.variants.map((v) => ({
+          name: v.name,
+          price: toCents(v.price ?? p.data.price),
+          inStock: v.inStock,
+        })),
         ...(isDropship(p) && { dropship: true }),
       };
     }),
@@ -150,6 +256,11 @@ export async function buildCatalog(): Promise<Catalog> {
     payOnPickup: settings.payOnPickup,
     bank: settings.bank,
     seller: settings.seller,
-    shop: { name: site.name, email: site.email, phone: site.phoneDisplay, url: site.url },
+    shop: {
+      name: site.name,
+      email: site.email,
+      phone: site.phoneDisplay,
+      url: site.url,
+    },
   };
 }

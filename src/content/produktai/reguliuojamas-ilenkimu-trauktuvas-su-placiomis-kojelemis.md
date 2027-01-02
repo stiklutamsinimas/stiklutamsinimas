@@ -1,7 +1,6 @@
 ---
 title: "Reguliuojamas įlenkimų trauktuvas plačiomis kojelėmis"
 category: irankiai
-group: ilenkimu-traukimas
 description: "Trauktuvas su perstatomomis kojelėmis. Atstumą pritaikysite prie įlenkimo dydžio."
 price: 29.99
 unit: vnt.

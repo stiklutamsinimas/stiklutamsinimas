@@ -1,7 +1,7 @@
 ---
 title: "Tikslus peilis plėvelei su atsarginėmis geležtėmis"
 category: irankiai
-group: visiems-darbams
+group: peiliai
 description: "Tikslus peiliukas plėvelei apipjauti aplink žibintą ir smulkioms detalėms. Komplekte yra atsarginės geležtės ir dangtelis."
 price: 13.99
 unit: vnt.

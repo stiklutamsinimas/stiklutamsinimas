@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ShopListing from '@/components/shop/ShopListing.astro';
-import { getProducts, shopUrl } from '@/lib/shop';
+import { categoryUrl, getProducts, shopCategories, shopUrl } from '@/lib/shop';
 import { breadcrumbSchema } from '@/lib/schema';
 import { features } from '@/config/site';
 
@@ -12,7 +12,9 @@ const crumbs = [
   { name: 'Pradžia', url: '/' },
   { name: 'Parduotuvė', url: shopUrl },
 ];
-const featured = [...products].sort((a, b) => Number(b.data.featured) - Number(a.data.featured));
+const cards = shopCategories
+  .map((c) => ({ href: categoryUrl(c.slug), name: c.name, text: c.description, products: products.filter((p) => p.data.category === c.slug) }))
+  .filter((c) => c.products.length > 0);
 ---
 
 <BaseLayout
@@ -23,8 +25,9 @@ const featured = [...products].sort((a, b) => Number(b.data.featured) - Number(a
 >
   <ShopListing
     title="Plėvelės ir įrankiai"
-    lead="Plėvelės žibintams ir įrankiai joms užklijuoti. Pasirinkite grupę arba paskambinkite – patarsime."
-    products={featured}
+    lead="Plėvelės žibintams ir įrankiai joms užklijuoti. Pasirinkite kategoriją arba paskambinkite – patarsime."
+    products={products}
+    cards={cards}
     crumbs={crumbs}
   />
 </BaseLayout>

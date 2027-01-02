@@ -1,7 +1,7 @@
 ---
 title: "Pjaustymo kilimėlis lipdukams, 45 × 30 cm"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Kilimėlis su tinkleliu lipdukams ir plėvelei pjaustyti. Apsaugo stalą ir padeda pjauti tiesiai."
 price: 14.99
 unit: vnt.

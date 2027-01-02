@@ -1,7 +1,7 @@
 ---
 title: "Nelimpančios žirklės lipdukams"
 category: irankiai
-group: lipdukai
+group: lipduku-irankiai
 description: "Ašmenys su nelimpančia danga. Kerpa lipnią plėvelę ir juostą, o klijai mažiau limpa."
 price: 12.99
 unit: vnt.

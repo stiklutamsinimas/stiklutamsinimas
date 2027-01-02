@@ -1,7 +1,6 @@
 ---
 title: "Plėvelė įskilusiam žibintui užklijuoti, 3 spalvos"
 category: irankiai
-group: zibintu-klijavimas
 description: "Trys lipnūs lapeliai įskilusiam žibinto stiklui laikinai uždengti: raudonas, oranžinis ir skaidrus."
 price: 14.99
 unit: vnt.

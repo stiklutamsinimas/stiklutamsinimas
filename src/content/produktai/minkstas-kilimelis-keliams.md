@@ -1,7 +1,7 @@
 ---
 title: "Minkštas kilimėlis keliams"
 category: irankiai
-group: visiems-darbams
+group: priedai
 description: "Storas putų kilimėlis. Apsaugo kelius, kai klijuojate slenksčius, duris ar žibintus."
 price: 20.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Guma brauktukui, 13 cm"
 category: irankiai
-group: stiklu-tamsinimas
+group: vandens-brauktukai
 description: "Vidutinio kietumo guma vandeniui iš po plėvelės išstumti. Dedama į brauktuko laikiklį."
 price: 15.99
 unit: vnt.

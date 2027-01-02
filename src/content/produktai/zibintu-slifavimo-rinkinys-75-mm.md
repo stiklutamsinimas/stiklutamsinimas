@@ -1,7 +1,6 @@
 ---
 title: "Žibintų šlifavimo rinkinys, 75 mm"
 category: irankiai
-group: zibintu-klijavimas
 description: "75 mm šlifavimo diskai pageltusiems ir subraižytiems žibintams atnaujinti. Naudokite prieš poliruodami arba klijuodami plėvelę."
 price: 21.99
 unit: vnt.

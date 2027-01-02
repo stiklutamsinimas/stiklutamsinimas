@@ -1,7 +1,6 @@
 ---
 title: "Antgalis žibintų sandarikliui pašalinti"
 category: irankiai
-group: zibintu-klijavimas
 description: "Antgalis daugiafunkciam įrankiui. Išgremžia seną sandariklį iš žibinto griovelio."
 price: 12.99
 unit: vnt.

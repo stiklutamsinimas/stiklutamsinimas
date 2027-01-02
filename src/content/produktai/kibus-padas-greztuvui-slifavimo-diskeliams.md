@@ -1,7 +1,6 @@
 ---
 title: "Kibus padas gręžtuvui šlifavimo diskeliams"
 category: irankiai
-group: zibintu-klijavimas
 description: "Padas su kibiu paviršiumi ir minkštu tarpikliu. Tvirtinamas į gręžtuvą, ant jo lipinami šlifavimo diskeliai."
 price: 23.99
 unit: vnt.

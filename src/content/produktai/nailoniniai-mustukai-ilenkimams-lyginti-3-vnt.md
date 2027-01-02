@@ -1,7 +1,6 @@
 ---
 title: "Nailoniniai muštukai įlenkimams lyginti, 3 vnt."
 category: irankiai
-group: ilenkimu-traukimas
 description: "Balti nailoniniai muštukai iškilimams nuleisti. Dažus tausoja labiau nei metaliniai."
 price: 16.99
 unit: vnt.

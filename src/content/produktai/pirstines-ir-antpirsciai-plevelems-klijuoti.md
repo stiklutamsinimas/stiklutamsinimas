@@ -1,7 +1,7 @@
 ---
 title: "Pirštinės ir antpirščiai plėvelėms klijuoti"
 category: irankiai
-group: kebulo-aptraukimas
+group: priedai
 description: "Plonos nailoninės pirštinės ir antpirščiai. Ant plėvelės nelieka pirštų antspaudų, o darbas vyksta švariau."
 price: 11.99
 unit: vnt.

@@ -1,7 +1,7 @@
 ---
 title: "Juoda dengimo juosta kėbului ir apdailai"
 category: irankiai
-group: zibintu-klijavimas
+group: dengimas
 description: "Popierinė lipni juosta. Uždengia gumas, apdailą ir kėbulo kraštus prieš klijuojant plėvelę ar dažant."
 price: 17.99
 unit: vnt.

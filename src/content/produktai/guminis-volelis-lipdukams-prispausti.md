@@ -1,7 +1,7 @@
 ---
 title: "Guminis volelis lipdukams prispausti"
 category: irankiai
-group: lipdukai
+group: braukles
 description: "Minkštos gumos volelis lipdukams ir perkėlimo plėvelei lygiai prispausti."
 price: 20.99
 unit: vnt.

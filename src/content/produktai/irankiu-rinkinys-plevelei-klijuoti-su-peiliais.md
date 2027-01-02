@@ -1,7 +1,7 @@
 ---
 title: "Įrankių rinkinys plėvelei klijuoti su peiliais"
 category: irankiai
-group: visiems-darbams
+group: rinkiniai
 description: "Mentelės, peiliai ir grandikliai viename rinkinyje. Tinka stiklams tamsinti, kėbului aptraukti ir lipdukams klijuoti."
 price: 34.99
 unit: vnt.
